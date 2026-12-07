@@ -11,6 +11,7 @@ Použitie:
 """
 import argparse
 import html
+import json
 import os
 import random
 import re
@@ -117,6 +118,7 @@ def typ_hladania(search):
 BASE = Path(__file__).resolve().parent
 CONFIG_PATH = BASE / "config.toml"
 DB_PATH = BASE / "videne.db"
+LEADY_PATH = BASE / "leady.json"  # zoznam nových inzerátov pre ABOS
 
 HEADERS = {
     "User-Agent": (
@@ -767,6 +769,43 @@ def dispatch(cfg, typ, items):
             tg_send(cfg, format_message(item), typ)
 
 
+def zapis_leady(items, dni=60):
+    """Pridá nové inzeráty do leady.json (načíta si ich ABOS). Staršie ako `dni` sa zmažú."""
+    try:
+        data = json.loads(LEADY_PATH.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        data = {"leady": []}
+    existujuce = {l["id"] for l in data.get("leady", [])}
+    teraz = datetime.now()
+    pridane = 0
+    for it in items:
+        lid = listing_key(it["url"])
+        if lid in existujuce:
+            continue
+        existujuce.add(lid)
+        pridane += 1
+        data["leady"].append({
+            "id": lid,
+            "datum": teraz.strftime("%Y-%m-%d %H:%M"),
+            "typ": "Predaj" if it.get("typ", "predaj") == "predaj" else "Nájom",
+            "druh": it.get("druh", ""),
+            "okres": it.get("okres", ""),
+            "kraj": LOK.kraj(it["okres"]) if LOK and it.get("okres") else "",
+            "nazov": it.get("nazov", ""),
+            "cena": it.get("cena") or None,
+            "predajca": {"sukromnik": "súkromník", "rk": "realitka"}.get(it.get("predajca"), "neznámy"),
+            "poznamka": it.get("poznamka", ""),
+            "portal": base_domain(urlparse(it["url"]).netloc),
+            "url": it["url"],
+        })
+    hranica = (teraz - timedelta(days=dni)).strftime("%Y-%m-%d")
+    data["leady"] = [l for l in data["leady"] if l["datum"][:10] >= hranica]
+    data["aktualizovane"] = teraz.strftime("%Y-%m-%d %H:%M")
+    data["pocet"] = len(data["leady"])
+    LEADY_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"leady.json: +{pridane} nových, spolu {data['pocet']}")
+
+
 def run_once(cfg, con, session, test=False):
     searches = rozbal_hladania(cfg)
     if not searches:
@@ -779,10 +818,15 @@ def run_once(cfg, con, session, test=False):
         polite_pause()
     if test:
         return
-    for typ, items in nove.items():
-        dispatch(cfg, typ, items)
-        EMAIL_BUFFER.extend((it["hladanie"], it) for it in items)
-    flush_email(cfg)
+    st = cfg["nastavenia"]
+    zapis_leady([it for items in nove.values() for it in items])
+    if st.get("telegram_spravy", False):
+        for typ, items in nove.items():
+            dispatch(cfg, typ, items)
+    if st.get("email_spravy", False):
+        for typ, items in nove.items():
+            EMAIL_BUFFER.extend((it["hladanie"], it) for it in items)
+        flush_email(cfg)
 
 
 def main():
