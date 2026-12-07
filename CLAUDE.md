@@ -10,3 +10,4 @@
 - Každé [[hladanie]] má `typ = "predaj" | "najom"`; predaj a nájom sa posielajú oddelene (vlastné súhrny, e-maily, voliteľne vlastné chaty TELEGRAM_CHAT_ID_PREDAJ / _NAJOM). Ceny per typ v [nastavenia.predaj] / [nastavenia.najom].
 - URL s `{druh}` sa rozbalí podľa `druhy` v [nastavenia] (byt, dom, pozemok, chata, garaz, ...) – Bazoš kategórie reality.bazos.sk/predam/<druh>/.
 - Duplicity: tabuľka `odtlacky` vo videne.db (slová nadpisu + cena + okres, 30 dní); znovu pridaný / iný portál / znížená cena → správa s poznámkou ♻️/💶.
+- Nové inzeráty (po filtroch) sa zapisujú do `leady.json` (60 dní) pre import do ABOS; Telegram/e-mail len ak `telegram_spravy`/`email_spravy = true`.
