@@ -81,6 +81,7 @@ class Lokator:
     def __init__(self, log=print):
         self.psc = {}
         self.obce = {}
+        self.nazvy = {}  # bez diakritiky → pôvodný názov obce
         if not DATA_FILE.exists():
             download_data(log)
         if DATA_FILE.exists():
@@ -91,6 +92,9 @@ class Lokator:
                 self.obce.setdefault(norm(okres), okres)
         for cast, okres in BA_CASTI.items():
             self.obce[norm(cast)] = okres
+            self.nazvy[norm(cast)] = f"Bratislava-{cast}"
+        for okres in OKRES_KRAJ:
+            self.nazvy.setdefault(norm(okres), okres)
         self.obce[norm("Bratislava")] = "Bratislava"
 
         names = sorted(self.obce, key=len, reverse=True)
@@ -119,6 +123,7 @@ class Lokator:
                 psc_votes[psc][okres] += 1
             if place:
                 name_okresy[norm(place)].add(okres)
+                self.nazvy.setdefault(norm(place), place)
         self.psc = {k: v.most_common(1)[0][0] for k, v in psc_votes.items()}
         for name, okresy in name_okresy.items():
             if len(okresy) == 1:
@@ -132,6 +137,15 @@ class Lokator:
 
     def kraj(self, okres):
         return OKRES_KRAJ.get(okres, "")
+
+    def najdi_obec(self, nadpis="", text=""):
+        """Vráti názov obce / mestskej časti z nadpisu, inak z textu, alebo ''."""
+        for src in (norm(nadpis or ""), norm(text or "")[:3000]):
+            for m in self._obce_re.finditer(src):
+                k = m.group(1)
+                if k != norm("Bratislava") or "Bratislava" == self.nazvy.get(k, k):
+                    return self.nazvy.get(k, k)
+        return ""
 
     def najdi(self, nadpis="", text=""):
         """Vráti názov okresu alebo ''."""

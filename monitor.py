@@ -372,18 +372,41 @@ def parse_price(text):
     return int(digits) if digits else None
 
 
+KONTAKT_RE = re.compile(
+    r"(\+?\d[\d \u00a0/.-]{7,}\d)|([\w.+-]+@[\w-]+\.[\w.]+)|(tel\.?|telef[oó]n|mobil|kontakt)\s*:?", re.I)
+PLOCHA_RE = re.compile(r"(\d{1,3}(?:[ \u00a0]\d{3})*(?:[.,]\d+)?|\d+(?:[.,]\d+)?)\s*(?:m²|m2|m\^2|㎡)", re.I)
+IZBY_RE = re.compile(r"(\d)\s*[-–]?\s*(?:izb|izbov|i\b|-i\b)", re.I)
+
+
+def _cislo(t):
+    try:
+        return float(re.sub(r"[ \u00a0]", "", t).replace(",", "."))
+    except ValueError:
+        return None
+
+
+def bez_kontaktov(text):
+    """Odstráni telefónne čísla a e-maily (do ABOS-u idú len údaje o nehnuteľnosti)."""
+    return re.sub(r"\s{2,}", " ", KONTAKT_RE.sub(" ", text or "")).strip()
+
+
 def analyze_detail(page_html):
-    """Z detailu inzerátu vytiahne názov, cenu a odhad, či ide o súkromníka."""
+    """Z detailu inzerátu vytiahne údaje o nehnuteľnosti a odhad, či ide o súkromníka."""
     soup = BeautifulSoup(page_html, "html.parser")
-    og = soup.find("meta", property="og:title")
+    meta = lambda prop: (soup.find("meta", property=prop) or soup.find("meta", attrs={"name": prop}) or {}).get("content", "")
     h1 = soup.find("h1")
-    title = (h1.get_text(" ", strip=True) if h1 else "") or (og["content"] if og and og.get("content") else "")
+    title = (h1.get_text(" ", strip=True) if h1 else "") or meta("og:title")
+    foto = meta("og:image")
+    popis_el = soup.select_one(".popisdetail, [class*='description'], [class*='Description'], [itemprop='description']")
+    popis = popis_el.get_text(" ", strip=True) if popis_el else meta("og:description") or meta("description")
 
     for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside", "form"]):
         tag.decompose()
     main = soup.find("main") or soup.find("article") or soup.body or soup
     text = " ".join(main.get_text(" ", strip=True).split())
     low = text.lower()
+    if not popis:
+        popis = text[:800]
 
     if any(w in low for w in PRIVATE_WORDS):
         seller = "sukromnik"
@@ -391,7 +414,25 @@ def analyze_detail(page_html):
         seller = "rk"
     else:
         seller = "nezname"
-    return {"nazov": title, "cena": parse_price(text), "predajca": seller, "text": low, "text_raw": text}
+
+    plocha = None
+    for src in (title, popis, text):
+        m = PLOCHA_RE.search(src or "")
+        if m and (v := _cislo(m.group(1))) and 5 <= v <= 1_000_000:
+            plocha = v
+            break
+    izby = None
+    for src in (title, popis):
+        if re.search(r"garz[oó]nk", src or "", re.I):
+            izby = 1
+            break
+        m = IZBY_RE.search(src or "")
+        if m:
+            izby = int(m.group(1))
+            break
+    popis = bez_kontaktov(" ".join(popis.split()))
+    return {"nazov": title, "cena": parse_price(text), "predajca": seller, "text": low, "text_raw": text,
+            "plocha": plocha, "izby": izby, "popis": popis[:1500], "foto": foto}
 
 
 # ---------------------------------------------------------------- filtre
@@ -791,8 +832,14 @@ def zapis_leady(items, dni=60):
             "druh": it.get("druh", ""),
             "okres": it.get("okres", ""),
             "kraj": LOK.kraj(it["okres"]) if LOK and it.get("okres") else "",
+            "obec": LOK.najdi_obec(it.get("nazov", ""), it.get("text_raw", "")) if LOK else "",
             "nazov": it.get("nazov", ""),
             "cena": it.get("cena") or None,
+            "plocha_m2": it.get("plocha"),
+            "izby": it.get("izby"),
+            "cena_m2": round(it["cena"] / it["plocha"]) if it.get("cena") and it.get("plocha") and it.get("typ") == "predaj" else None,
+            "popis": it.get("popis", ""),
+            "foto": it.get("foto", ""),
             "predajca": {"sukromnik": "súkromník", "rk": "realitka"}.get(it.get("predajca"), "neznámy"),
             "poznamka": it.get("poznamka", ""),
             "portal": base_domain(urlparse(it["url"]).netloc),
