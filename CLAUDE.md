@@ -11,3 +11,5 @@
 - URL s `{druh}` sa rozbalí podľa `druhy` v [nastavenia] (byt, dom, pozemok, chata, garaz, ...) – Bazoš kategórie reality.bazos.sk/predam/<druh>/.
 - Duplicity: tabuľka `odtlacky` vo videne.db (slová nadpisu + cena + okres, 30 dní); znovu pridaný / iný portál / znížená cena → správa s poznámkou ♻️/💶.
 - Nové inzeráty (po filtroch) sa zapisujú do `leady.json` (60 dní) pre import do ABOS; Telegram/e-mail len ak `telegram_spravy`/`email_spravy = true`.
+- Cena: `cena.py` → `vytiahni_cenu(page_html, text)` – len výslovne uvedená cena (meta, JSON-LD, štítok „Cena/Nájomné“), inak `null`; text popisu predajcu sa pri hľadaní ceny vynecháva. Test: `python test_cena.py` (musí prejsť). `cena_zdroj` ∈ meta | json-ld | stitok | stitok-bez-sumy | nenajdena | chyba. Na konci behu log „Cena – súhrn podľa portálu“.
+- leady.json je verejný: bez popisu a fotky, `nazov` a `cena_text` prechádzajú `bez_kontaktov()`. „Znížená cena“ len keď je cena spoľahlivá (meta/json-ld/stitok) na oboch stranách.

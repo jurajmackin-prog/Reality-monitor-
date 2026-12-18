@@ -20,6 +20,7 @@ import sqlite3
 import sys
 import time
 import tomllib
+from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
@@ -30,6 +31,7 @@ import requests
 from bs4 import BeautifulSoup
 
 import okresy
+from cena import vytiahni_cenu
 
 LOK = None  # Lokator okresov – nastaví sa v main()
 
@@ -158,7 +160,6 @@ AGENCY_WORDS = [
     "v zastúpení", "zastupujeme",
 ]
 NEXT_TEXT = re.compile(r"^(ďalšia|dalsia|ďalej|dalej|ďalšie|ďalších|další|next|›|»|>|→)", re.I)
-PRICE_RE = re.compile(r"(\d{1,3}(?:[   .]\d{3})+|\d{3,7})\s*(?:€|eur\b)", re.I)
 
 
 # ---------------------------------------------------------------- pomocné
@@ -206,7 +207,13 @@ def db_connect():
         "CREATE TABLE IF NOT EXISTS odtlacky ("
         " url TEXT PRIMARY KEY, typ TEXT, okres TEXT, cena INTEGER, slova TEXT, kedy TEXT)"
     )
+    stlpce = {r[1] for r in con.execute("PRAGMA table_info(odtlacky)")}
+    if "cena_zdroj" not in stlpce:  # staršie záznamy majú cenu zo starého (nespoľahlivého) čítania
+        con.execute("ALTER TABLE odtlacky ADD COLUMN cena_zdroj TEXT")
     return con
+
+
+SPOLAHLIVA_CENA = ("meta", "json-ld", "stitok")
 
 
 # ---------------------------------------------------------------- duplicity (odtlačky)
@@ -230,8 +237,8 @@ def najdi_duplicitu(con, item, dni=30):
         return None
     od = (datetime.now() - timedelta(days=dni)).isoformat()
     best, best_sc = None, 0.0
-    for url, okres, cena, sl in con.execute(
-        "SELECT url, okres, cena, slova FROM odtlacky WHERE typ=? AND kedy>=? AND url<>?",
+    for url, okres, cena, sl, zdroj in con.execute(
+        "SELECT url, okres, cena, slova, cena_zdroj FROM odtlacky WHERE typ=? AND kedy>=? AND url<>?",
         (item.get("typ", "predaj"), od, item["url"]),
     ):
         if item.get("okres") and okres and okres != item["okres"]:
@@ -246,22 +253,22 @@ def najdi_duplicitu(con, item, dni=30):
                 continue
             sc += 0.15  # podobná cena zvyšuje istotu
         if sc > best_sc:
-            best, best_sc = (url, cena), sc
+            best, best_sc = (url, cena if zdroj in SPOLAHLIVA_CENA else None), sc
     return best if best_sc >= 0.6 else None
 
 
 def uloz_odtlacok(con, item):
     con.execute(
-        "INSERT OR REPLACE INTO odtlacky VALUES (?, ?, ?, ?, ?, ?)",
+        "INSERT OR REPLACE INTO odtlacky (url, typ, okres, cena, slova, kedy, cena_zdroj) VALUES (?, ?, ?, ?, ?, ?, ?)",
         (item["url"], item.get("typ", "predaj"), item.get("okres", ""), item.get("cena") or 0,
-         " ".join(sorted(_slova(item.get("nazov", "")))), datetime.now().isoformat()),
+         " ".join(sorted(_slova(item.get("nazov", "")))), datetime.now().isoformat(), item.get("cena_zdroj", "")),
     )
 
 
 def poznamka_k_duplicite(item, dup):
     stara_url, stara_cena = dup
     portal = "iný portál" if base_domain(urlparse(stara_url).netloc) != base_domain(urlparse(item["url"]).netloc) else ""
-    nova = item.get("cena") or 0
+    nova = (item.get("cena") or 0) if item.get("cena_zdroj") in SPOLAHLIVA_CENA else 0
     if stara_cena and nova and nova < stara_cena * 0.99:
         p = lambda x: f"{x:,}".replace(",", " ") + " €"
         return f"💶 ZNÍŽENÁ CENA: {p(stara_cena)} → {p(nova)} (pôvodný inzerát: {stara_url})"
@@ -364,16 +371,8 @@ def find_next_page(page_html, page_url):
     return None
 
 
-def parse_price(text):
-    m = PRICE_RE.search(text)
-    if not m:
-        return None
-    digits = re.sub(r"\D", "", m.group(1))
-    return int(digits) if digits else None
-
-
 KONTAKT_RE = re.compile(
-    r"(\+?\d[\d \u00a0/.-]{7,}\d)|([\w.+-]+@[\w-]+\.[\w.]+)|(tel\.?|telef[oó]n|mobil|kontakt)\s*:?", re.I)
+    r"((?:\+|00)\d{3}[\d \u00a0/.-]{6,}\d|(?<![\d.,])0\d{1,3}[ \u00a0/.-]?\d{2,3}[ \u00a0/.-]?\d{2,3}(?:[ \u00a0/.-]?\d{2,3})?(?![\d.,]))|([\w.+-]+@[\w-]+\.[\w.]+)|(tel\.?|telef[oó]n|mobil|kontakt)\s*:?", re.I)
 PLOCHA_RE = re.compile(r"(\d{1,3}(?:[ \u00a0]\d{3})*(?:[.,]\d+)?|\d+(?:[.,]\d+)?)\s*(?:m²|m2|m\^2|㎡)", re.I)
 IZBY_RE = re.compile(r"(\d)\s*[-–]?\s*(?:izb|izbov|i\b|-i\b)", re.I)
 
@@ -399,6 +398,7 @@ def analyze_detail(page_html):
     foto = meta("og:image")
     popis_el = soup.select_one(".popisdetail, [class*='description'], [class*='Description'], [itemprop='description']")
     popis = popis_el.get_text(" ", strip=True) if popis_el else meta("og:description") or meta("description")
+    popis_v_texte = " ".join(popis.split()) if popis_el else ""
 
     for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside", "form"]):
         tag.decompose()
@@ -430,8 +430,16 @@ def analyze_detail(page_html):
         if m:
             izby = int(m.group(1))
             break
+    # Cena len z toho, čo je v inzeráte výslovne uvedené ako cena (cena.py); text popisu predajcu sa vynechá.
+    text_cena = text.replace(popis_v_texte, " ") if popis_v_texte and len(popis_v_texte) > 20 else text
+    try:
+        c = vytiahni_cenu(page_html, text_cena)
+    except Exception as e:  # beh monitora sa kvôli cene nesmie zastaviť
+        log(f"  Chyba pri čítaní ceny: {e!r}")
+        c = {"cena": None, "cena_text": "", "cena_zdroj": "chyba"}
     popis = bez_kontaktov(" ".join(popis.split()))
-    return {"nazov": title, "cena": parse_price(text), "predajca": seller, "text": low, "text_raw": text,
+    return {"nazov": title, "cena": c["cena"], "cena_text": bez_kontaktov(c["cena_text"]), "cena_zdroj": c["cena_zdroj"],
+            "predajca": seller, "text": low, "text_raw": text,
             "plocha": plocha, "izby": izby, "popis": popis[:1500], "foto": foto}
 
 
@@ -770,13 +778,16 @@ def check_search(search, cfg, con, session, test=False):
     new = [(k, it) for k, it in listings.items() if not is_seen(con, k)]
     to_send = []
     for key, item in new:
+        item.update({"cena": None, "cena_text": "", "cena_zdroj": "chyba"})
         if st.get("otvarat_detail", True):
             polite_pause()
             try:
                 detail = analyze_detail(fetch(item["url"], session))
                 item.update({k: v for k, v in detail.items() if v and not (k == "nazov" and len(v) < len(item["nazov"]) // 2)})
+                item.update({k: detail[k] for k in ("cena", "cena_text", "cena_zdroj")})
             except requests.RequestException as e:
                 log(f"  Detail sa nenačítal ({e}), posielam bez neho")
+        CENA_STAT[base_domain(urlparse(item["url"]).netloc)][item["cena_zdroj"]] += 1
         item["okres"] = LOK.najdi(item.get("nazov", ""), item.get("text_raw", "")) if LOK else ""
         mark_seen(con, key, name, item["nazov"], item["url"])
         con.commit()
@@ -833,13 +844,15 @@ def zapis_leady(items, dni=60):
             "okres": it.get("okres", ""),
             "kraj": LOK.kraj(it["okres"]) if LOK and it.get("okres") else "",
             "obec": LOK.najdi_obec(it.get("nazov", ""), it.get("text_raw", "")) if LOK else "",
-            "nazov": it.get("nazov", ""),
-            "cena": it.get("cena") or None,
+            "nazov": bez_kontaktov(it.get("nazov", "")),
+            "cena": it.get("cena") if it.get("cena") else None,
+            "cena_text": it.get("cena_text", ""),
+            "cena_zdroj": it.get("cena_zdroj", "nenajdena"),
             "plocha_m2": it.get("plocha"),
             "izby": it.get("izby"),
-            "cena_m2": round(it["cena"] / it["plocha"]) if it.get("cena") and it.get("plocha") and it.get("typ") == "predaj" else None,
-            "popis": it.get("popis", ""),
-            "foto": it.get("foto", ""),
+            "cena_m2": round(it["cena"] / it["plocha"])
+            if it.get("cena") and it.get("plocha") and it.get("typ") == "predaj"
+            and it.get("cena_zdroj") in SPOLAHLIVA_CENA else None,
             "predajca": {"sukromnik": "súkromník", "rk": "realitka"}.get(it.get("predajca"), "neznámy"),
             "poznamka": it.get("poznamka", ""),
             "portal": base_domain(urlparse(it["url"]).netloc),
@@ -853,7 +866,19 @@ def zapis_leady(items, dni=60):
     log(f"leady.json: +{pridane} nových, spolu {data['pocet']}")
 
 
+CENA_STAT = defaultdict(Counter)  # portál → {cena_zdroj: počet} za tento beh
+
+
+def log_cena_stat():
+    if not CENA_STAT:
+        log("Cena – súhrn: žiadne nové inzeráty.")
+        return
+    casti = [f"{portal}: " + ", ".join(f"{z} {n}" for z, n in c.most_common()) for portal, c in sorted(CENA_STAT.items())]
+    log("Cena – súhrn podľa portálu: " + " | ".join(casti))
+
+
 def run_once(cfg, con, session, test=False):
+    CENA_STAT.clear()
     searches = rozbal_hladania(cfg)
     if not searches:
         log("V config.toml nie je žiadne [[hladanie]].")
@@ -863,6 +888,7 @@ def run_once(cfg, con, session, test=False):
         for it in found:
             nove[it.get("typ", "predaj")].append(it)
         polite_pause()
+    log_cena_stat()
     if test:
         return
     st = cfg["nastavenia"]
