@@ -119,8 +119,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198652652/apartman-v-ciferi.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198655541/dvojpodlazny-dom-na-hradnom-kopci-s-dvojgarazou-stare-mesto.php",
+   "datum": "2026-12-19 09:32",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "Dvojpodlažný dom Na Hradnom Kopci s dvojgarážou Staré Mesto",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 681.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198655541/dvojpodlazny-dom-na-hradnom-kopci-s-dvojgarazou-stare-mesto.php"
   }
  ],
- "aktualizovane": "2026-12-19 09:21",
- "pocet": 6
+ "aktualizovane": "2026-12-19 09:32",
+ "pocet": 7
 }
