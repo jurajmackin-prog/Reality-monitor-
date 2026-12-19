@@ -379,8 +379,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197937507/pozemok-vymera-218-m2-sirka-16-m.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198668073/pozemok-vymera-218-m2-sirka-16-m.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198670603/plechova-garaz-premium-8x7m-imitacia-dreva.php",
+   "datum": "2026-12-19 19:21",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "PLECHOVÁ GARÁŽ PREMIUM 8x7m IMITÁCIA DREVA",
+   "cena": 5280,
+   "cena_text": "Cena: 5 280 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198670603/plechova-garaz-premium-8x7m-imitacia-dreva.php"
   }
  ],
- "aktualizovane": "2026-12-19 19:11",
- "pocet": 19
+ "aktualizovane": "2026-12-19 19:21",
+ "pocet": 20
 }
