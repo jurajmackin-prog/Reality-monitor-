@@ -259,8 +259,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198223592/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198663135/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198664196/realitny-kancelaria-realadr-sro.php",
+   "datum": "2026-12-19 14:52",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Realitný kancelária REALADR s.r.o.",
+   "cena": 1500,
+   "cena_text": "Cena: 1 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 100.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198588247/realitny-kancelaria-realadr-sro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198664196/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198664324/strazene-garazove-statia-ba-stare-mesto.php",
+   "datum": "2026-12-19 14:52",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "Strážené garážové státia BA Staré Mesto",
+   "cena": 140,
+   "cena_text": "Cena: 140 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198137185/stare-mesto-ba.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198664324/strazene-garazove-statia-ba-stare-mesto.php"
   }
  ],
- "aktualizovane": "2026-12-19 14:41",
- "pocet": 13
+ "aktualizovane": "2026-12-19 14:52",
+ "pocet": 15
 }
