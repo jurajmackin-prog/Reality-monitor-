@@ -319,8 +319,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198545061/kompletne-zariadeny-2-izbovy-byt-v-novom-meste.php",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuO2ZZwTUp3/kompletne-zariadeny-2i-byt-pri-trnavskom-myte"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198665088/ponukam-kratkodoby-prenajom.php",
+   "datum": "2026-12-19 15:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Ponúkam Krátkodobý prenájom",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198665088/ponukam-kratkodoby-prenajom.php"
   }
  ],
- "aktualizovane": "2026-12-19 15:12",
- "pocet": 16
+ "aktualizovane": "2026-12-19 15:22",
+ "pocet": 17
 }
