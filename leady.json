@@ -1,5 +1,26 @@
 {
- "leady": [],
- "aktualizovane": "2026-12-19 05:31",
- "pocet": 0
+ "leady": [
+  {
+   "id": "reality.bazos.sk/inzerat/198649215/rekreacny-pozemok-783-m-modra-snaudy-mobilny-dom.php",
+   "datum": "2026-12-19 05:41",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Modra",
+   "nazov": "Rekreačný pozemok 783 m² – Modra, Šnaudy | ný dom",
+   "cena": 14500,
+   "cena_text": "Cena: 14 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 783.0,
+   "izby": null,
+   "cena_m2": 19,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197978035/rekreacny-pozemok-783-m-modra-snaudy-mobilny-dom.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198649215/rekreacny-pozemok-783-m-modra-snaudy-mobilny-dom.php"
+  }
+ ],
+ "aktualizovane": "2026-12-19 05:41",
+ "pocet": 1
 }
