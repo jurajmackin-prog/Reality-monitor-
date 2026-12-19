@@ -199,8 +199,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju6H-UhHjhV/rodinny-dom-s-podnikatelskym-potencialom-vo-vybornej-lokalite"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198662596/15-izbovy-apartman-palisady-pri-prezpalaci-a-hodznamesti.php",
+   "datum": "2026-12-19 13:42",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "1,5 izbový apartmán Palisády pri Prez,paláci a Hodž.námestí",
+   "cena": 850,
+   "cena_text": "Cena: 850 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 31.0,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198662596/15-izbovy-apartman-palisady-pri-prezpalaci-a-hodznamesti.php"
   }
  ],
- "aktualizovane": "2026-12-19 13:32",
- "pocet": 10
+ "aktualizovane": "2026-12-19 13:42",
+ "pocet": 11
 }
