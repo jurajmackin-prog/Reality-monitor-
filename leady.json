@@ -499,8 +499,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198672378/podnajom.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jucvslce6ni/pedaj-velky-slnecny-1-izbovy-byt-priamo-v-starom-meste-v-bratislave",
+   "datum": "2026-12-19 21:02",
+   "typ": "Predaj",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "Pedaj veľký slnečný 1 izbový byt priamo v Starom meste v Bratislave",
+   "cena": 285000,
+   "cena_text": "285000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 40.0,
+   "izby": 1,
+   "cena_m2": 7125,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuCVSLCe6Ni/pedaj-velky-slnecny-1-izbovy-byt-priamo-v-starom-meste-v-bratislave"
   }
  ],
- "aktualizovane": "2026-12-19 20:51",
- "pocet": 25
+ "aktualizovane": "2026-12-19 21:02",
+ "pocet": 26
 }
