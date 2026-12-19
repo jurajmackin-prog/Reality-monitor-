@@ -159,8 +159,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198088633/svetly-2i-byt-v-novostavbe-kopcianka-s-balkonom-a-parkovanim.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198657144/2-izbovy-byt-v-novostavbe-kopcianka.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198661695/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php",
+   "datum": "2026-12-19 13:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Ponúkam 3 izbový byt, Hlavná ul.,Nové Mestom, širšie centrum",
+   "cena": 660,
+   "cena_text": "Cena: 660 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 79.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198633757/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198661695/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php"
   }
  ],
- "aktualizovane": "2026-12-19 12:51",
- "pocet": 8
+ "aktualizovane": "2026-12-19 13:02",
+ "pocet": 9
 }
