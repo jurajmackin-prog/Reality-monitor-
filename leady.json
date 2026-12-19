@@ -39,8 +39,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198649336/pozemok-pri-jazere.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198651213/3i-byt-bratislava-nove-mesto-kramare.php",
+   "datum": "2026-12-19 07:21",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "3i byt Bratislava Nové Mesto - Kramáre",
+   "cena": 980,
+   "cena_text": "Cena: 980 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 79.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198139247/na-prenajom-2-izbovy-byt-bratislava-nove-mesto.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198651213/3i-byt-bratislava-nove-mesto-kramare.php"
   }
  ],
- "aktualizovane": "2026-12-19 07:11",
- "pocet": 2
+ "aktualizovane": "2026-12-19 07:21",
+ "pocet": 3
 }
