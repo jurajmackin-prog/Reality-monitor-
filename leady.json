@@ -59,8 +59,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198139247/na-prenajom-2-izbovy-byt-bratislava-nove-mesto.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198651213/3i-byt-bratislava-nove-mesto-kramare.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jujkb9dztqw/garzonka-sustekova-29-petrzalka-bratislava",
+   "datum": "2026-12-19 07:51",
+   "typ": "Nájom",
+   "druh": "Garsónka",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Garzónka Šustekova 29, Petržalka, Bratislava",
+   "cena": 500,
+   "cena_text": "500 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 23.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuJKb9dztqW/garzonka-sustekova-29-petrzalka-bratislava"
   }
  ],
- "aktualizovane": "2026-12-19 07:41",
- "pocet": 3
+ "aktualizovane": "2026-12-19 07:51",
+ "pocet": 4
 }
