@@ -372,7 +372,7 @@ def find_next_page(page_html, page_url):
 
 
 KONTAKT_RE = re.compile(
-    r"((?:\+|00)\d{3}[\d \u00a0/.-]{6,}\d|(?<![\d.,])0\d{1,3}[ \u00a0/.-]?\d{2,3}[ \u00a0/.-]?\d{2,3}(?:[ \u00a0/.-]?\d{2,3})?(?![\d.,]))|([\w.+-]+@[\w-]+\.[\w.]+)|(tel\.?|telef[oó]n|mobil|kontakt)\s*:?", re.I)
+    r"((?:\+|00)\d{3}[\d \u00a0/.-]{6,}\d|(?<![\d.,])0\d{1,3}[ \u00a0/.-]?\d{2,3}[ \u00a0/.-]?\d{2,3}(?:[ \u00a0/.-]?\d{2,3})?(?![\d.,]))|([\w.+-]+@[\w-]+\.[\w.]+)|(?<!\w)(tel\b\.?|telef[oó]n\b|mobil\b|kontakt\b)\s*:?", re.I)
 PLOCHA_RE = re.compile(r"(\d{1,3}(?:[ \u00a0]\d{3})*(?:[.,]\d+)?|\d+(?:[.,]\d+)?)\s*(?:m²|m2|m\^2|㎡)", re.I)
 IZBY_RE = re.compile(r"(\d)\s*[-–]?\s*(?:izb|izbov|i\b|-i\b)", re.I)
 
