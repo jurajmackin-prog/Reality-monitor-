@@ -459,8 +459,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198555772/pod-biskupice-2-izb-byt-garaz-v-novostavbe.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198670876/pod-biskupice-2-izb-byt-aj-garaz-v-novostavbe.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198672469/rodinny-dom.php",
+   "datum": "2026-12-19 20:51",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Galanta",
+   "kraj": "Trnavský kraj",
+   "obec": "Galanta",
+   "nazov": "Rodinný dom",
+   "cena": 260000,
+   "cena_text": "Cena: 260 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 363.0,
+   "izby": 4,
+   "cena_m2": 716,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198672469/rodinny-dom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198672378/podnajom.php",
+   "datum": "2026-12-19 20:51",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Podnajom",
+   "cena": 400,
+   "cena_text": "Cena: 400 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 21.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198672378/podnajom.php"
   }
  ],
- "aktualizovane": "2026-12-19 20:41",
- "pocet": 23
+ "aktualizovane": "2026-12-19 20:51",
+ "pocet": 25
 }
