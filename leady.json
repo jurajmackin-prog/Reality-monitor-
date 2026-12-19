@@ -299,8 +299,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198137185/stare-mesto-ba.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198664324/strazene-garazove-statia-ba-stare-mesto.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juo2zzwtup3/kompletne-zariadeny-2i-byt-pri-trnavskom-myte",
+   "datum": "2026-12-19 15:02",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Nové Mesto",
+   "nazov": "Kompletne zariadený 2i byt pri Trnavskom mýte",
+   "cena": 850,
+   "cena_text": "850 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 55.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198545061/kompletne-zariadeny-2-izbovy-byt-v-novom-meste.php",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuO2ZZwTUp3/kompletne-zariadeny-2i-byt-pri-trnavskom-myte"
   }
  ],
- "aktualizovane": "2026-12-19 14:52",
- "pocet": 15
+ "aktualizovane": "2026-12-19 15:02",
+ "pocet": 16
 }
