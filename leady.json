@@ -79,8 +79,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuJKb9dztqW/garzonka-sustekova-29-petrzalka-bratislava"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198652840/predaj-rodinny-dom-107-m-stupava-lesna.php",
+   "datum": "2026-12-19 08:11",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Stupava",
+   "nazov": "Predaj, rodinný dom, 107 m², Stupava, Lesná",
+   "cena": 549900,
+   "cena_text": "Cena: 549 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 107.0,
+   "izby": null,
+   "cena_m2": 5139,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197941563/predaj-rodinny-dom-107-m-stupava-lesna.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198652840/predaj-rodinny-dom-107-m-stupava-lesna.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198652652/apartman-v-ciferi.php",
+   "datum": "2026-12-19 08:11",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Cífer",
+   "nazov": "Apartmán v Cíferi",
+   "cena": 500,
+   "cena_text": "Cena: 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 110.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198652652/apartman-v-ciferi.php"
   }
  ],
- "aktualizovane": "2026-12-19 08:01",
- "pocet": 4
+ "aktualizovane": "2026-12-19 08:11",
+ "pocet": 6
 }
