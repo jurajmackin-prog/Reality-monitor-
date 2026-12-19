@@ -139,8 +139,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198655541/dvojpodlazny-dom-na-hradnom-kopci-s-dvojgarazou-stare-mesto.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198657144/2-izbovy-byt-v-novostavbe-kopcianka.php",
+   "datum": "2026-12-19 10:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "2-izbový byt v novostavbe Kopčianka",
+   "cena": 710,
+   "cena_text": "Cena: 710 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 51.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198088633/svetly-2i-byt-v-novostavbe-kopcianka-s-balkonom-a-parkovanim.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198657144/2-izbovy-byt-v-novostavbe-kopcianka.php"
   }
  ],
- "aktualizovane": "2026-12-19 10:22",
- "pocet": 7
+ "aktualizovane": "2026-12-19 10:32",
+ "pocet": 8
 }
