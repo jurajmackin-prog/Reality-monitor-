@@ -19,8 +19,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197978035/rekreacny-pozemok-783-m-modra-snaudy-mobilny-dom.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198649215/rekreacny-pozemok-783-m-modra-snaudy-mobilny-dom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198649336/pozemok-pri-jazere.php",
+   "datum": "2026-12-19 05:51",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Pozemok pri jazere",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 430.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198649336/pozemok-pri-jazere.php"
   }
  ],
- "aktualizovane": "2026-12-19 05:48",
- "pocet": 1
+ "aktualizovane": "2026-12-19 05:51",
+ "pocet": 2
 }
