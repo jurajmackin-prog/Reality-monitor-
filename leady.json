@@ -359,8 +359,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198633757/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198667020/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198668073/pozemok-vymera-218-m2-sirka-16-m.php",
+   "datum": "2026-12-19 17:32",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "Pozemok výmera 218 m2, šírka 16 m.",
+   "cena": 25000,
+   "cena_text": "Cena: 25 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 218.0,
+   "izby": null,
+   "cena_m2": 115,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197937507/pozemok-vymera-218-m2-sirka-16-m.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198668073/pozemok-vymera-218-m2-sirka-16-m.php"
   }
  ],
- "aktualizovane": "2026-12-19 17:21",
- "pocet": 18
+ "aktualizovane": "2026-12-19 17:32",
+ "pocet": 19
 }
