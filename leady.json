@@ -1519,8 +1519,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198702645/prenajom-bytu-s-terasou-polianky.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198703028/prenajmem-garaz-na-kocelovej-ul.php",
+   "datum": "2026-12-20 22:21",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "prenajmem garaz na Kocelovej ul.",
+   "cena": 100,
+   "cena_text": "Cena: 100 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 14.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198703028/prenajmem-garaz-na-kocelovej-ul.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juepnjmbkkw/spevnena-plocha-podunajske-biskupice",
+   "datum": "2026-12-20 22:21",
+   "typ": "Nájom",
+   "druh": "Sad",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Podunajské Biskupice",
+   "nazov": "Spevnená plocha Podunajske Biskupice",
+   "cena": 780,
+   "cena_text": "780 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 600.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198172313/spevnena-plocha-podunajske-biskupice.php",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuepNJmBKkW/spevnena-plocha-podunajske-biskupice"
   }
  ],
- "aktualizovane": "2026-12-20 22:11",
- "pocet": 76
+ "aktualizovane": "2026-12-20 22:21",
+ "pocet": 78
 }
