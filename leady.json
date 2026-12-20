@@ -1219,8 +1219,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JupIU3RlsJt/2i-byt-s-balkonom-58-m2-ba-stare-mesto-zahradnicka-parkovanie-vo-dvore"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198700663/dam-do-prenajmu-parkovacie-statie-na-drotarskej-ceste-v-brat.php",
+   "datum": "2026-12-20 20:11",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Dam do prenajmu parkovacie statie na Drotarskej ceste v Brat",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197957069/dam-do-prenajmu-parkovacie-statie-na-drotarskej-ceste-v-brat.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198700663/dam-do-prenajmu-parkovacie-statie-na-drotarskej-ceste-v-brat.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juwrhc5rzqc/na-prenajom-15izbovy-byt-s-balkonom-a-klimatizaciou",
+   "datum": "2026-12-20 20:11",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Nové Mesto",
+   "nazov": "Na prenájom –1,5izbový byt s balkónom a klimatizáciou",
+   "cena": 750,
+   "cena_text": "750 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 42.0,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuwRhc5rZQC/na-prenajom-15izbovy-byt-s-balkonom-a-klimatizaciou"
   }
  ],
- "aktualizovane": "2026-12-20 20:02",
- "pocet": 61
+ "aktualizovane": "2026-12-20 20:11",
+ "pocet": 63
 }
