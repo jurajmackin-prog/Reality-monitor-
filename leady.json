@@ -599,8 +599,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197943380/slnecny-rovinaty-pozemok-16-340-m2-pri-pezinku-na-predaj.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198675480/slnecny-rovinaty-pozemok-16-340-m2-pri-pezinku-na-predaj.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198677997/prenajom-rodinneho-domu-v-stupave.php",
+   "datum": "2026-12-20 07:11",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "",
+   "nazov": "Prenájom rodinného domu v Stupave",
+   "cena": 2800,
+   "cena_text": "Cena: 2 800 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 573.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198677997/prenajom-rodinneho-domu-v-stupave.php"
   }
  ],
- "aktualizovane": "2026-12-20 07:01",
- "pocet": 30
+ "aktualizovane": "2026-12-20 07:11",
+ "pocet": 31
 }
