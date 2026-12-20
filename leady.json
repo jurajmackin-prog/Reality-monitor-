@@ -659,8 +659,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198175436/letisko-bratislava-parkovanie-bts-parking.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198683959/parkovanie-letisko-bratislava-parking.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198684453/tiny-house-zlate-piesky-50m-jazero-pozemok-250m2-3d-pre.php",
+   "datum": "2026-12-20 10:21",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Zlaté",
+   "nazov": "Tiny House - Zlaté piesky (50m jazero) pozemok 250m2, 3D pre",
+   "cena": 140000,
+   "cena_text": "Cena: 140 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 250.0,
+   "izby": null,
+   "cena_m2": 560,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198015848/tiny-house-zlate-piesky-50m-jazero-pozemok-250m2-3d-pre.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198684453/tiny-house-zlate-piesky-50m-jazero-pozemok-250m2-3d-pre.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198684510/prenajom-garaze-cubicon.php",
+   "datum": "2026-12-20 10:21",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "PRENÁJOM GARÁŽE Cubicon",
+   "cena": 100,
+   "cena_text": "Cena: 100 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198684510/prenajom-garaze-cubicon.php"
   }
  ],
- "aktualizovane": "2026-12-20 10:11",
- "pocet": 33
+ "aktualizovane": "2026-12-20 10:21",
+ "pocet": 35
 }
