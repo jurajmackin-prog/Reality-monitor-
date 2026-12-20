@@ -1579,8 +1579,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198703213/prenajom-4-izboveho-bytu-pre-dievcata-tupolevova-ba.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198703590/halo-reality-prenajom-trojizbovy-byt-bratislava-ruzinov.php",
+   "datum": "2026-12-20 23:21",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "HALO reality - Prenájom, trojizbový byt Bratislava Ružinov,",
+   "cena": 1150,
+   "cena_text": "Cena: 1 150 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 76.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198703590/halo-reality-prenajom-trojizbovy-byt-bratislava-ruzinov.php"
   }
  ],
- "aktualizovane": "2026-12-20 23:11",
- "pocet": 79
+ "aktualizovane": "2026-12-20 23:21",
+ "pocet": 80
 }
