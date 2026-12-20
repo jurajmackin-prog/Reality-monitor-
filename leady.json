@@ -1179,8 +1179,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198633757/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198697278/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198697842/prenajmem-zariadeny-2-izbovy-byt-v-novostavbe-s-parkovanim.php",
+   "datum": "2026-12-20 18:11",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Miloslavov",
+   "nazov": "Prenajmem zariadený 2-izbový byt v novostavbe s parkovaním",
+   "cena": 750,
+   "cena_text": "Cena: 750 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 58.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198594937/2-izbovy-zariadeny-byt-s-320m2-pozemkom-a-parkovanim.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198697842/prenajmem-zariadeny-2-izbovy-byt-v-novostavbe-s-parkovanim.php"
   }
  ],
- "aktualizovane": "2026-12-20 18:02",
- "pocet": 59
+ "aktualizovane": "2026-12-20 18:11",
+ "pocet": 60
 }
