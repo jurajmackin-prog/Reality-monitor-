@@ -819,8 +819,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198687460/prenajom-priestranny-2i-byt-zipava-stupava.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju5yjcpfzal/novy-modularny-dom-domiohome-37-m2-s-pozemkom-341-m2-gabcikovo-104-900-euro",
+   "datum": "2026-12-20 12:02",
+   "typ": "Predaj",
+   "druh": "Parkovacie miesto",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Gabčíkovo",
+   "nazov": "NOVÝ MODULÁRNY DOM DOMIOHOME 37 m² S POZEMKOM 341 m² – GABČÍKOVO – 104 900 €",
+   "cena": 104900,
+   "cena_text": "104900 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 37.0,
+   "izby": null,
+   "cena_m2": 2835,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju5YJCpfZal/novy-modularny-dom-domiohome-37-m2-s-pozemkom-341-m2-gabcikovo-104-900-euro"
   }
  ],
- "aktualizovane": "2026-12-20 11:51",
- "pocet": 41
+ "aktualizovane": "2026-12-20 12:02",
+ "pocet": 42
 }
