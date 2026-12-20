@@ -1059,8 +1059,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198692919/predam-pozemok-700-m-hamuliakovo-vrbova-ulica.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198694452/bosen-5-izbovy-rodinny-dom-bazen-hostovsky-domcek-poze.php",
+   "datum": "2026-12-20 15:52",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Stupava",
+   "nazov": "BOSEN | 5 izbový rodinný dom, bazén , hosťovský domček, poze",
+   "cena": 599000,
+   "cena_text": "Cena: 599 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 100.0,
+   "izby": 5,
+   "cena_m2": 5990,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198694452/bosen-5-izbovy-rodinny-dom-bazen-hostovsky-domcek-poze.php"
   }
  ],
- "aktualizovane": "2026-12-20 15:41",
- "pocet": 53
+ "aktualizovane": "2026-12-20 15:52",
+ "pocet": 54
 }
