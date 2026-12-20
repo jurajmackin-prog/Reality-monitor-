@@ -1559,8 +1559,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198172313/spevnena-plocha-podunajske-biskupice.php",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuepNJmBKkW/spevnena-plocha-podunajske-biskupice"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198703213/prenajom-4-izboveho-bytu-pre-dievcata-tupolevova-ba.php",
+   "datum": "2026-12-20 22:51",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Prenájom 4-izbového bytu pre dievčatá Tupolevova, BA",
+   "cena": 330,
+   "cena_text": "Cena: 330 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 38.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198703213/prenajom-4-izboveho-bytu-pre-dievcata-tupolevova-ba.php"
   }
  ],
- "aktualizovane": "2026-12-20 22:41",
- "pocet": 78
+ "aktualizovane": "2026-12-20 22:51",
+ "pocet": 79
 }
