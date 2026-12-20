@@ -559,8 +559,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198674793/na-predaj-stavebny-pozemok-1025-m2-vo-svatom-jure.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198675063/predam-pozemky-v-lozorne.php",
+   "datum": "2026-12-20 01:41",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Lesné",
+   "nazov": "Predám pozemky v Lozorne",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 1651.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198675063/predam-pozemky-v-lozorne.php"
   }
  ],
- "aktualizovane": "2026-12-20 01:32",
- "pocet": 28
+ "aktualizovane": "2026-12-20 01:41",
+ "pocet": 29
 }
