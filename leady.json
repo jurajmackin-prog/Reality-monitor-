@@ -839,8 +839,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju5YJCpfZal/novy-modularny-dom-domiohome-37-m2-s-pozemkom-341-m2-gabcikovo-104-900-euro"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/julehraquum/prenajmem-3-izb-byt-v-lokalite-devinsky-dvor-v-bratislave-devinskej-novej-vsi",
+   "datum": "2026-12-20 12:45",
+   "typ": "Nájom",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Devínska Nová Ves",
+   "nazov": "Prenajmem 3-izb. byt v lokalite Devínsky Dvor v Bratislave – Devínskej Novej Vsi",
+   "cena": 850,
+   "cena_text": "850 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 79.48,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198688965/prenajmem-3-izb-byt-v-bratislave-devinskej-novej-vsi.php",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JulehRAQUUM/prenajmem-3-izb-byt-v-lokalite-devinsky-dvor-v-bratislave-devinskej-novej-vsi"
   }
  ],
- "aktualizovane": "2026-12-20 12:41",
- "pocet": 42
+ "aktualizovane": "2026-12-20 12:45",
+ "pocet": 43
 }
