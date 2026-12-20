@@ -699,8 +699,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198684510/prenajom-garaze-cubicon.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198684886/na-prenajom-garzonka-ul-luzna-24m2-p35-zariadena-nov.php",
+   "datum": "2026-12-20 10:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Na prenájom, garzonka, ul. Lužná, 24m2, p.3/5, zariadená nov",
+   "cena": 560,
+   "cena_text": "Cena: 560 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 24.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198684886/na-prenajom-garzonka-ul-luzna-24m2-p35-zariadena-nov.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198684734/na-prenajom-moderny-3izb-azalkova-79m2-loggia-p37-kom.php",
+   "datum": "2026-12-20 10:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Na prenájom moderný 3izb, Azalkova, 79m2, loggia, p.3/7, kom",
+   "cena": 900,
+   "cena_text": "Cena: 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 79.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198684734/na-prenajom-moderny-3izb-azalkova-79m2-loggia-p37-kom.php"
   }
  ],
- "aktualizovane": "2026-12-20 10:21",
- "pocet": 35
+ "aktualizovane": "2026-12-20 10:32",
+ "pocet": 37
 }
