@@ -1079,8 +1079,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198694452/bosen-5-izbovy-rodinny-dom-bazen-hostovsky-domcek-poze.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju1elmacctv/predam-pozemok-v-priemyselnej-zone-galanta",
+   "datum": "2026-12-20 16:11",
+   "typ": "Predaj",
+   "druh": "Sad",
+   "okres": "Galanta",
+   "kraj": "Trnavský kraj",
+   "obec": "Galanta",
+   "nazov": "Predám pozemok v priemyselnej zóne - Galanta",
+   "cena": 1667700,
+   "cena_text": "1667700 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 27795.0,
+   "izby": null,
+   "cena_m2": 60,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju1elMacCTv/predam-pozemok-v-priemyselnej-zone-galanta"
   }
  ],
- "aktualizovane": "2026-12-20 16:02",
- "pocet": 54
+ "aktualizovane": "2026-12-20 16:11",
+ "pocet": 55
 }
