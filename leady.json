@@ -1259,8 +1259,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuwRhc5rZQC/na-prenajom-15izbovy-byt-s-balkonom-a-klimatizaciou"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jurjplmvzsp/4-izbovy-bungalov-so-zahradou-pri-dunajskej-hradzi-ruzinov",
+   "datum": "2026-12-20 20:42",
+   "typ": "Predaj",
+   "druh": "Rodinný dom",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "4-izbový bungalov so záhradou pri dunajskej hrádzi | Ružinov",
+   "cena": 850000,
+   "cena_text": "850000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 110.0,
+   "izby": 4,
+   "cena_m2": 7727,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JurjpLmVZsP/4-izbovy-bungalov-so-zahradou-pri-dunajskej-hradzi-ruzinov"
   }
  ],
- "aktualizovane": "2026-12-20 20:32",
- "pocet": 63
+ "aktualizovane": "2026-12-20 20:42",
+ "pocet": 64
 }
