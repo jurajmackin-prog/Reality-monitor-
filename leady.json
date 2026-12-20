@@ -539,8 +539,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198593943/parkovacie-miesto.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198672682/prenajmem-parkovacie-miesto-slnecnice.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198674793/na-predaj-stavebny-pozemok-1025-m2-vo-svatom-jure.php",
+   "datum": "2026-12-20 00:31",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Svätý Jur",
+   "nazov": "Stavebný pozemok vo Svätom Jure pod lesom – ideálne miesto",
+   "cena": 349000,
+   "cena_text": "Cena: 349 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 1025.0,
+   "izby": 2,
+   "cena_m2": 340,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198674793/na-predaj-stavebny-pozemok-1025-m2-vo-svatom-jure.php"
   }
  ],
- "aktualizovane": "2026-12-20 00:22",
- "pocet": 27
+ "aktualizovane": "2026-12-20 00:31",
+ "pocet": 28
 }
