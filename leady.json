@@ -619,8 +619,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198677997/prenajom-rodinneho-domu-v-stupave.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198679392/kostoliste-pod-lesom-iii-na-predaj.php",
+   "datum": "2026-12-20 08:02",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Kostolište",
+   "nazov": "Kostoliste, Pod lesom III na predaj",
+   "cena": 129600,
+   "cena_text": "Cena: 129 600 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 648.0,
+   "izby": null,
+   "cena_m2": 200,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198679392/kostoliste-pod-lesom-iii-na-predaj.php"
   }
  ],
- "aktualizovane": "2026-12-20 07:51",
- "pocet": 31
+ "aktualizovane": "2026-12-20 08:02",
+ "pocet": 32
 }
