@@ -899,8 +899,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198228073/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198690451/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jug2mvyflyk/prenajom-pozemku-v-komercnej-zone-elektrarenska-1-bratislava-nove-mesto",
+   "datum": "2026-12-20 14:12",
+   "typ": "Nájom",
+   "druh": "Komerčná zóna",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Nové Mesto",
+   "nazov": "Prenájom pozemku v komerčnej zóne – Elektrárenská 1, Bratislava-Nové Mesto",
+   "cena": 700,
+   "cena_text": "700 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 575.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuG2MvyFlyK/prenajom-pozemku-v-komercnej-zone-elektrarenska-1-bratislava-nove-mesto"
   }
  ],
- "aktualizovane": "2026-12-20 14:02",
- "pocet": 45
+ "aktualizovane": "2026-12-20 14:12",
+ "pocet": 46
 }
