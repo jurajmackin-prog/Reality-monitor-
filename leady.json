@@ -999,8 +999,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198223592/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198691876/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198692689/pozemky-v-up-bratislava-podunajske-biskupice-svornosti.php",
+   "datum": "2026-12-20 14:40",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Pozemky v ÚP - Bratislava - Podunajské Biskupice - Svornosti",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": 3113.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198692689/pozemky-v-up-bratislava-podunajske-biskupice-svornosti.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198692684/pozemok-bratislava-podunajske-biskupice.php",
+   "datum": "2026-12-20 14:40",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Podunajské Biskupice",
+   "nazov": "Pozemky v Podunajských Biskupiciach – Lieskovec, pri R4",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": 14659.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198692684/pozemok-bratislava-podunajske-biskupice.php"
   }
  ],
- "aktualizovane": "2026-12-20 14:22",
- "pocet": 50
+ "aktualizovane": "2026-12-20 14:40",
+ "pocet": 52
 }
