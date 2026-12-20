@@ -779,8 +779,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198685493/prenajimam-parkovacie-statie.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/julzuamcppv/svelty-2-izbovy-byt-v-nuppu-ruusu-ruzinov",
+   "datum": "2026-12-20 11:02",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Sveltý 2 izbový byt v Nuppu Ruusu Ružinov",
+   "cena": 299000,
+   "cena_text": "299000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 51.0,
+   "izby": 2,
+   "cena_m2": 5863,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuLzUaMcpPV/svelty-2-izbovy-byt-v-nuppu-ruusu-ruzinov"
   }
  ],
- "aktualizovane": "2026-12-20 10:51",
- "pocet": 39
+ "aktualizovane": "2026-12-20 11:02",
+ "pocet": 40
 }
