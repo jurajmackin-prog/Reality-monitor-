@@ -579,8 +579,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198675063/predam-pozemky-v-lozorne.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198675480/slnecny-rovinaty-pozemok-16-340-m2-pri-pezinku-na-predaj.php",
+   "datum": "2026-12-20 04:12",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Šenkvice",
+   "nazov": "Slnečný rovinatý pozemok 16 340 m2 pri Pezinku na predaj",
+   "cena": 43350,
+   "cena_text": "Cena: 43 350 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 16340.0,
+   "izby": null,
+   "cena_m2": 3,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197943380/slnecny-rovinaty-pozemok-16-340-m2-pri-pezinku-na-predaj.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198675480/slnecny-rovinaty-pozemok-16-340-m2-pri-pezinku-na-predaj.php"
   }
  ],
- "aktualizovane": "2026-12-20 04:02",
- "pocet": 29
+ "aktualizovane": "2026-12-20 04:12",
+ "pocet": 30
 }
