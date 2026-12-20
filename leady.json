@@ -1139,8 +1139,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198695363/180m2-viacucelovy-pozemok-na-prenajom-turbinov.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juom-rff-zy/prenajom-2-izboveho-bytu-v-petrzalke",
+   "datum": "2026-12-20 17:33",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Prenájom 2 izbového bytu v Petržalke",
+   "cena": 1090,
+   "cena_text": "1090 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 54.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuOM-RFf-zY/prenajom-2-izboveho-bytu-v-petrzalke"
   }
  ],
- "aktualizovane": "2026-12-20 17:31",
- "pocet": 57
+ "aktualizovane": "2026-12-20 17:33",
+ "pocet": 58
 }
