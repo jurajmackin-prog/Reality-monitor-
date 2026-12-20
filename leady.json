@@ -1199,8 +1199,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198594937/2-izbovy-zariadeny-byt-s-320m2-pozemkom-a-parkovanim.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198697842/prenajmem-zariadeny-2-izbovy-byt-v-novostavbe-s-parkovanim.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jupiu3rlsjt/2i-byt-s-balkonom-58-m2-ba-stare-mesto-zahradnicka-parkovanie-vo-dvore",
+   "datum": "2026-12-20 19:32",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "2i byt s balkónom, 58 m² – BA, Staré Mesto, Záhradnícka – parkovanie vo dvore",
+   "cena": 265000,
+   "cena_text": "265000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 58.0,
+   "izby": 2,
+   "cena_m2": 4569,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JupIU3RlsJt/2i-byt-s-balkonom-58-m2-ba-stare-mesto-zahradnicka-parkovanie-vo-dvore"
   }
  ],
- "aktualizovane": "2026-12-20 19:21",
- "pocet": 60
+ "aktualizovane": "2026-12-20 19:32",
+ "pocet": 61
 }
