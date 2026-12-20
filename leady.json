@@ -859,8 +859,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198688965/prenajmem-3-izb-byt-v-bratislave-devinskej-novej-vsi.php",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JulehRAQUUM/prenajmem-3-izb-byt-v-lokalite-devinsky-dvor-v-bratislave-devinskej-novej-vsi"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juwo5js1p2i/na-prenajom-stylovy-1-izbovy-byt-so-zahradou",
+   "datum": "2026-12-20 13:12",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Na prenájom Štýlový 1-izbový byt so záhradou",
+   "cena": 770,
+   "cena_text": "770 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 35.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuwO5JS1p2I/na-prenajom-stylovy-1-izbovy-byt-so-zahradou"
   }
  ],
- "aktualizovane": "2026-12-20 13:01",
- "pocet": 43
+ "aktualizovane": "2026-12-20 13:12",
+ "pocet": 44
 }
