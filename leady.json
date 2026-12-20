@@ -1159,8 +1159,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuOM-RFf-zY/prenajom-2-izboveho-bytu-v-petrzalke"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198697278/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php",
+   "datum": "2026-12-20 17:52",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Ponúkam 3 izbový byt, Hlavná ul.,Nové Mestom, širšie centrum",
+   "cena": 660,
+   "cena_text": "Cena: 660 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 70.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198633757/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198697278/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php"
   }
  ],
- "aktualizovane": "2026-12-20 17:41",
- "pocet": 58
+ "aktualizovane": "2026-12-20 17:52",
+ "pocet": 59
 }
