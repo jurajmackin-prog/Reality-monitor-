@@ -1099,8 +1099,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju1elMacCTv/predam-pozemok-v-priemyselnej-zone-galanta"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198695403/2-izbovy-byt-narcisova-2-ruzinov-bratislava.php",
+   "datum": "2026-12-20 16:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "2 izbový byt, Narcisova 2, Ružinov, Bratislava",
+   "cena": 850,
+   "cena_text": "Cena: 850 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 54.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198695403/2-izbovy-byt-narcisova-2-ruzinov-bratislava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198695363/180m2-viacucelovy-pozemok-na-prenajom-turbinov.php",
+   "datum": "2026-12-20 16:22",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "180m2-Viacúčelový pozemok na prenájom - Turbínov",
+   "cena": 500,
+   "cena_text": "Cena: 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 180.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198695363/180m2-viacucelovy-pozemok-na-prenajom-turbinov.php"
   }
  ],
- "aktualizovane": "2026-12-20 16:11",
- "pocet": 55
+ "aktualizovane": "2026-12-20 16:22",
+ "pocet": 57
 }
