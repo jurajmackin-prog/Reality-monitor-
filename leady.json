@@ -739,8 +739,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198684734/na-prenajom-moderny-3izb-azalkova-79m2-loggia-p37-kom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198685281/novostavba-skalica.php",
+   "datum": "2026-12-20 10:51",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Skalica",
+   "nazov": "Novostavba Skalica",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 220.0,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198685281/novostavba-skalica.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198685493/prenajimam-parkovacie-statie.php",
+   "datum": "2026-12-20 10:51",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Prenajímam parkovacie státie",
+   "cena": 130,
+   "cena_text": "Cena za jedno auto 130 eur",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198685493/prenajimam-parkovacie-statie.php"
   }
  ],
- "aktualizovane": "2026-12-20 10:41",
- "pocet": 37
+ "aktualizovane": "2026-12-20 10:51",
+ "pocet": 39
 }
