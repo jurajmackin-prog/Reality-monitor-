@@ -1039,8 +1039,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198692684/pozemok-bratislava-podunajske-biskupice.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198692919/predam-pozemok-700-m-hamuliakovo-vrbova-ulica.php",
+   "datum": "2026-12-20 14:51",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Hamuliakovo",
+   "nazov": "Predám pozemok 700 m² – Hamuliakovo, Vrbová ulica",
+   "cena": 245000,
+   "cena_text": "Cena: 245 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 700.0,
+   "izby": null,
+   "cena_m2": 350,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198692919/predam-pozemok-700-m-hamuliakovo-vrbova-ulica.php"
   }
  ],
- "aktualizovane": "2026-12-20 14:41",
- "pocet": 52
+ "aktualizovane": "2026-12-20 14:51",
+ "pocet": 53
 }
