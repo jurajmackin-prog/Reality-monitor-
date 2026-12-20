@@ -1499,8 +1499,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuZRNpSszRp/priestranny-1-izbovy-byt-rinok-raca-46-m2-presklena-loggia-garazove-statie-bez-provizie-rk"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198702645/prenajom-bytu-s-terasou-polianky.php",
+   "datum": "2026-12-20 22:01",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Kuchyňa",
+   "nazov": "Prenájom bytu s terasou – Polianky",
+   "cena": 800,
+   "cena_text": "Cena: 800 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 73.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198702645/prenajom-bytu-s-terasou-polianky.php"
   }
  ],
- "aktualizovane": "2026-12-20 21:51",
- "pocet": 75
+ "aktualizovane": "2026-12-20 22:01",
+ "pocet": 76
 }
