@@ -2339,8 +2339,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198729274/prenajom-3-izbovy-byt-ba-petrzalka.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jub745uptnh/nizkoenergeticka-usporna-novostavba-pri-jazere-s-nadhernym-vyhladom-na-green-v-strazenom-nadstandartnom-areali-green-residence",
+   "datum": "2026-12-21 16:41",
+   "typ": "Predaj",
+   "druh": "Rodinný dom",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Nízkoenergetická úsporná novostavba pri jazere s nádherným výhľadom na Green v stráženom nadštandartnom areáli Green Residence",
+   "cena": 335000,
+   "cena_text": "335000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 90.0,
+   "izby": null,
+   "cena_m2": 3722,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Jub745Uptnh/nizkoenergeticka-usporna-novostavba-pri-jazere-s-nadhernym-vyhladom-na-green-v-strazenom-nadstandartnom-areali-green-residence"
   }
  ],
- "aktualizovane": "2026-12-21 16:32",
- "pocet": 117
+ "aktualizovane": "2026-12-21 16:41",
+ "pocet": 118
 }
