@@ -1679,8 +1679,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198704968/reality.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198707643/predam-pozemok-pezinok-ku-grinava.php",
+   "datum": "2026-12-21 06:02",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Predám pozemok Pezinok, k.ú. Grinava",
+   "cena": 49999,
+   "cena_text": "Cena: 49 999 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 955.0,
+   "izby": null,
+   "cena_m2": 52,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198707643/predam-pozemok-pezinok-ku-grinava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198707657/prenajom-pozemku-zahrady-pezinok-cast-grinava.php",
+   "datum": "2026-12-21 06:02",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Prenajom pozemku zahrady Pezinok cast Grinava",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 200.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198707657/prenajom-pozemku-zahrady-pezinok-cast-grinava.php"
   }
  ],
- "aktualizovane": "2026-12-21 05:51",
- "pocet": 84
+ "aktualizovane": "2026-12-21 06:02",
+ "pocet": 86
 }
