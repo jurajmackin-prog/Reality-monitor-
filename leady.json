@@ -1859,8 +1859,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198715371/priestranny-3-izb-byt-s-loggiou-po-rekonstrukcii.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju4l01y5bb4/bez-maklerov-predam-moderny-byt-v-lokalite-petrzalka-id-106001",
+   "datum": "2026-12-21 09:41",
+   "typ": "Predaj",
+   "druh": "4 izbový byt",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Bez maklérov predám moderný byt v lokalite Petržalka ID 106001",
+   "cena": 349000,
+   "cena_text": "349000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 88.0,
+   "izby": 4,
+   "cena_m2": 3966,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju4l01Y5bb4/bez-maklerov-predam-moderny-byt-v-lokalite-petrzalka-id-106001"
   }
  ],
- "aktualizovane": "2026-12-21 09:33",
- "pocet": 93
+ "aktualizovane": "2026-12-21 09:41",
+ "pocet": 94
 }
