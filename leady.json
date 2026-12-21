@@ -2279,8 +2279,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198197191/chata-na-prenajom-nad-modru-3km.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198728673/chata-na-prenajom-nad-modru-3km.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198728993/hladam-prenajom.php",
+   "datum": "2026-12-21 16:21",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Hľadám prenajom",
+   "cena": 600,
+   "cena_text": "Cena: 600 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 98.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198728993/hladam-prenajom.php"
   }
  ],
- "aktualizovane": "2026-12-21 16:11",
- "pocet": 114
+ "aktualizovane": "2026-12-21 16:21",
+ "pocet": 115
 }
