@@ -2219,8 +2219,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Jubt34qHCpa/predaj-pozemku-2000-m2"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jukkfqx-eny/priestranny-slnecny-2i-byt-72-m2-sustekova-bez-provizie",
+   "datum": "2026-12-21 15:52",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Priestranný slnečný 2i byt, 72 m², Šustekova – bez provízie",
+   "cena": 800,
+   "cena_text": "800 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 72.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JukkFQx-Eny/priestranny-slnecny-2i-byt-72-m2-sustekova-bez-provizie"
   }
  ],
- "aktualizovane": "2026-12-21 15:42",
- "pocet": 111
+ "aktualizovane": "2026-12-21 15:52",
+ "pocet": 112
 }
