@@ -1599,8 +1599,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198703590/halo-reality-prenajom-trojizbovy-byt-bratislava-ruzinov.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198704008/kapsulovy-mobilny-dom.php",
+   "datum": "2026-12-21 00:11",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Kapsulový ný dom",
+   "cena": 29990,
+   "cena_text": "Cena: 29 990 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 27.0,
+   "izby": null,
+   "cena_m2": 1111,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198704008/kapsulovy-mobilny-dom.php"
   }
  ],
- "aktualizovane": "2026-12-21 00:01",
- "pocet": 80
+ "aktualizovane": "2026-12-21 00:11",
+ "pocet": 81
 }
