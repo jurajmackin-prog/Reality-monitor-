@@ -1819,8 +1819,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198714042/priestranny-3-izbovy-byt-v-novostavbe-ceresne-112-m2.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198714605/garaz-zo-sendvicovych-panelov-6x6.php",
+   "datum": "2026-12-21 08:51",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Dunajská Streda",
+   "nazov": "Garáž zo sendvičových panelov 6x6",
+   "cena": 10760,
+   "cena_text": "Cena: 10 760 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198714605/garaz-zo-sendvicovych-panelov-6x6.php"
   }
  ],
- "aktualizovane": "2026-12-21 08:42",
- "pocet": 91
+ "aktualizovane": "2026-12-21 08:51",
+ "pocet": 92
 }
