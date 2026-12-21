@@ -2179,8 +2179,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198195271/izba-na-prenajom.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198727281/izba-na-prenajom-petrzalka.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju25z28j-jc/moderny-1-izbovy-byt-v-novostavbe-altum-vyhlad-balkon-parkovanie-a-pivnicna-kobka",
+   "datum": "2026-12-21 15:22",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Devínska Nová Ves",
+   "nazov": "Moderný 1-izbový byt v novostavbe ALTUM – výhľad, balkón, parkovanie a pivničná kobka",
+   "cena": 650,
+   "cena_text": "650 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 37.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju25Z28j-jc/moderny-1-izbovy-byt-v-novostavbe-altum-vyhlad-balkon-parkovanie-a-pivnicna-kobka"
   }
  ],
- "aktualizovane": "2026-12-21 15:12",
- "pocet": 109
+ "aktualizovane": "2026-12-21 15:22",
+ "pocet": 110
 }
