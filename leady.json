@@ -1659,8 +1659,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://www.nehnutelnosti.sk/detail/JuQGk2zccWD/slnecny-tehlovy-byt-priamo-v-centre-pezinka)",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuDfOmec4LX/slnecny-3-izbovy-tehlovy-byt-v-centre-pezinka-za-hradbami"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198704968/reality.php",
+   "datum": "2026-12-21 03:11",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Jakubov",
+   "nazov": "REALITY",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 5482.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198704968/reality.php"
   }
  ],
- "aktualizovane": "2026-12-21 03:02",
- "pocet": 83
+ "aktualizovane": "2026-12-21 03:11",
+ "pocet": 84
 }
