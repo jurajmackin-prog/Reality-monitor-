@@ -1779,8 +1779,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197963115/garaz-prenajom-martinengova-bratislava.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198712856/garaz-prenajom-martinengova-bratislava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198713297/na-predaj-4-izbovy-rodinny-dom-s-krbom-a-zahradou-ivanka-p.php",
+   "datum": "2026-12-21 08:21",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Ivanka pri Dunaji",
+   "nazov": "NA PREDAJ 4 izbový rodinný dom s krbom a záhradou, Ivanka p",
+   "cena": 518999,
+   "cena_text": "Cena: 518 999 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 157.0,
+   "izby": 4,
+   "cena_m2": 3306,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198713297/na-predaj-4-izbovy-rodinny-dom-s-krbom-a-zahradou-ivanka-p.php"
   }
  ],
- "aktualizovane": "2026-12-21 08:13",
- "pocet": 89
+ "aktualizovane": "2026-12-21 08:21",
+ "pocet": 90
 }
