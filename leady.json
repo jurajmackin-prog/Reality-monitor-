@@ -1939,8 +1939,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197895780/prenajom-zar-garsonky-po-rek-na-bajkalskej-ul-ruzinov.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198718179/prenajom-zar-garsonky-po-rek-na-bajkalskej-ul-ruzinov.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198718712/novo-zariadeny-2-izb-byt-v-novostavbe-tomasikova.php",
+   "datum": "2026-12-21 10:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "NOVO zariadený 2- izb byt v NOVOSTAVBE, Tomášiková",
+   "cena": 640,
+   "cena_text": "Cena: 640 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 60.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198635182/novostavba-v-ruzinove-2-izb-byt-novo-zariadeny.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198718712/novo-zariadeny-2-izb-byt-v-novostavbe-tomasikova.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198718659/ruzinov-novostavba-2-izb-byt.php",
+   "datum": "2026-12-21 10:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "RUŽINOV NOVOSTAVBA, 2-IZB BYT,",
+   "cena": 650,
+   "cena_text": "Cena: 650 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197953507/2-izb-byt-parking-novostavba-ruzinov.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198718659/ruzinov-novostavba-2-izb-byt.php"
   }
  ],
- "aktualizovane": "2026-12-21 10:22",
- "pocet": 97
+ "aktualizovane": "2026-12-21 10:32",
+ "pocet": 99
 }
