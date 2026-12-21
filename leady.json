@@ -1799,8 +1799,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198713297/na-predaj-4-izbovy-rodinny-dom-s-krbom-a-zahradou-ivanka-p.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198714042/priestranny-3-izbovy-byt-v-novostavbe-ceresne-112-m2.php",
+   "datum": "2026-12-21 08:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "",
+   "nazov": "PRIESTRANNÝ 3-IZBOVÝ BYT V NOVOSTAVBE ČEREŠNE – 112 m2",
+   "cena": 1449,
+   "cena_text": "Cena: 1 449 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 112.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198714042/priestranny-3-izbovy-byt-v-novostavbe-ceresne-112-m2.php"
   }
  ],
- "aktualizovane": "2026-12-21 08:21",
- "pocet": 90
+ "aktualizovane": "2026-12-21 08:32",
+ "pocet": 91
 }
