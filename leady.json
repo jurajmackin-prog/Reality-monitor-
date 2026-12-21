@@ -2359,8 +2359,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Jub745Uptnh/nizkoenergeticka-usporna-novostavba-pri-jazere-s-nadhernym-vyhladom-na-green-v-strazenom-nadstandartnom-areali-green-residence"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jugolv__avy/nadstandardna-5i-nehnutelnost-v-sirsom-centre-pezinka-na-muskate-novostavba-holodom",
+   "datum": "2026-12-21 18:22",
+   "typ": "Predaj",
+   "druh": "Rodinný dom",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Nadštandardná 5i nehnuteľnosť v širšom centre Pezinka na Muškáte - novostavba, holodom",
+   "cena": 630000,
+   "cena_text": "630000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 186.0,
+   "izby": 5,
+   "cena_m2": 3387,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuGolv__aVy/nadstandardna-5i-nehnutelnost-v-sirsom-centre-pezinka-na-muskate-novostavba-holodom"
   }
  ],
- "aktualizovane": "2026-12-21 18:11",
- "pocet": 118
+ "aktualizovane": "2026-12-21 18:22",
+ "pocet": 119
 }
