@@ -2099,8 +2099,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198320958/utulny-rodinny-dom-ivanka-pri-dunaji-ul-za-kostolom.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198723983/utulny-rodinny-dom-ivanka-pri-dunaji-ul-za-kostolom.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jurj2r_--q1/prenajom-zrekonstruovaneho-2-izboveho-bytu",
+   "datum": "2026-12-21 14:21",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Trnava 2",
+   "nazov": "Prenájom zrekonštruovaného 2 izbového bytu",
+   "cena": 735,
+   "cena_text": "735 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 52.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JurJ2R_--q1/prenajom-zrekonstruovaneho-2-izboveho-bytu"
   }
  ],
- "aktualizovane": "2026-12-21 14:12",
- "pocet": 105
+ "aktualizovane": "2026-12-21 14:21",
+ "pocet": 106
 }
