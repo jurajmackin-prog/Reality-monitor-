@@ -1999,8 +1999,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198720885/moderny-byt-na-kastielskej.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198722148/na-predaj-rodinny-dom-v-obci-kuchyna-hruba-stavba.php",
+   "datum": "2026-12-21 12:32",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Kuchyňa",
+   "nazov": "Na predaj rodinný dom v obci Kuchyňa (hrubá stavba)",
+   "cena": 134000,
+   "cena_text": "Cena: 134 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 145.0,
+   "izby": null,
+   "cena_m2": 924,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198722148/na-predaj-rodinny-dom-v-obci-kuchyna-hruba-stavba.php"
   }
  ],
- "aktualizovane": "2026-12-21 12:22",
- "pocet": 100
+ "aktualizovane": "2026-12-21 12:32",
+ "pocet": 101
 }
