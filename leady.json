@@ -1739,8 +1739,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198268605/garazove-statie-na-prenajom-zuckermandel-stare-mesto-ba.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198709984/garazove-statie-v-rezidencii-blumental-ba-1-stare-mesto.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198712080/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php",
+   "datum": "2026-12-21 07:52",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Šamorín",
+   "nazov": "ŠAMORÍN-LUXUSNÝ POZEMOK 448m² IBA 500m OD ABSOLÚTNEHO CENTRA",
+   "cena": 137777,
+   "cena_text": "Cena: 137 777 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 448.0,
+   "izby": null,
+   "cena_m2": 308,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197893784/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198712080/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php"
   }
  ],
- "aktualizovane": "2026-12-21 07:41",
- "pocet": 87
+ "aktualizovane": "2026-12-21 07:52",
+ "pocet": 88
 }
