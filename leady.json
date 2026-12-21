@@ -2299,8 +2299,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198728993/hladam-prenajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198729281/predam-ornu-podu.php",
+   "datum": "2026-12-21 16:32",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Tomášov",
+   "nazov": "Predám ornú pôdu",
+   "cena": 17676,
+   "cena_text": "Cena: 17 676 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 5892.0,
+   "izby": null,
+   "cena_m2": 3,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198729281/predam-ornu-podu.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198729274/prenajom-3-izbovy-byt-ba-petrzalka.php",
+   "datum": "2026-12-21 16:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Prenájom 3 izbový byt, BA Petržalka",
+   "cena": 1200,
+   "cena_text": "Cena: 1 200 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 76.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198729274/prenajom-3-izbovy-byt-ba-petrzalka.php"
   }
  ],
- "aktualizovane": "2026-12-21 16:21",
- "pocet": 115
+ "aktualizovane": "2026-12-21 16:32",
+ "pocet": 117
 }
