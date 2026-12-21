@@ -2139,8 +2139,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198718712/novo-zariadeny-2-izb-byt-v-novostavbe-tomasikova.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198726274/2-izb-novo-zariadeny-byt-v-novostavbe-ruzinov.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198726561/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php",
+   "datum": "2026-12-21 14:52",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Ponúkam 3 izbový byt, Hlavná ul.,Nové Mestom, širšie centrum",
+   "cena": 660,
+   "cena_text": "Cena: 660 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 70.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198633757/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198726561/ponukam-3-izbovy-byt-hlavna-ulnove-mestom-sirsie-centrum.php"
   }
  ],
- "aktualizovane": "2026-12-21 14:41",
- "pocet": 107
+ "aktualizovane": "2026-12-21 14:52",
+ "pocet": 108
 }
