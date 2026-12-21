@@ -1979,8 +1979,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197953507/2-izb-byt-parking-novostavba-ruzinov.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198718659/ruzinov-novostavba-2-izb-byt.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198720885/moderny-byt-na-kastielskej.php",
+   "datum": "2026-12-21 11:42",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Moderný byt na Kaštielskej",
+   "cena": 800,
+   "cena_text": "Cena: 800 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 55.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198720885/moderny-byt-na-kastielskej.php"
   }
  ],
- "aktualizovane": "2026-12-21 11:32",
- "pocet": 99
+ "aktualizovane": "2026-12-21 11:42",
+ "pocet": 100
 }
