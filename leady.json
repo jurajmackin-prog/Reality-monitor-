@@ -2759,8 +2759,48 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198756280/prenajom-15-izbovy-byt-s-lodziou-novostavba-pri-myte.php",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuvK8_G6Tbc/prenajom-15-izbovy-byt-s-lodziou-novostavba-pri-myte"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198756762/predam-pozemok-na-parkovanie.php",
+   "datum": "2026-12-22 15:23",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Horňa",
+   "nazov": "Predam pozemok na parkovanie",
+   "cena": 13500,
+   "cena_text": "Cena: 13 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198756762/predam-pozemok-na-parkovanie.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198756833/novy-byt-v-novej-novostavbe-trnavska-cesta.php",
+   "datum": "2026-12-22 15:23",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "NOVÝ BYT v NOVEJ NOVOSTAVBE, TRNAVSKÁ CESTA",
+   "cena": 650,
+   "cena_text": "Cena: 650 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 24.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198756833/novy-byt-v-novej-novostavbe-trnavska-cesta.php"
   }
  ],
- "aktualizovane": "2026-12-22 15:12",
- "pocet": 138
+ "aktualizovane": "2026-12-22 15:23",
+ "pocet": 140
 }
