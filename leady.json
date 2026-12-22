@@ -2659,8 +2659,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198752213/prenajmem-pozemok.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juiq1wfd6eu/pekny-2-izbovy-byt-po-kompletnej-rekonstrukcii-spitalska-53-bratislava-stare-mesto-s-terasou",
+   "datum": "2026-12-22 12:22",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Pekný 2-izbový byt po kompletnej rekonštrukcii, Špitálska 53, Bratislava – Staré Mesto s terasou",
+   "cena": 308000,
+   "cena_text": "308000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 67.0,
+   "izby": 2,
+   "cena_m2": 4597,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuIq1WfD6EU/pekny-2-izbovy-byt-po-kompletnej-rekonstrukcii-spitalska-53-bratislava-stare-mesto-s-terasou"
   }
  ],
- "aktualizovane": "2026-12-22 12:11",
- "pocet": 133
+ "aktualizovane": "2026-12-22 12:22",
+ "pocet": 134
 }
