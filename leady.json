@@ -2619,8 +2619,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198035883/novo-moderne-zariadeny-2-izb-byt-novostavba-ruzinov.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198748912/ruzinov-novostavba-2-izb-novo-zariadeny-byt.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198752027/prenajom-zar-garsonky-na-bajkalskej-ruzinov.php",
+   "datum": "2026-12-22 12:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Prenájom zar. garsónky na Bajkalskej, Ružinov",
+   "cena": 770,
+   "cena_text": "Cena: 770 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 24.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197895780/prenajom-zar-garsonky-po-rek-na-bajkalskej-ul-ruzinov.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198752027/prenajom-zar-garsonky-na-bajkalskej-ruzinov.php"
   }
  ],
- "aktualizovane": "2026-12-22 11:52",
- "pocet": 131
+ "aktualizovane": "2026-12-22 12:02",
+ "pocet": 132
 }
