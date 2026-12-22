@@ -2439,8 +2439,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198736657/parkovacie-miesto-prenajom-130e.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198737782/celorocne-obyvatelna-chata-na-striebornom-jazere-v-senci.php",
+   "datum": "2026-12-22 01:12",
+   "typ": "Predaj",
+   "druh": "Rekreačné nehnuteľnosti",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Baňa",
+   "nazov": "Celoročne obývateľná chata na Striebornom jazere v Senci",
+   "cena": 249000,
+   "cena_text": "Cena: 249 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 100.0,
+   "izby": null,
+   "cena_m2": 2490,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198737782/celorocne-obyvatelna-chata-na-striebornom-jazere-v-senci.php"
   }
  ],
- "aktualizovane": "2026-12-22 01:01",
- "pocet": 122
+ "aktualizovane": "2026-12-22 01:12",
+ "pocet": 123
 }
