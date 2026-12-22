@@ -2479,8 +2479,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198739419/garaz-hodalova-5033-ba.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198739428/garaz-prenajom-karlova-ves-hodalova-ulica-5033.php",
+   "datum": "2026-12-22 05:21",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Karlova Ves",
+   "nazov": "Garáž prenájom Karlova Ves Hodálova ulica 5033",
+   "cena": 200,
+   "cena_text": "Cena: 200 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 24.5,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198739428/garaz-prenajom-karlova-ves-hodalova-ulica-5033.php"
   }
  ],
- "aktualizovane": "2026-12-22 05:11",
- "pocet": 124
+ "aktualizovane": "2026-12-22 05:21",
+ "pocet": 125
 }
