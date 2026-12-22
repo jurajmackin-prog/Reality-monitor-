@@ -2519,8 +2519,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198739609/prenajom-parkovacieho-miesta.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198739767/bosen-rodinny-dom-s-galeriou-a-prekrytou-terasou-v-stupave.php",
+   "datum": "2026-12-22 05:41",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "",
+   "nazov": "BOSEN | Rodinný dom s galériou a prekrytou terasou v Stupave",
+   "cena": 439000,
+   "cena_text": "Cena: 439 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 2137.0,
+   "izby": null,
+   "cena_m2": 205,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198739767/bosen-rodinny-dom-s-galeriou-a-prekrytou-terasou-v-stupave.php"
   }
  ],
- "aktualizovane": "2026-12-22 05:31",
- "pocet": 126
+ "aktualizovane": "2026-12-22 05:41",
+ "pocet": 127
 }
