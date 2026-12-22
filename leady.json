@@ -2499,8 +2499,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198739428/garaz-prenajom-karlova-ves-hodalova-ulica-5033.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198739609/prenajom-parkovacieho-miesta.php",
+   "datum": "2026-12-22 05:31",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom parkovacieho miesta",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": 602.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198739609/prenajom-parkovacieho-miesta.php"
   }
  ],
- "aktualizovane": "2026-12-22 05:21",
- "pocet": 125
+ "aktualizovane": "2026-12-22 05:31",
+ "pocet": 126
 }
