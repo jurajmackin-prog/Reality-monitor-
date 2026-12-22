@@ -2959,8 +2959,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198763052/dvor-stroje-nakladne-voz-karavany-kontajner-parkovanie.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198763993/predaj-rodinny-dom-107-m-stupava-lesna.php",
+   "datum": "2026-12-22 21:21",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Stupava",
+   "nazov": "Predaj, rodinný dom, 107 m², Stupava, Lesná",
+   "cena": 549900,
+   "cena_text": "Cena: 549 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 107.0,
+   "izby": null,
+   "cena_m2": 5139,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197941563/predaj-rodinny-dom-107-m-stupava-lesna.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198763993/predaj-rodinny-dom-107-m-stupava-lesna.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198763945/na-prenajom-exkluzivny-2-izbovy-byt-ceresne-bratislava.php",
+   "datum": "2026-12-22 21:21",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "NA PRENÁJOM-exkluzívny 2-izbový byt-Čerešne, Bratislava",
+   "cena": 980,
+   "cena_text": "Cena: 980 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 49.22,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198763945/na-prenajom-exkluzivny-2-izbovy-byt-ceresne-bratislava.php"
   }
  ],
- "aktualizovane": "2026-12-22 21:12",
- "pocet": 148
+ "aktualizovane": "2026-12-22 21:21",
+ "pocet": 150
 }
