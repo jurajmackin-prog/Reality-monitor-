@@ -2939,8 +2939,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198384308/na-prenajom-1-izbovy-byt-v-malackach.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198762059/na-prenajom-byt-v-malackach.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198763052/dvor-stroje-nakladne-voz-karavany-kontajner-parkovanie.php",
+   "datum": "2026-12-22 20:41",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "DVOR STROJE NAKLADNE VOZ. KARAVANY KONTAJNER PARKOVANIE",
+   "cena": 1500,
+   "cena_text": "Cena: 1 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 2000.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198763052/dvor-stroje-nakladne-voz-karavany-kontajner-parkovanie.php"
   }
  ],
- "aktualizovane": "2026-12-22 20:32",
- "pocet": 147
+ "aktualizovane": "2026-12-22 20:41",
+ "pocet": 148
 }
