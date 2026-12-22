@@ -2739,8 +2739,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198756280/prenajom-15-izbovy-byt-s-lodziou-novostavba-pri-myte.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juvk8_g6tbc/prenajom-15-izbovy-byt-s-lodziou-novostavba-pri-myte",
+   "datum": "2026-12-22 15:12",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Nové Mesto",
+   "nazov": "Prenájom 1,5-izbový byt s lodžiou, novostavba Pri Mýte",
+   "cena": 720,
+   "cena_text": "720 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 45.0,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198756280/prenajom-15-izbovy-byt-s-lodziou-novostavba-pri-myte.php",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuvK8_G6Tbc/prenajom-15-izbovy-byt-s-lodziou-novostavba-pri-myte"
   }
  ],
- "aktualizovane": "2026-12-22 15:02",
- "pocet": 137
+ "aktualizovane": "2026-12-22 15:12",
+ "pocet": 138
 }
