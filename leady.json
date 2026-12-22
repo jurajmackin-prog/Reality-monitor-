@@ -2879,8 +2879,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198760577/predam-panelovu-garaz.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198761941/prenajom-vonkajsie-parkovacie-miesto-stary-haj-luzna-ulica.php",
+   "datum": "2026-12-22 19:32",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "PRENÁJOM VONKAJŠIE PARKOVACIE MIESTO, STARÝ HÁJ, Lužná ulica",
+   "cena": 120,
+   "cena_text": "Cena prenájmu predstavuje 120 euro",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 12.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197982444/prenajom-vonkajsie-parkovacie-miesto-stary-haj-luzna-ulica.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198761941/prenajom-vonkajsie-parkovacie-miesto-stary-haj-luzna-ulica.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198761932/samostatna-garaz-19-m2-nobelova-odborarska-nove-mest.php",
+   "datum": "2026-12-22 19:32",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Nové Mesto",
+   "nazov": "SAMOSTATNÁ GARÁŽ ( 19 m2 ), Nobelova - Odborárska, Nové Mest",
+   "cena": 160,
+   "cena_text": "Cena: 160 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 19.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198324920/samostatna-garaz-19-m2-nobelova-odborarska-nove-mest.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198761932/samostatna-garaz-19-m2-nobelova-odborarska-nove-mest.php"
   }
  ],
- "aktualizovane": "2026-12-22 19:22",
- "pocet": 144
+ "aktualizovane": "2026-12-22 19:32",
+ "pocet": 146
 }
