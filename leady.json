@@ -2819,8 +2819,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198758444/prenajom-garsonka.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198759419/rezidencna-vila-na-prenajom-krcmeryho-horsky-park.php",
+   "datum": "2026-12-22 17:22",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Rezidenčná Vila na prenájom - Krčméryho, Horský Park",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 350.0,
+   "izby": 6,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198759419/rezidencna-vila-na-prenajom-krcmeryho-horsky-park.php"
   }
  ],
- "aktualizovane": "2026-12-22 17:11",
- "pocet": 141
+ "aktualizovane": "2026-12-22 17:22",
+ "pocet": 142
 }
