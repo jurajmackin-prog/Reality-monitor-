@@ -2699,8 +2699,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198755030/kratkodoby-prenajom-1-izboveho-bytu-so-spacim-kutom.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/junvxi2qrm7/na-prenajom-3-izbovy-zariadeny-byt-s-loggiou-a-klimatizaciou-zahorska-bystrica",
+   "datum": "2026-12-22 14:42",
+   "typ": "Nájom",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Záhorská Bystrica",
+   "nazov": "Na prenájom 3 izbový zariadený byt s loggiou a klimatizáciou, Záhorská Bystrica",
+   "cena": 950,
+   "cena_text": "950 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 72.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JunVxI2QrM7/na-prenajom-3-izbovy-zariadeny-byt-s-loggiou-a-klimatizaciou-zahorska-bystrica"
   }
  ],
- "aktualizovane": "2026-12-22 14:31",
- "pocet": 135
+ "aktualizovane": "2026-12-22 14:42",
+ "pocet": 136
 }
