@@ -2839,8 +2839,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198759419/rezidencna-vila-na-prenajom-krcmeryho-horsky-park.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198759762/na-predaj-pozemok-urceny-na-priemyselno-potravinarsku-vyro.php",
+   "datum": "2026-12-22 17:41",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Galanta",
+   "kraj": "Trnavský kraj",
+   "obec": "Veľké Úľany",
+   "nazov": "Na predaj pozemok určený na priemyselno - potravinársku výro",
+   "cena": 1100000,
+   "cena_text": "Cena: 1 100 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 19992.0,
+   "izby": null,
+   "cena_m2": 55,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198190267/na-predaj-pozemok-urceny-na-priemyselno-potravinarsku-vyro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198759762/na-predaj-pozemok-urceny-na-priemyselno-potravinarsku-vyro.php"
   }
  ],
- "aktualizovane": "2026-12-22 17:32",
- "pocet": 142
+ "aktualizovane": "2026-12-22 17:41",
+ "pocet": 143
 }
