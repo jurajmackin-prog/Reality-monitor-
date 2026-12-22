@@ -2799,8 +2799,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198756833/novy-byt-v-novej-novostavbe-trnavska-cesta.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198758444/prenajom-garsonka.php",
+   "datum": "2026-12-22 16:42",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Prenájom garsónka",
+   "cena": 600,
+   "cena_text": "Cena: 600 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 54.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198758444/prenajom-garsonka.php"
   }
  ],
- "aktualizovane": "2026-12-22 16:32",
- "pocet": 140
+ "aktualizovane": "2026-12-22 16:42",
+ "pocet": 141
 }
