@@ -2679,8 +2679,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuIq1WfD6EU/pekny-2-izbovy-byt-po-kompletnej-rekonstrukcii-spitalska-53-bratislava-stare-mesto-s-terasou"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198755030/kratkodoby-prenajom-1-izboveho-bytu-so-spacim-kutom.php",
+   "datum": "2026-12-22 14:12",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bory",
+   "nazov": "Krátkodobý prenájom 1-izbového bytu so spacím kútom",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 35.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198755030/kratkodoby-prenajom-1-izboveho-bytu-so-spacim-kutom.php"
   }
  ],
- "aktualizovane": "2026-12-22 14:01",
- "pocet": 134
+ "aktualizovane": "2026-12-22 14:12",
+ "pocet": 135
 }
