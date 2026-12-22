@@ -2719,8 +2719,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JunVxI2QrM7/na-prenajom-3-izbovy-zariadeny-byt-s-loggiou-a-klimatizaciou-zahorska-bystrica"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198756280/prenajom-15-izbovy-byt-s-lodziou-novostavba-pri-myte.php",
+   "datum": "2026-12-22 15:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom 1,5-izbový byt s lodžiou, novostavba Pri Mýte",
+   "cena": 720,
+   "cena_text": "Cena: 720 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 41.6,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198756280/prenajom-15-izbovy-byt-s-lodziou-novostavba-pri-myte.php"
   }
  ],
- "aktualizovane": "2026-12-22 14:51",
- "pocet": 136
+ "aktualizovane": "2026-12-22 15:02",
+ "pocet": 137
 }
