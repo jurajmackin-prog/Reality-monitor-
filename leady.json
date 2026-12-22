@@ -2859,8 +2859,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198190267/na-predaj-pozemok-urceny-na-priemyselno-potravinarsku-vyro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198759762/na-predaj-pozemok-urceny-na-priemyselno-potravinarsku-vyro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198760577/predam-panelovu-garaz.php",
+   "datum": "2026-12-22 18:12",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Predám panelovú garaž",
+   "cena": 19500,
+   "cena_text": "Cena: 19 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198760577/predam-panelovu-garaz.php"
   }
  ],
- "aktualizovane": "2026-12-22 18:02",
- "pocet": 143
+ "aktualizovane": "2026-12-22 18:12",
+ "pocet": 144
 }
