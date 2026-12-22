@@ -2919,8 +2919,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198324920/samostatna-garaz-19-m2-nobelova-odborarska-nove-mest.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198761932/samostatna-garaz-19-m2-nobelova-odborarska-nove-mest.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198762059/na-prenajom-byt-v-malackach.php",
+   "datum": "2026-12-22 19:42",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Lenka",
+   "nazov": "Na prenájom byt v Malackach",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 38.0,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198384308/na-prenajom-1-izbovy-byt-v-malackach.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198762059/na-prenajom-byt-v-malackach.php"
   }
  ],
- "aktualizovane": "2026-12-22 19:32",
- "pocet": 146
+ "aktualizovane": "2026-12-22 19:42",
+ "pocet": 147
 }
