@@ -2459,8 +2459,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198737782/celorocne-obyvatelna-chata-na-striebornom-jazere-v-senci.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198739419/garaz-hodalova-5033-ba.php",
+   "datum": "2026-12-22 05:11",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Garáž Hodálová 5033 BA",
+   "cena": 59500,
+   "cena_text": "Cena: 59 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 40.0,
+   "izby": null,
+   "cena_m2": 1488,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198739419/garaz-hodalova-5033-ba.php"
   }
  ],
- "aktualizovane": "2026-12-22 05:01",
- "pocet": 123
+ "aktualizovane": "2026-12-22 05:11",
+ "pocet": 124
 }
