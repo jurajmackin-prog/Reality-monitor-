@@ -3339,8 +3339,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198777005/ponukam-na-prenajom-bytovu-jednotku-16438m2.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198777454/podzemne-parkovacie-miesto-pod-objektom-koloseo.php",
+   "datum": "2026-12-23 10:42",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Podzemné parkovacie miesto pod objektom Koloseo",
+   "cena": 100,
+   "cena_text": "Cena: 100 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 13.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198777454/podzemne-parkovacie-miesto-pod-objektom-koloseo.php"
   }
  ],
- "aktualizovane": "2026-12-23 10:32",
- "pocet": 167
+ "aktualizovane": "2026-12-23 10:42",
+ "pocet": 168
 }
