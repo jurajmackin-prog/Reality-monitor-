@@ -3319,8 +3319,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198127547/pozemok-stupava-3949-m2.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198776079/predaj-pozemok-stupava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198777005/ponukam-na-prenajom-bytovu-jednotku-16438m2.php",
+   "datum": "2026-12-23 10:21",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Trnava",
+   "nazov": "Ponúkam na prenájom bytovú jednotku 164.38m2",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 164.38,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198777005/ponukam-na-prenajom-bytovu-jednotku-16438m2.php"
   }
  ],
- "aktualizovane": "2026-12-23 10:12",
- "pocet": 166
+ "aktualizovane": "2026-12-23 10:21",
+ "pocet": 167
 }
