@@ -3279,8 +3279,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198774274/pozemok-na-prenajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198775941/prenajom-samostatnej-izby-pre-dievca-do-30-rokov.php",
+   "datum": "2026-12-23 09:42",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Kuchyňa",
+   "nazov": "Prenájom samostatnej izby pre dievča do 30 rokov",
+   "cena": 320,
+   "cena_text": "Cena: 320 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 20.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198775941/prenajom-samostatnej-izby-pre-dievca-do-30-rokov.php"
   }
  ],
- "aktualizovane": "2026-12-23 09:31",
- "pocet": 164
+ "aktualizovane": "2026-12-23 09:42",
+ "pocet": 165
 }
