@@ -3599,8 +3599,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198787559/vymenim-garaz-za-inu.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juvme5dk_dw/na-prenajom-stylovy-2-izbovy-byt-s-terasou-a-zahradou-po-kompletnej-rekonstrukcii-este-neobyvany",
+   "datum": "2026-12-23 20:41",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "Na prenájom štýlový 2-izbový byt s terasou a záhradou po kompletnej rekonštrukcii ešte neobývaný v centre mesta",
+   "cena": 950,
+   "cena_text": "950 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 55.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuVmE5dK_DW/na-prenajom-stylovy-2-izbovy-byt-s-terasou-a-zahradou-po-kompletnej-rekonstrukcii-este-neobyvany"
   }
  ],
- "aktualizovane": "2026-12-23 20:31",
- "pocet": 180
+ "aktualizovane": "2026-12-23 20:41",
+ "pocet": 181
 }
