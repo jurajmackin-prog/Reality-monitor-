@@ -3579,8 +3579,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198787453/pozemok-na-prenajom-pri-slovnafte.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198787559/vymenim-garaz-za-inu.php",
+   "datum": "2026-12-23 19:52",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Vymením garáž za inú alebo predám za dobru sumu.",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 12.5,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198787559/vymenim-garaz-za-inu.php"
   }
  ],
- "aktualizovane": "2026-12-23 19:42",
- "pocet": 179
+ "aktualizovane": "2026-12-23 19:52",
+ "pocet": 180
 }
