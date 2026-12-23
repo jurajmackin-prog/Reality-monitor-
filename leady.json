@@ -3499,8 +3499,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197997514/prenajom-parkovacieho-miesta-v-slnecnice-pop.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198780770/prenajom-garazoveho-parkovacieho-miesta-v-projekte-slnecnice.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198781207/prenajom-garaze-bratislava-raca-cernockeho.php",
+   "datum": "2026-12-23 13:33",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rača",
+   "nazov": "Prenájom garáže – Bratislava-Rača, Černockého",
+   "cena": 110,
+   "cena_text": "Cena: 110 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198781207/prenajom-garaze-bratislava-raca-cernockeho.php"
   }
  ],
- "aktualizovane": "2026-12-23 13:22",
- "pocet": 175
+ "aktualizovane": "2026-12-23 13:33",
+ "pocet": 176
 }
