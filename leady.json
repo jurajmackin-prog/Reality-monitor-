@@ -3239,8 +3239,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuMpTCmzgoj/prenajom-novy-1-izbovy-zariadeny-byt-metropolis"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198773851/parkovacie-miesto-motorka-skuter-bratislava-247.php",
+   "datum": "2026-12-23 08:32",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Parkovacie miesto Motorka Skúter Bratislava | 24/7",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 18.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198773851/parkovacie-miesto-motorka-skuter-bratislava-247.php"
   }
  ],
- "aktualizovane": "2026-12-23 08:21",
- "pocet": 162
+ "aktualizovane": "2026-12-23 08:32",
+ "pocet": 163
 }
