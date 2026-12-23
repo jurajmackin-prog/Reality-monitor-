@@ -3299,8 +3299,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198775941/prenajom-samostatnej-izby-pre-dievca-do-30-rokov.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198776079/predaj-pozemok-stupava.php",
+   "datum": "2026-12-23 09:51",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Stupava",
+   "nazov": "PREDAj - pozemok Stupava",
+   "cena": 1290,
+   "cena_text": "Cena: 1 290 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 145.0,
+   "izby": null,
+   "cena_m2": 9,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198127547/pozemok-stupava-3949-m2.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198776079/predaj-pozemok-stupava.php"
   }
  ],
- "aktualizovane": "2026-12-23 09:42",
- "pocet": 165
+ "aktualizovane": "2026-12-23 09:51",
+ "pocet": 166
 }
