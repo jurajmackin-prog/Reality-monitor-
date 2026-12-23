@@ -3199,8 +3199,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198771634/prenajmem-parkovanie-v-garazi-na-hranicnej-nuppu.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198772823/chata-na-prenajom-nad-modru-3km.php",
+   "datum": "2026-12-23 08:12",
+   "typ": "Nájom",
+   "druh": "Rekreačné nehnuteľnosti",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Chata na prenájom nad Modru 3km",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198197191/chata-na-prenajom-nad-modru-3km.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198772823/chata-na-prenajom-nad-modru-3km.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jumptcmzgoj/prenajom-novy-1-izbovy-zariadeny-byt-metropolis",
+   "datum": "2026-12-23 08:12",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "Prenájom nový 1 izbový zariadený byt Metropolis",
+   "cena": 950,
+   "cena_text": "950 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 40.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuMpTCmzgoj/prenajom-novy-1-izbovy-zariadeny-byt-metropolis"
   }
  ],
- "aktualizovane": "2026-12-23 08:02",
- "pocet": 160
+ "aktualizovane": "2026-12-23 08:12",
+ "pocet": 162
 }
