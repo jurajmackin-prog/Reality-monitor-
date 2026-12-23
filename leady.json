@@ -3479,8 +3479,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198730404/skladove-boxy.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198780770/prenajom-garazoveho-parkovacieho-miesta-v-projekte-slnecnice.php",
+   "datum": "2026-12-23 13:22",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom garážového parkovacieho miesta v projekte Slnečnice",
+   "cena": 100,
+   "cena_text": "Cena 100€",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 12.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197997514/prenajom-parkovacieho-miesta-v-slnecnice-pop.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198780770/prenajom-garazoveho-parkovacieho-miesta-v-projekte-slnecnice.php"
   }
  ],
- "aktualizovane": "2026-12-23 13:11",
- "pocet": 174
+ "aktualizovane": "2026-12-23 13:22",
+ "pocet": 175
 }
