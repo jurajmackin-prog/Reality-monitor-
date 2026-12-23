@@ -3259,8 +3259,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198773851/parkovacie-miesto-motorka-skuter-bratislava-247.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198774274/pozemok-na-prenajom.php",
+   "datum": "2026-12-23 08:52",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Pezinská vinica s maringotkou na prenájom",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": 400.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198774274/pozemok-na-prenajom.php"
   }
  ],
- "aktualizovane": "2026-12-23 08:41",
- "pocet": 163
+ "aktualizovane": "2026-12-23 08:52",
+ "pocet": 164
 }
