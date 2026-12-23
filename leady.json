@@ -3399,8 +3399,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197991351/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198779219/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jugnsdu7m0c/predaj-nadstandardneho-25-izboveho-bytu-7655-m2-bratislava-stare-mesto-sokolovna",
+   "datum": "2026-12-23 12:32",
+   "typ": "Predaj",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Predaj nadštandardného 2,5-izbového bytu, 76,55 m² – Bratislava, Staré Mesto, Sokolovňa",
+   "cena": 330000,
+   "cena_text": "330000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 76.55,
+   "izby": 5,
+   "cena_m2": 4311,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuGnsDu7m0c/predaj-nadstandardneho-25-izboveho-bytu-7655-m2-bratislava-stare-mesto-sokolovna"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198779937/realitny-kancelaria-realadr-sro.php",
+   "datum": "2026-12-23 12:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Výborná",
+   "nazov": "Realitný kancelária REALADR s.r.o.",
+   "cena": 649,
+   "cena_text": "Cena: 649 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 40.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198228073/realitny-kancelaria-realadr-sro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198779937/realitny-kancelaria-realadr-sro.php"
   }
  ],
- "aktualizovane": "2026-12-23 12:21",
- "pocet": 170
+ "aktualizovane": "2026-12-23 12:32",
+ "pocet": 172
 }
