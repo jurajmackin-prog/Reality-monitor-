@@ -3359,8 +3359,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198777454/podzemne-parkovacie-miesto-pod-objektom-koloseo.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198778735/realitny-kancelaria-realadr-sro.php",
+   "datum": "2026-12-23 11:42",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Realitný kancelária REALADR s.r.o.",
+   "cena": 653,
+   "cena_text": "Cena: 653 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 25.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198228073/realitny-kancelaria-realadr-sro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198778735/realitny-kancelaria-realadr-sro.php"
   }
  ],
- "aktualizovane": "2026-12-23 11:32",
- "pocet": 168
+ "aktualizovane": "2026-12-23 11:42",
+ "pocet": 169
 }
