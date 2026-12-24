@@ -3979,8 +3979,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198384308/na-prenajom-1-izbovy-byt-v-malackach.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198801089/prenajmem-1-izbovy-byt.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198803135/predaj-rodinny-dom-107-m-stupava-lesna.php",
+   "datum": "2026-12-24 23:03",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Stupava",
+   "nazov": "Predaj, rodinný dom, 107 m², Stupava, Lesná",
+   "cena": 549900,
+   "cena_text": "Cena: 549 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 107.0,
+   "izby": null,
+   "cena_m2": 5139,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197941563/predaj-rodinny-dom-107-m-stupava-lesna.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198803135/predaj-rodinny-dom-107-m-stupava-lesna.php"
   }
  ],
- "aktualizovane": "2026-12-24 22:51",
- "pocet": 199
+ "aktualizovane": "2026-12-24 23:03",
+ "pocet": 200
 }
