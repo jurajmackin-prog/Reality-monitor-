@@ -3919,8 +3919,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198196795/zaujem-o-kupu-bytu-na-zaciatku-petrzalky.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198800057/zaujem-o-kupu-bytu-v-petrzalke.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198800623/4-izbovy-dom-s-virivkou-a-terasou-turen-pri-senci.php",
+   "datum": "2026-12-24 15:32",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Tureň",
+   "nazov": "4-izbový dom s vírivkou a terasou – Tureň pri Senci",
+   "cena": 295000,
+   "cena_text": "Cena: 295 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 490.0,
+   "izby": 4,
+   "cena_m2": 602,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198800623/4-izbovy-dom-s-virivkou-a-terasou-turen-pri-senci.php"
   }
  ],
- "aktualizovane": "2026-12-24 15:21",
- "pocet": 196
+ "aktualizovane": "2026-12-24 15:32",
+ "pocet": 197
 }
