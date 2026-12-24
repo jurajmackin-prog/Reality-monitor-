@@ -3759,8 +3759,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198792863/stavebny-pozemok.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198793622/predam-garaz-v-ba-dubravke.php",
+   "datum": "2026-12-24 08:21",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Predám garáž v BA Dúbravke",
+   "cena": 48000,
+   "cena_text": "Cena: 48 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 17.0,
+   "izby": null,
+   "cena_m2": 2824,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198793622/predam-garaz-v-ba-dubravke.php"
   }
  ],
- "aktualizovane": "2026-12-24 08:11",
- "pocet": 188
+ "aktualizovane": "2026-12-24 08:21",
+ "pocet": 189
 }
