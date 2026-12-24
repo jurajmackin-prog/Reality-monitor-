@@ -3959,8 +3959,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198801000/3-izbovy-byt-velka-lodzia.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198801089/prenajmem-1-izbovy-byt.php",
+   "datum": "2026-12-24 16:51",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Prenajmem 1 izbový byt",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 38.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198384308/na-prenajom-1-izbovy-byt-v-malackach.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198801089/prenajmem-1-izbovy-byt.php"
   }
  ],
- "aktualizovane": "2026-12-24 16:41",
- "pocet": 198
+ "aktualizovane": "2026-12-24 16:51",
+ "pocet": 199
 }
