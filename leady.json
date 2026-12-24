@@ -3939,8 +3939,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198800623/4-izbovy-dom-s-virivkou-a-terasou-turen-pri-senci.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198801000/3-izbovy-byt-velka-lodzia.php",
+   "datum": "2026-12-24 16:21",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "3 izbovy byt, velka lodzia",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 17.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198801000/3-izbovy-byt-velka-lodzia.php"
   }
  ],
- "aktualizovane": "2026-12-24 16:11",
- "pocet": 197
+ "aktualizovane": "2026-12-24 16:21",
+ "pocet": 198
 }
