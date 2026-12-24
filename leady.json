@@ -3779,8 +3779,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198793622/predam-garaz-v-ba-dubravke.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juuoxkvylso/prenajom-3-izbovy-byt-prednadrazie",
+   "datum": "2026-12-24 09:31",
+   "typ": "Nájom",
+   "druh": "3 izbový byt",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Trnava 3",
+   "nazov": "Prenájom 3 izbový byt Prednádražie",
+   "cena": 800,
+   "cena_text": "800 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 67.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuUoXKvYlsO/prenajom-3-izbovy-byt-prednadrazie"
   }
  ],
- "aktualizovane": "2026-12-24 09:21",
- "pocet": 189
+ "aktualizovane": "2026-12-24 09:31",
+ "pocet": 190
 }
