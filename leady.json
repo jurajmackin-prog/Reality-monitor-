@@ -3839,8 +3839,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JufTvjPOWSn/predaj-25-izbovy-byt-ivanska-cesta-32g-ovocne-sady"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juim4rugh4e/vynimocne-byvanie-v-srdci-bratislavy-2-izbovy-byt-72-m2-priamy-vyhlad-na-hviezdoslavovo-namestie",
+   "datum": "2026-12-24 12:32",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "VÝNIMOČNÉ BÝVANIE V SRDCI BRATISLAVY – 2-IZBOVÝ BYT, 72 m², PRIAMY VÝHĽAD NA HVIEZDOSLAVOVO NÁMESTIE",
+   "cena": 1400,
+   "cena_text": "1400 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 72.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuiM4RUGh4e/vynimocne-byvanie-v-srdci-bratislavy-2-izbovy-byt-72-m2-priamy-vyhlad-na-hviezdoslavovo-namestie"
   }
  ],
- "aktualizovane": "2026-12-24 12:21",
- "pocet": 192
+ "aktualizovane": "2026-12-24 12:32",
+ "pocet": 193
 }
