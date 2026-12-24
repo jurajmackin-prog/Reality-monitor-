@@ -3819,8 +3819,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198796706/investicny-pozemok-dunajska-streda-zelena-ulica-569-m.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juftvjpowsn/predaj-25-izbovy-byt-ivanska-cesta-32g-ovocne-sady",
+   "datum": "2026-12-24 11:12",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "PREDAJ • 2,5-izbový byt • Ivanská cesta 32G • Ovocné sady",
+   "cena": 270000,
+   "cena_text": "270000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 52.0,
+   "izby": 5,
+   "cena_m2": 5192,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JufTvjPOWSn/predaj-25-izbovy-byt-ivanska-cesta-32g-ovocne-sady"
   }
  ],
- "aktualizovane": "2026-12-24 11:02",
- "pocet": 191
+ "aktualizovane": "2026-12-24 11:12",
+ "pocet": 192
 }
