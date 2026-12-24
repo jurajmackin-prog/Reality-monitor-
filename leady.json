@@ -3799,8 +3799,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuUoXKvYlsO/prenajom-3-izbovy-byt-prednadrazie"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198796706/investicny-pozemok-dunajska-streda-zelena-ulica-569-m.php",
+   "datum": "2026-12-24 11:02",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Dunajská Streda",
+   "nazov": "investičný pozemok – Dunajská Streda, Zelená ulica - 569 m²",
+   "cena": 90000,
+   "cena_text": "Cena: 90 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 569.0,
+   "izby": null,
+   "cena_m2": 158,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198796706/investicny-pozemok-dunajska-streda-zelena-ulica-569-m.php"
   }
  ],
- "aktualizovane": "2026-12-24 10:51",
- "pocet": 190
+ "aktualizovane": "2026-12-24 11:02",
+ "pocet": 191
 }
