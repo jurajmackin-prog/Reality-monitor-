@@ -3739,8 +3739,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198792177/stavebny-pozemok-iba-30-minz-bratislavy.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198792863/stavebny-pozemok.php",
+   "datum": "2026-12-24 07:41",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Trávnica",
+   "nazov": "Stavebný pozemok.",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 1300.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198792863/stavebny-pozemok.php"
   }
  ],
- "aktualizovane": "2026-12-24 07:31",
- "pocet": 187
+ "aktualizovane": "2026-12-24 07:41",
+ "pocet": 188
 }
