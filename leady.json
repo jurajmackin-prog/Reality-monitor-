@@ -3719,8 +3719,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198791948/prenajom-bytu.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198792177/stavebny-pozemok-iba-30-minz-bratislavy.php",
+   "datum": "2026-12-24 07:02",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "stavebný pozemok iba 30 min.z Bratislavy",
+   "cena": 42000,
+   "cena_text": "Cena: 42 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 864.0,
+   "izby": null,
+   "cena_m2": 49,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198792177/stavebny-pozemok-iba-30-minz-bratislavy.php"
   }
  ],
- "aktualizovane": "2026-12-24 06:57",
- "pocet": 186
+ "aktualizovane": "2026-12-24 07:02",
+ "pocet": 187
 }
