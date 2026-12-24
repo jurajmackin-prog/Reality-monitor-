@@ -3879,8 +3879,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197963115/garaz-prenajom-martinengova-bratislava.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198799595/garaz-prenajom-martinengova-bratislava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198799840/parkovacie-miesto-holubia-1a-miloslavov.php",
+   "datum": "2026-12-24 14:32",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Miloslavov",
+   "nazov": "Parkovacie miesto Holubia 1/A miloslavov",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198799840/parkovacie-miesto-holubia-1a-miloslavov.php"
   }
  ],
- "aktualizovane": "2026-12-24 14:21",
- "pocet": 194
+ "aktualizovane": "2026-12-24 14:32",
+ "pocet": 195
 }
