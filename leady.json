@@ -4219,8 +4219,28 @@
    "poznamka": "💶 ZNÍŽENÁ CENA: 800 € → 790 € (pôvodný inzerát: https://www.nehnutelnosti.sk/detail/JuNIofST5lj/stylovy-2-izbovy-byt-s-garazovym-parkovacim-miestom-na-prenajom-centrum-malaciek)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198813722/2-izbovy-byt-s-garazovym-parkovacim-miestom-na-prenajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198814271/1-izbovy-byt-polus-lakeside-park-velky-47-m2-letna.php",
+   "datum": "2026-12-25 12:41",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Nové Mesto",
+   "nazov": "- 1-izbový byt - POLUS - Lakeside Park - Velký 47 m2- Letná",
+   "cena": 680,
+   "cena_text": "Cena: 680 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 47.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198310374/velky-47-m2-1-izbovy-byt-polus-lakeside-park.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198814271/1-izbovy-byt-polus-lakeside-park-velky-47-m2-letna.php"
   }
  ],
- "aktualizovane": "2026-12-25 12:32",
- "pocet": 211
+ "aktualizovane": "2026-12-25 12:41",
+ "pocet": 212
 }
