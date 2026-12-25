@@ -4199,8 +4199,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JubsnsCBCRp/pivnicna-kobka-na-prenajom-sky-park-veza-1-culenova-5-bratislava"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198813722/2-izbovy-byt-s-garazovym-parkovacim-miestom-na-prenajom.php",
+   "datum": "2026-12-25 12:12",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "2-IZBOVÝ BYT S GARÁŽOVÝM PARKOVACÍM MIESTOM NA PRENÁJOM",
+   "cena": 790,
+   "cena_text": "Cena: 790 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "💶 ZNÍŽENÁ CENA: 800 € → 790 € (pôvodný inzerát: https://www.nehnutelnosti.sk/detail/JuNIofST5lj/stylovy-2-izbovy-byt-s-garazovym-parkovacim-miestom-na-prenajom-centrum-malaciek)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198813722/2-izbovy-byt-s-garazovym-parkovacim-miestom-na-prenajom.php"
   }
  ],
- "aktualizovane": "2026-12-25 12:02",
- "pocet": 210
+ "aktualizovane": "2026-12-25 12:12",
+ "pocet": 211
 }
