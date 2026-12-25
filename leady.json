@@ -4399,8 +4399,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198818179/parkovacie-miesto-v-podzemnej-garazi-trnavka-ovocne-sady.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198819396/prenajom-izby.php",
+   "datum": "2026-12-25 17:02",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Prenajom izby",
+   "cena": 300,
+   "cena_text": "Cena: 300 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198819396/prenajom-izby.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198819337/na-prenajom-zariadeny-70-m-domcek-bratislava-raca.php",
+   "datum": "2026-12-25 17:02",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Na prenájom zariadený 70 m² domček – Bratislava, Rača",
+   "cena": 650,
+   "cena_text": "Cena: 650 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 70.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198286205/na-prenajom-zariadeny-70-m-domcek-bratislava-raca.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198819337/na-prenajom-zariadeny-70-m-domcek-bratislava-raca.php"
   }
  ],
- "aktualizovane": "2026-12-25 16:52",
- "pocet": 220
+ "aktualizovane": "2026-12-25 17:02",
+ "pocet": 222
 }
