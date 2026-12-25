@@ -4359,8 +4359,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198756762/predam-pozemok-na-parkovanie.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198817867/predam-pozemok-na-parkovanie.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198818182/garazove-statie-ovocne-sady-pri-letisku-priamo-od-majitela.php",
+   "datum": "2026-12-25 16:11",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Garážové státie Ovocné sady pri letisku - priamo od majiteľa",
+   "cena": 24000,
+   "cena_text": "Cena: 24 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 14.0,
+   "izby": null,
+   "cena_m2": 1714,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198818182/garazove-statie-ovocne-sady-pri-letisku-priamo-od-majitela.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198818179/parkovacie-miesto-v-podzemnej-garazi-trnavka-ovocne-sady.php",
+   "datum": "2026-12-25 16:11",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Trnávka",
+   "nazov": "Parkovacie miesto v podzemnej garáži, Trnávka - Ovocné sady",
+   "cena": 24000,
+   "cena_text": "Cena: 24 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 14.0,
+   "izby": null,
+   "cena_m2": 1714,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198818179/parkovacie-miesto-v-podzemnej-garazi-trnavka-ovocne-sady.php"
   }
  ],
- "aktualizovane": "2026-12-25 16:02",
- "pocet": 218
+ "aktualizovane": "2026-12-25 16:11",
+ "pocet": 220
 }
