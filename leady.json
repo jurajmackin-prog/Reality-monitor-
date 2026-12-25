@@ -3999,8 +3999,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197941563/predaj-rodinny-dom-107-m-stupava-lesna.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198803135/predaj-rodinny-dom-107-m-stupava-lesna.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198803908/predam-pozemok-na-sklad-odstavnu-plochu.php",
+   "datum": "2026-12-25 01:12",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Predám pozemok",
+   "cena": 184000,
+   "cena_text": "Cena: 184 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 1534.0,
+   "izby": null,
+   "cena_m2": 120,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198803908/predam-pozemok-na-sklad-odstavnu-plochu.php"
   }
  ],
- "aktualizovane": "2026-12-25 01:01",
- "pocet": 200
+ "aktualizovane": "2026-12-25 01:12",
+ "pocet": 201
 }
