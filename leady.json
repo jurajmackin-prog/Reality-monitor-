@@ -4499,8 +4499,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju2R1fyKHRa/elegantny-2-izbovy-mezonet-s-vyhladom-na-dunaj-eurovea-i"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198820070/rodinny-dom-na-prenajom.php",
+   "datum": "2026-12-25 18:02",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Rodinný dom na prenájom",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 105.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198513934/prenajmem-rodinny-dom.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198820070/rodinny-dom-na-prenajom.php"
   }
  ],
- "aktualizovane": "2026-12-25 17:51",
- "pocet": 225
+ "aktualizovane": "2026-12-25 18:02",
+ "pocet": 226
 }
