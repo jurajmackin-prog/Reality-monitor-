@@ -4559,8 +4559,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198820919/hladame-podnajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198821645/prenajmem-parkovacie-miesto.php",
+   "datum": "2026-12-25 19:41",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Záhorská Bystrica",
+   "nazov": "Prenajmem parkovacie miesto",
+   "cena": 280,
+   "cena_text": "cena 280 eur",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198821645/prenajmem-parkovacie-miesto.php"
   }
  ],
- "aktualizovane": "2026-12-25 19:31",
- "pocet": 228
+ "aktualizovane": "2026-12-25 19:41",
+ "pocet": 229
 }
