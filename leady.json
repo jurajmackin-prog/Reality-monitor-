@@ -4039,8 +4039,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198804032/predam-modernu-chalupu-priamo-pri-lese.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198804279/predam-vonkajsie-parkovacie-miesto-v-stupave.php",
+   "datum": "2026-12-25 04:02",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Predám alebo prenajmem vonkajšie parkovacie miesto v Stupave",
+   "cena": 8900,
+   "cena_text": "Cena: 8 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 12.0,
+   "izby": null,
+   "cena_m2": 742,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198804279/predam-vonkajsie-parkovacie-miesto-v-stupave.php"
   }
  ],
- "aktualizovane": "2026-12-25 03:51",
- "pocet": 202
+ "aktualizovane": "2026-12-25 04:02",
+ "pocet": 203
 }
