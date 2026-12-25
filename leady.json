@@ -4019,8 +4019,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198803908/predam-pozemok-na-sklad-odstavnu-plochu.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198804032/predam-modernu-chalupu-priamo-pri-lese.php",
+   "datum": "2026-12-25 02:02",
+   "typ": "Predaj",
+   "druh": "Rekreačné nehnuteľnosti",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Predám modernú chatu priamo pri lese",
+   "cena": 199900,
+   "cena_text": "Cena: 199 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 674.0,
+   "izby": null,
+   "cena_m2": 297,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198804032/predam-modernu-chalupu-priamo-pri-lese.php"
   }
  ],
- "aktualizovane": "2026-12-25 01:51",
- "pocet": 201
+ "aktualizovane": "2026-12-25 02:02",
+ "pocet": 202
 }
