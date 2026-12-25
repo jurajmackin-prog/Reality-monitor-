@@ -4119,8 +4119,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197893784/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198808321/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198808764/prenajmeme-parkovacie-miesto-priamo-pri-budove-drazdiak-hous.php",
+   "datum": "2026-12-25 08:51",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Výborná",
+   "nazov": "Prenájom parkovacieho státia pri Draždiak House – Antolská u",
+   "cena": 120,
+   "cena_text": "Cena: 120 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 19.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198808764/prenajmeme-parkovacie-miesto-priamo-pri-budove-drazdiak-hous.php"
   }
  ],
- "aktualizovane": "2026-12-25 08:41",
- "pocet": 206
+ "aktualizovane": "2026-12-25 08:51",
+ "pocet": 207
 }
