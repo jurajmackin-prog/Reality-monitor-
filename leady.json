@@ -4319,8 +4319,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198817094/velkorysy-pozemok-6-462-m-vo-velkom-bieli-skvela-invest.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198817711/prenajmem-garzonku-v-ruzinove-ostredkypre-jednu-osobu-bez.php",
+   "datum": "2026-12-25 15:41",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenajmem garzonku v Ruzinove-Ostredky,pre jednu osobu, bez",
+   "cena": 500,
+   "cena_text": "Cena: 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 56.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198817711/prenajmem-garzonku-v-ruzinove-ostredkypre-jednu-osobu-bez.php"
   }
  ],
- "aktualizovane": "2026-12-25 15:31",
- "pocet": 216
+ "aktualizovane": "2026-12-25 15:41",
+ "pocet": 217
 }
