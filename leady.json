@@ -4139,8 +4139,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198808764/prenajmeme-parkovacie-miesto-priamo-pri-budove-drazdiak-hous.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198810683/predaj-zahrada-s-chatou-majerska-ul-ba-vrakuna.php",
+   "datum": "2026-12-25 10:02",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Vrakuňa",
+   "nazov": "Predaj záhrada s chatou, Majerská ul. BA Vrakuňa.",
+   "cena": 150000,
+   "cena_text": "Cena: 150 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 394.0,
+   "izby": null,
+   "cena_m2": 381,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198810683/predaj-zahrada-s-chatou-majerska-ul-ba-vrakuna.php"
   }
  ],
- "aktualizovane": "2026-12-25 09:51",
- "pocet": 207
+ "aktualizovane": "2026-12-25 10:02",
+ "pocet": 208
 }
