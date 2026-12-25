@@ -4299,8 +4299,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198816965/ponuka-prenajmu-1-ha-pozemok-bory-lamac-bratislava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198817094/velkorysy-pozemok-6-462-m-vo-velkom-bieli-skvela-invest.php",
+   "datum": "2026-12-25 15:11",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Veľký Biel",
+   "nazov": "Veľkorysý pozemok (6 462 m²) vo Veľkom Bieli – skvelá invest",
+   "cena": 50000,
+   "cena_text": "Cena: 50 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 6462.0,
+   "izby": null,
+   "cena_m2": 8,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198817094/velkorysy-pozemok-6-462-m-vo-velkom-bieli-skvela-invest.php"
   }
  ],
- "aktualizovane": "2026-12-25 15:01",
- "pocet": 215
+ "aktualizovane": "2026-12-25 15:11",
+ "pocet": 216
 }
