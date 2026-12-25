@@ -4179,8 +4179,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198812557/avenue-i-predaj-slnecny-rodinny-dom-mudronova-ba-i.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jubsnscbcrp/pivnicna-kobka-na-prenajom-sky-park-veza-1-culenova-5-bratislava",
+   "datum": "2026-12-25 11:51",
+   "typ": "Nájom",
+   "druh": "",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Pivničná kobka na prenájom – SKY PARK, Veža 1, Čulenova 5, Bratislava",
+   "cena": 80,
+   "cena_text": "80 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JubsnsCBCRp/pivnicna-kobka-na-prenajom-sky-park-veza-1-culenova-5-bratislava"
   }
  ],
- "aktualizovane": "2026-12-25 11:42",
- "pocet": 209
+ "aktualizovane": "2026-12-25 11:51",
+ "pocet": 210
 }
