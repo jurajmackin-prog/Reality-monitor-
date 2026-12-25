@@ -4159,8 +4159,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198810683/predaj-zahrada-s-chatou-majerska-ul-ba-vrakuna.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198812557/avenue-i-predaj-slnecny-rodinny-dom-mudronova-ba-i.php",
+   "datum": "2026-12-25 11:12",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "AVENUE I PREDAJ, slnečný rodinný dom, Mudroňova, BA I",
+   "cena": 1950000,
+   "cena_text": "Cena: 1 950 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 207.0,
+   "izby": null,
+   "cena_m2": 9420,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198812557/avenue-i-predaj-slnecny-rodinny-dom-mudronova-ba-i.php"
   }
  ],
- "aktualizovane": "2026-12-25 11:02",
- "pocet": 208
+ "aktualizovane": "2026-12-25 11:12",
+ "pocet": 209
 }
