@@ -4519,8 +4519,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198513934/prenajmem-rodinny-dom.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198820070/rodinny-dom-na-prenajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198820545/3-izbovy-dom-na-prenajom.php",
+   "datum": "2026-12-25 18:31",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "3 izbový dom na prenájom",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 105.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198820545/3-izbovy-dom-na-prenajom.php"
   }
  ],
- "aktualizovane": "2026-12-25 18:21",
- "pocet": 226
+ "aktualizovane": "2026-12-25 18:31",
+ "pocet": 227
 }
