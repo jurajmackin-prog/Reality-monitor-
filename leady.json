@@ -4279,8 +4279,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198220596/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198816636/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198816965/ponuka-prenajmu-1-ha-pozemok-bory-lamac-bratislava.php",
+   "datum": "2026-12-25 15:01",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bory",
+   "nazov": "Ponuka prenájmu – 1 ha pozemok, Bory – Lamač, Bratislava",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 10000.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198816965/ponuka-prenajmu-1-ha-pozemok-bory-lamac-bratislava.php"
   }
  ],
- "aktualizovane": "2026-12-25 14:51",
- "pocet": 214
+ "aktualizovane": "2026-12-25 15:01",
+ "pocet": 215
 }
