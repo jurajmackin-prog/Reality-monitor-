@@ -4599,8 +4599,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuKxbnd_SBb/na-predaj-slnecny-zariadeny-2-izbovy-byt-s-parkovacim-statim-v-novostavbe-matadorka"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198822925/silvester-centre-mesta.php",
+   "datum": "2026-12-25 21:01",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "SILVESTER CENTRE MESTA BRATISLAVA",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198822925/silvester-centre-mesta.php"
   }
  ],
- "aktualizovane": "2026-12-25 20:51",
- "pocet": 230
+ "aktualizovane": "2026-12-25 21:01",
+ "pocet": 231
 }
