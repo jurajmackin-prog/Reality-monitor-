@@ -4539,8 +4539,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198820545/3-izbovy-dom-na-prenajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198820919/hladame-podnajom.php",
+   "datum": "2026-12-25 18:51",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Trnava",
+   "nazov": "Hľadáme podnajom",
+   "cena": 700,
+   "cena_text": "Cena: 700 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198820919/hladame-podnajom.php"
   }
  ],
- "aktualizovane": "2026-12-25 18:41",
- "pocet": 227
+ "aktualizovane": "2026-12-25 18:51",
+ "pocet": 228
 }
