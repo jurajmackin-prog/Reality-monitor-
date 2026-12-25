@@ -4059,8 +4059,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198804279/predam-vonkajsie-parkovacie-miesto-v-stupave.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198806921/predam-pozemok-v-cilistove-blizko-xbionics.php",
+   "datum": "2026-12-25 07:51",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Dunajská Streda",
+   "nazov": "Predam pozemok v Čilistove (blízko XBionics)",
+   "cena": 159000,
+   "cena_text": "Cena: 159 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 578.0,
+   "izby": null,
+   "cena_m2": 275,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198806921/predam-pozemok-v-cilistove-blizko-xbionics.php"
   }
  ],
- "aktualizovane": "2026-12-25 07:41",
- "pocet": 203
+ "aktualizovane": "2026-12-25 07:51",
+ "pocet": 204
 }
