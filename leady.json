@@ -4239,8 +4239,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198310374/velky-47-m2-1-izbovy-byt-polus-lakeside-park.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198814271/1-izbovy-byt-polus-lakeside-park-velky-47-m2-letna.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198815943/lnecny-a-kompletne-zariadeny-4-izbovy-byt-v-ba-krasnany.php",
+   "datum": "2026-12-25 14:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Krasňany",
+   "nazov": "lnečný a kompletne zariadený 4-izbový byt v BA Krasňany",
+   "cena": 1300,
+   "cena_text": "Cena: 1 300 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 120.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198815943/lnecny-a-kompletne-zariadeny-4-izbovy-byt-v-ba-krasnany.php"
   }
  ],
- "aktualizovane": "2026-12-25 13:51",
- "pocet": 212
+ "aktualizovane": "2026-12-25 14:02",
+ "pocet": 213
 }
