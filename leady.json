@@ -4739,8 +4739,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuRINn1Kzpr/na-prenajom-exkluzivny-2-izbovy-byt-ceresne-bratislava-dubravka"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198834181/predam-parkovacie-statie.php",
+   "datum": "2026-12-26 10:32",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Záhorská Bystrica",
+   "nazov": "Predám parkovacie státie",
+   "cena": 24500,
+   "cena_text": "Cena: 24 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198834181/predam-parkovacie-statie.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198834115/realitny-kancelaria-realadr-sro.php",
+   "datum": "2026-12-26 10:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Výborná",
+   "nazov": "Realitný kancelária REALADR s.r.o.",
+   "cena": 990,
+   "cena_text": "Cena: 990 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 87.57,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198223592/realitny-kancelaria-realadr-sro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198834115/realitny-kancelaria-realadr-sro.php"
   }
  ],
- "aktualizovane": "2026-12-26 10:24",
- "pocet": 237
+ "aktualizovane": "2026-12-26 10:32",
+ "pocet": 239
 }
