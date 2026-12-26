@@ -4999,8 +4999,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198844350/chata-chalupy-dom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198845847/zaujem-o-kupu-bytu-v-petrzalke.php",
+   "datum": "2026-12-26 19:42",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Záujem o kúpu bytu v Petržalke",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198196795/zaujem-o-kupu-bytu-na-zaciatku-petrzalky.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198845847/zaujem-o-kupu-bytu-v-petrzalke.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198845872/pozemek.php",
+   "datum": "2026-12-26 19:42",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Pozemek",
+   "cena": null,
+   "cena_text": "Cena: Ponúknite",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198845872/pozemek.php"
   }
  ],
- "aktualizovane": "2026-12-26 19:31",
- "pocet": 250
+ "aktualizovane": "2026-12-26 19:42",
+ "pocet": 252
 }
