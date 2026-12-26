@@ -5059,8 +5059,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198001632/prenajom-2-izbovy-byt-v-senci.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198846070/dvojizbovy-byt-v-senci.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198847270/bratislava-kramare-3-izbovy-byt.php",
+   "datum": "2026-12-26 21:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Bratislava - Kramáre 3 izbový byt",
+   "cena": 830,
+   "cena_text": "Cena: 830 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 57.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198527509/3-izbovy-byt-bratislava-kramare-prenajom.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198847270/bratislava-kramare-3-izbovy-byt.php"
   }
  ],
- "aktualizovane": "2026-12-26 20:51",
- "pocet": 253
+ "aktualizovane": "2026-12-26 21:02",
+ "pocet": 254
 }
