@@ -4819,8 +4819,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198220596/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198834412/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju_neqtbvfu/bratislava-letisko-pozemok-2-000-m2",
+   "datum": "2026-12-26 12:11",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Vrakuňa",
+   "nazov": "BRATISLAVA – LETISKO | Pozemok 2 000 m²",
+   "cena": 74900,
+   "cena_text": "74900 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 2000.0,
+   "izby": null,
+   "cena_m2": 37,
+   "predajca": "súkromník",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198496211/bratislava-letisko-pozemok-2-000-m-parkovisko-firemn.php",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju_neqTbvfu/bratislava-letisko-pozemok-2-000-m2"
   }
  ],
- "aktualizovane": "2026-12-26 12:02",
- "pocet": 241
+ "aktualizovane": "2026-12-26 12:11",
+ "pocet": 242
 }
