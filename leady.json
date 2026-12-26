@@ -4859,8 +4859,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198838244/prenajom-2-bytove-jednotky.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198839202/stylivy-apartman-pri-kitzbuhel.php",
+   "datum": "2026-12-26 13:52",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Predajná",
+   "nazov": "Štylivy apartmán pri Kitzbühel",
+   "cena": 449000,
+   "cena_text": "Cena: 449 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 60.0,
+   "izby": 5,
+   "cena_m2": 7483,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198839202/stylivy-apartman-pri-kitzbuhel.php"
   }
  ],
- "aktualizovane": "2026-12-26 13:41",
- "pocet": 243
+ "aktualizovane": "2026-12-26 13:52",
+ "pocet": 244
 }
