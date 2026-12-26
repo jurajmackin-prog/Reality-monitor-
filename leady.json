@@ -4959,8 +4959,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju0He2lHDNt/utulna-garsonka-na-prenajom-s-vyvysenou-spiacou-castou-ruzinov-trnavka-dornyk"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/justco3ks8j/predaj-bytu-3-izbovy-65-m2",
+   "datum": "2026-12-26 18:02",
+   "typ": "Predaj",
+   "druh": "3 izbový byt",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Trnava 3",
+   "nazov": "Predaj bytu 3-izbový 65 m²",
+   "cena": 215000,
+   "cena_text": "215000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 65.0,
+   "izby": 3,
+   "cena_m2": 3308,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JusTcO3kS8j/predaj-bytu-3-izbovy-65-m2"
   }
  ],
- "aktualizovane": "2026-12-26 17:51",
- "pocet": 248
+ "aktualizovane": "2026-12-26 18:02",
+ "pocet": 249
 }
