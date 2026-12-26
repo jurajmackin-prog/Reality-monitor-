@@ -4919,8 +4919,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuPmeMVwXfO/prenajom-2-izboveho-bytu-od-590-euro-vratane-energii-3-moznosti-byvania-priamo-od-majitela-dunajska-streda"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juqemiika8d/odstupenie-depilatorium-salonu",
+   "datum": "2026-12-26 16:02",
+   "typ": "Nájom",
+   "druh": "Obchodné priestory",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "Odstúpenie Depilatorium salónu",
+   "cena": 8,
+   "cena_text": "8 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuqEmiIkA8d/odstupenie-depilatorium-salonu"
   }
  ],
- "aktualizovane": "2026-12-26 15:51",
- "pocet": 246
+ "aktualizovane": "2026-12-26 16:02",
+ "pocet": 247
 }
