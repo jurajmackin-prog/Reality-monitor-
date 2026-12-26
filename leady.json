@@ -4979,8 +4979,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JusTcO3kS8j/predaj-bytu-3-izbovy-65-m2"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198844350/chata-chalupy-dom.php",
+   "datum": "2026-12-26 18:12",
+   "typ": "Nájom",
+   "druh": "Rekreačné nehnuteľnosti",
+   "okres": "Galanta",
+   "kraj": "Trnavský kraj",
+   "obec": "Galanta",
+   "nazov": "Chata chalupy dom",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198844350/chata-chalupy-dom.php"
   }
  ],
- "aktualizovane": "2026-12-26 18:02",
- "pocet": 249
+ "aktualizovane": "2026-12-26 18:12",
+ "pocet": 250
 }
