@@ -4779,8 +4779,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198223592/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198834115/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198834326/rebsk-predaj-3-izb-byt-92-m2-novostavba-livana-zahorsk.php",
+   "datum": "2026-12-26 10:42",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bory",
+   "nazov": "REB.SK Predaj 3-izb. byt, 92 m2, novostavba Livana – Záhorsk",
+   "cena": 354000,
+   "cena_text": "Cena: 354 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 92.0,
+   "izby": 3,
+   "cena_m2": 3848,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198834326/rebsk-predaj-3-izb-byt-92-m2-novostavba-livana-zahorsk.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198834412/realitny-kancelaria-realadr-sro.php",
+   "datum": "2026-12-26 10:42",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Realitný kancelária REALADR s.r.o.",
+   "cena": 1248,
+   "cena_text": "Cena: 1 248 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 100.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198220596/realitny-kancelaria-realadr-sro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198834412/realitny-kancelaria-realadr-sro.php"
   }
  ],
- "aktualizovane": "2026-12-26 10:32",
- "pocet": 239
+ "aktualizovane": "2026-12-26 10:42",
+ "pocet": 241
 }
