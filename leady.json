@@ -4719,8 +4719,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198220596/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198833253/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jurinn1kzpr/na-prenajom-exkluzivny-2-izbovy-byt-ceresne-bratislava-dubravka",
+   "datum": "2026-12-26 10:21",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "Na prenájom exkluzívny 2 izbový byt Čerešne, Bratislava-Dúbravka",
+   "cena": 980,
+   "cena_text": "980 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 49.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuRINn1Kzpr/na-prenajom-exkluzivny-2-izbovy-byt-ceresne-bratislava-dubravka"
   }
  ],
- "aktualizovane": "2026-12-26 10:12",
- "pocet": 236
+ "aktualizovane": "2026-12-26 10:21",
+ "pocet": 237
 }
