@@ -4839,8 +4839,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198496211/bratislava-letisko-pozemok-2-000-m-parkovisko-firemn.php",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju_neqTbvfu/bratislava-letisko-pozemok-2-000-m2"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198838244/prenajom-2-bytove-jednotky.php",
+   "datum": "2026-12-26 13:02",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Prenajom 2 bytove jednotky",
+   "cena": 1300,
+   "cena_text": "Cena: 1 300 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198838244/prenajom-2-bytove-jednotky.php"
   }
  ],
- "aktualizovane": "2026-12-26 12:51",
- "pocet": 242
+ "aktualizovane": "2026-12-26 13:02",
+ "pocet": 243
 }
