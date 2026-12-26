@@ -5079,8 +5079,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198527509/3-izbovy-byt-bratislava-kramare-prenajom.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198847270/bratislava-kramare-3-izbovy-byt.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juf38snzuld/velky-3-izbovy-byt-s-garazou-vlastnym-dvorom-v-centre",
+   "datum": "2026-12-26 21:12",
+   "typ": "Nájom",
+   "druh": "3 izbový byt",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Veľký 3-izbový byt s garážou, vlastným dvorom v centre",
+   "cena": 1000,
+   "cena_text": "1000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": null,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Juf38SnZUlD/velky-3-izbovy-byt-s-garazou-vlastnym-dvorom-v-centre"
   }
  ],
- "aktualizovane": "2026-12-26 21:02",
- "pocet": 254
+ "aktualizovane": "2026-12-26 21:12",
+ "pocet": 255
 }
