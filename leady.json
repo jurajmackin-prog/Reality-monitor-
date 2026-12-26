@@ -5039,8 +5039,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198845872/pozemek.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198846070/dvojizbovy-byt-v-senci.php",
+   "datum": "2026-12-26 19:51",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Dvojizbový byt v Senci",
+   "cena": 750,
+   "cena_text": "Cena: 750 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 54.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198001632/prenajom-2-izbovy-byt-v-senci.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198846070/dvojizbovy-byt-v-senci.php"
   }
  ],
- "aktualizovane": "2026-12-26 19:42",
- "pocet": 252
+ "aktualizovane": "2026-12-26 19:51",
+ "pocet": 253
 }
