@@ -4879,8 +4879,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198839202/stylivy-apartman-pri-kitzbuhel.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/julcshp9aaz/utulny-byt-s-peknym-vyhladom",
+   "datum": "2026-12-26 14:12",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "Útulný byt s pekným výhľadom",
+   "cena": 139000,
+   "cena_text": "139000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 44.0,
+   "izby": 2,
+   "cena_m2": 3159,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuLcsHp9AAz/utulny-byt-s-peknym-vyhladom"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jupmemvwxfo/prenajom-2-izboveho-bytu-od-590-euro-vratane-energii-3-moznosti-byvania-priamo-od-majitela-dunajska-streda",
+   "datum": "2026-12-26 14:12",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Dunajská Streda",
+   "nazov": "Prenájom 2-izbového bytu od 590 € vrátane energií | 3 možnosti bývania",
+   "cena": 590,
+   "cena_text": "590 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 40.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuPmeMVwXfO/prenajom-2-izboveho-bytu-od-590-euro-vratane-energii-3-moznosti-byvania-priamo-od-majitela-dunajska-streda"
   }
  ],
- "aktualizovane": "2026-12-26 14:01",
- "pocet": 244
+ "aktualizovane": "2026-12-26 14:12",
+ "pocet": 246
 }
