@@ -4939,8 +4939,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuqEmiIkA8d/odstupenie-depilatorium-salonu"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju0he2lhdnt/utulna-garsonka-na-prenajom-s-vyvysenou-spiacou-castou-ruzinov-trnavka-dornyk",
+   "datum": "2026-12-26 16:51",
+   "typ": "Nájom",
+   "druh": "Garsónka",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Útulná garsónka na prenájom s vyvýšenou spiacou časťou – Ružinov (Trnávka, DORNYK)",
+   "cena": 570,
+   "cena_text": "570 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 23.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju0He2lHDNt/utulna-garsonka-na-prenajom-s-vyvysenou-spiacou-castou-ruzinov-trnavka-dornyk"
   }
  ],
- "aktualizovane": "2026-12-26 16:41",
- "pocet": 247
+ "aktualizovane": "2026-12-26 16:51",
+ "pocet": 248
 }
