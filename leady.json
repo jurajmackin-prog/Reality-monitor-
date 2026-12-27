@@ -5259,8 +5259,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198862088/single-room-appartment-required.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198863507/prenajmem-rodinny-dom-ivanka-pri-dunaji.php",
+   "datum": "2026-12-27 12:51",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Ivanka pri Dunaji",
+   "nazov": "Prenajmem rodinný dom Ivanka pri Dunaji",
+   "cena": 1100,
+   "cena_text": "Cena: 1 100 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 95.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198059289/3izbovy-rodinny-dom-so-zahradkou-ivanka-pri-dunaji.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198863507/prenajmem-rodinny-dom-ivanka-pri-dunaji.php"
   }
  ],
- "aktualizovane": "2026-12-27 12:41",
- "pocet": 263
+ "aktualizovane": "2026-12-27 12:51",
+ "pocet": 264
 }
