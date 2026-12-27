@@ -5139,8 +5139,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198849436/pozemok-pre-vystabu-rod-domov-mala-paka-35535m2.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198850396/predaj-rodinneho-domu-v-rajke.php",
+   "datum": "2026-12-27 05:31",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Predaj rodinného domu v Rajke",
+   "cena": 159000,
+   "cena_text": "Cena: 159 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 90.0,
+   "izby": null,
+   "cena_m2": 1767,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198850396/predaj-rodinneho-domu-v-rajke.php"
   }
  ],
- "aktualizovane": "2026-12-27 05:21",
- "pocet": 257
+ "aktualizovane": "2026-12-27 05:31",
+ "pocet": 258
 }
