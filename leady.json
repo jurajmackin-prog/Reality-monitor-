@@ -5519,8 +5519,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/JubR5ucGuev/1-izboby-apartman-s-terasou-nivy",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198868625/1-izbovy-apartman-s-terasou-nivy.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198869904/garaz-prenajom-martinengova-bratislava.php",
+   "datum": "2026-12-27 17:11",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "GARAZ PRENAJOM MARTINENGOVA BRATISLAVA",
+   "cena": 180,
+   "cena_text": "Cena: 180 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198073109/garaz-prenajom-martinengova-bratislava.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198869904/garaz-prenajom-martinengova-bratislava.php"
   }
  ],
- "aktualizovane": "2026-12-27 17:02",
- "pocet": 276
+ "aktualizovane": "2026-12-27 17:11",
+ "pocet": 277
 }
