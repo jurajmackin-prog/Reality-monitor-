@@ -5559,8 +5559,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198871345/hladame-si-dlhodoby-prenajom-v-ruzinove.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198874584/predava-sa-4-izbovy-rodinny-dom-118-m-od-majitela-so-samos.php",
+   "datum": "2026-12-27 21:01",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Most pri Bratislave",
+   "nazov": "Predáva sa 4-izbový rodinný dom 118 m², od majiteľa so samos",
+   "cena": 328000,
+   "cena_text": "Cena: 328 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 118.0,
+   "izby": 4,
+   "cena_m2": 2780,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198874584/predava-sa-4-izbovy-rodinny-dom-118-m-od-majitela-so-samos.php"
   }
  ],
- "aktualizovane": "2026-12-27 20:51",
- "pocet": 278
+ "aktualizovane": "2026-12-27 21:01",
+ "pocet": 279
 }
