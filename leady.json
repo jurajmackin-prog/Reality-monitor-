@@ -5379,8 +5379,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198228073/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198865883/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198866130/prenajom-garaze-na-medvedovej-ulici-garazovy-dom.php",
+   "datum": "2026-12-27 14:31",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "prenájom garáže na Medveďovej ulici - garážový dom",
+   "cena": 130,
+   "cena_text": "Cena: 130 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 18.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198866130/prenajom-garaze-na-medvedovej-ulici-garazovy-dom.php"
   }
  ],
- "aktualizovane": "2026-12-27 14:21",
- "pocet": 269
+ "aktualizovane": "2026-12-27 14:31",
+ "pocet": 270
 }
