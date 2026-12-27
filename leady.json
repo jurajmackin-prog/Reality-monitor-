@@ -5359,8 +5359,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198228073/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198865199/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198865883/realitny-kancelaria-realadr-sro.php",
+   "datum": "2026-12-27 14:21",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Realitný kancelária REALADR s.r.o.",
+   "cena": 549,
+   "cena_text": "Cena: 549 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 39.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198228073/realitny-kancelaria-realadr-sro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198865883/realitny-kancelaria-realadr-sro.php"
   }
  ],
- "aktualizovane": "2026-12-27 14:11",
- "pocet": 268
+ "aktualizovane": "2026-12-27 14:21",
+ "pocet": 269
 }
