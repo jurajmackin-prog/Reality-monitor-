@@ -5439,8 +5439,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/196885309/4-izbovy-byt-na-predaj-po-rekonstrukcii.php",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuYM-H5_M42/predam-byt-po-komoletnej-rekonstrukcii"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jun_jakcfjs/exkluzivna-ponuka-dlhodobeho-prenajmu",
+   "datum": "2026-12-27 16:03",
+   "typ": "Nájom",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Nové Mesto",
+   "nazov": "Exkluzívna ponuka dlhodobého prenájmu",
+   "cena": 1750,
+   "cena_text": "1750 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 95.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Jun_jaKCFJS/exkluzivna-ponuka-dlhodobeho-prenajmu"
   }
  ],
- "aktualizovane": "2026-12-27 15:51",
- "pocet": 272
+ "aktualizovane": "2026-12-27 16:03",
+ "pocet": 273
 }
