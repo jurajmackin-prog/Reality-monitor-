@@ -5239,8 +5239,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198048626/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198860197/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198862088/single-room-appartment-required.php",
+   "datum": "2026-12-27 12:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Single room Appartment Required",
+   "cena": 500,
+   "cena_text": "Cena: 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198862088/single-room-appartment-required.php"
   }
  ],
- "aktualizovane": "2026-12-27 11:51",
- "pocet": 262
+ "aktualizovane": "2026-12-27 12:02",
+ "pocet": 263
 }
