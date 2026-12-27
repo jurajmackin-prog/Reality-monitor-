@@ -5539,8 +5539,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198073109/garaz-prenajom-martinengova-bratislava.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198869904/garaz-prenajom-martinengova-bratislava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198871345/hladame-si-dlhodoby-prenajom-v-ruzinove.php",
+   "datum": "2026-12-27 18:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Hľadáme si dlhodobý prenájom v Ružinove.",
+   "cena": 1300,
+   "cena_text": "Cena: 1 300 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 55.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198871345/hladame-si-dlhodoby-prenajom-v-ruzinove.php"
   }
  ],
- "aktualizovane": "2026-12-27 18:11",
- "pocet": 277
+ "aktualizovane": "2026-12-27 18:22",
+ "pocet": 278
 }
