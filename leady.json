@@ -5319,8 +5319,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198545423/prenajom-2-izbovy-byt-515-m-dubravka-cabanova-750-e-vs.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198864354/prenajom-2-izbovy-byt-515-m-dubravka-cabanova-800-e.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198864457/prenajom-garazove-parkovacie-statie-petrzalka-betliarska.php",
+   "datum": "2026-12-27 13:32",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "PRENÁJOM: Garážové parkovacie státie, Petržalka Betliarska",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": 10.8,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198864457/prenajom-garazove-parkovacie-statie-petrzalka-betliarska.php"
   }
  ],
- "aktualizovane": "2026-12-27 13:22",
- "pocet": 266
+ "aktualizovane": "2026-12-27 13:32",
+ "pocet": 267
 }
