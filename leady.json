@@ -5299,8 +5299,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/JuXu3vLsNMw/zariadeny-2-izbovy-byt-na-ulici-vysehradska-v-bratislave",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198863821/zariadeny-2-izbovy-byt-na-ulici-vysehradska-v-bratislave.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198864354/prenajom-2-izbovy-byt-515-m-dubravka-cabanova-800-e.php",
+   "datum": "2026-12-27 13:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "Prenájom 2-izbový byt 51,5 m², Dúbravka – Cabanova, 800 €",
+   "cena": 800,
+   "cena_text": "Cena: 800 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 51.5,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198545423/prenajom-2-izbovy-byt-515-m-dubravka-cabanova-750-e-vs.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198864354/prenajom-2-izbovy-byt-515-m-dubravka-cabanova-800-e.php"
   }
  ],
- "aktualizovane": "2026-12-27 13:12",
- "pocet": 265
+ "aktualizovane": "2026-12-27 13:22",
+ "pocet": 266
 }
