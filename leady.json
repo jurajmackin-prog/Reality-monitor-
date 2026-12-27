@@ -5119,8 +5119,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198849398/moderne-rodinne-byvanie-v-tichej-lokalite-zahorska-bystrica.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198849436/pozemok-pre-vystabu-rod-domov-mala-paka-35535m2.php",
+   "datum": "2026-12-27 01:21",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Šamorín",
+   "nazov": "Pozemok pre výstabu rod domov Malá Paka 3553,5m2",
+   "cena": 130,
+   "cena_text": "Cena: 130 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 3553.5,
+   "izby": null,
+   "cena_m2": 0,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198849436/pozemok-pre-vystabu-rod-domov-mala-paka-35535m2.php"
   }
  ],
- "aktualizovane": "2026-12-27 01:11",
- "pocet": 256
+ "aktualizovane": "2026-12-27 01:21",
+ "pocet": 257
 }
