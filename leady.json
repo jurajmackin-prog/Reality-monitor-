@@ -5499,8 +5499,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JubR5ucGuev/1-izboby-apartman-s-terasou-nivy"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198868625/1-izbovy-apartman-s-terasou-nivy.php",
+   "datum": "2026-12-27 16:41",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "1 IZBOVÝ APARTMÁN S TERASOU Nivy",
+   "cena": 199900,
+   "cena_text": "Cena: 199 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 32.0,
+   "izby": 1,
+   "cena_m2": 6247,
+   "predajca": "súkromník",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/JubR5ucGuev/1-izboby-apartman-s-terasou-nivy",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198868625/1-izbovy-apartman-s-terasou-nivy.php"
   }
  ],
- "aktualizovane": "2026-12-27 16:32",
- "pocet": 275
+ "aktualizovane": "2026-12-27 16:41",
+ "pocet": 276
 }
