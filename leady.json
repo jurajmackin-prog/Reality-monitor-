@@ -5479,8 +5479,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198157198/prenajom-4i-dom-predzahradka-3x-parkovanie.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198868186/prenajom-4i-dom-predzahradka-3x-parkovanie.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jubr5ucguev/1-izboby-apartman-s-terasou-nivy",
+   "datum": "2026-12-27 16:32",
+   "typ": "Predaj",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "MODERNÝ 1 IZBOVÝ APARTMÁN S TERASOU Nivy",
+   "cena": 199900,
+   "cena_text": "199900 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 29.0,
+   "izby": 1,
+   "cena_m2": 6893,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JubR5ucGuev/1-izboby-apartman-s-terasou-nivy"
   }
  ],
- "aktualizovane": "2026-12-27 16:21",
- "pocet": 274
+ "aktualizovane": "2026-12-27 16:32",
+ "pocet": 275
 }
