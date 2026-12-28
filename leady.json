@@ -6319,8 +6319,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198894180/vajnorske-jazera.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/judgzjl0xd2/prenajom-2-izboveho-bytu-60-m2-odbojarov-648-bratislava-nove-mesto",
+   "datum": "2026-12-28 13:42",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom 2-izbového bytu, 60 m², Odbojárov 64/8, Bratislava – Nové Mesto",
+   "cena": 550,
+   "cena_text": "550 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 60.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JudGZJl0xd2/prenajom-2-izboveho-bytu-60-m2-odbojarov-648-bratislava-nove-mesto"
   }
  ],
- "aktualizovane": "2026-12-28 13:32",
- "pocet": 316
+ "aktualizovane": "2026-12-28 13:42",
+ "pocet": 317
 }
