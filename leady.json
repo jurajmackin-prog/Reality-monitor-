@@ -6419,8 +6419,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198895942/predam-3-izbovy-byt-s-vyhladom-na-hrad.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198896702/2-izb-byt-novostavba-perla-ruzinova-dom-platinum.php",
+   "datum": "2026-12-28 14:52",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "2 izb. byt – NOVOSTAVBA Perla Ružinova , Dom Platinum",
+   "cena": 800,
+   "cena_text": "Cena: 800 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 55.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198896702/2-izb-byt-novostavba-perla-ruzinova-dom-platinum.php"
   }
  ],
- "aktualizovane": "2026-12-28 14:42",
- "pocet": 321
+ "aktualizovane": "2026-12-28 14:52",
+ "pocet": 322
 }
