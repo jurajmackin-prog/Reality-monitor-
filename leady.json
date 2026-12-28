@@ -6559,8 +6559,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198900161/prenajmem-garaz-na-dlhych-dieloch-bratislava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198903165/na-prenajom-2-izbovy-byt-s-parkovanim-klimatizaciou-a-balko.php",
+   "datum": "2026-12-28 19:12",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Zlaté",
+   "nazov": "Na prenájom 2-izbový byt s parkovaním, klimatizáciou a balkó",
+   "cena": 960,
+   "cena_text": "Cena: 960 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 58.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198903165/na-prenajom-2-izbovy-byt-s-parkovanim-klimatizaciou-a-balko.php"
   }
  ],
- "aktualizovane": "2026-12-28 19:02",
- "pocet": 328
+ "aktualizovane": "2026-12-28 19:12",
+ "pocet": 329
 }
