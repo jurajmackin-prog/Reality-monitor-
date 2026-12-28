@@ -6359,8 +6359,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198894788/prenajom-vnutorneho-garazoveho-statia-s-kobkou.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198895229/prenajom-garzonky-vilova-ul-bratislava-zaciatok-petrzalky.php",
+   "datum": "2026-12-28 14:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom garzonky Vilova ul. Bratislava zaciatok Petržalky",
+   "cena": 400,
+   "cena_text": "Cena: 400 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 22.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198895229/prenajom-garzonky-vilova-ul-bratislava-zaciatok-petrzalky.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198895155/oplotena-spevnena-plocha-na-prenajom-bratislava-vajnorska.php",
+   "datum": "2026-12-28 14:02",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "OPLOTENÁ SPEVNENÁ PLOCHA NA PRENÁJOM, BRATISLAVA - VAJNORSKÁ",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": 12000.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198895155/oplotena-spevnena-plocha-na-prenajom-bratislava-vajnorska.php"
   }
  ],
- "aktualizovane": "2026-12-28 13:52",
- "pocet": 318
+ "aktualizovane": "2026-12-28 14:02",
+ "pocet": 320
 }
