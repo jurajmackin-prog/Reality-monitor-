@@ -6339,8 +6339,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JudGZJl0xd2/prenajom-2-izboveho-bytu-60-m2-odbojarov-648-bratislava-nove-mesto"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198894788/prenajom-vnutorneho-garazoveho-statia-s-kobkou.php",
+   "datum": "2026-12-28 13:52",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom vnútorného garážového státia s kobkou",
+   "cena": 140,
+   "cena_text": "Cena: 140 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 17.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198894788/prenajom-vnutorneho-garazoveho-statia-s-kobkou.php"
   }
  ],
- "aktualizovane": "2026-12-28 13:42",
- "pocet": 317
+ "aktualizovane": "2026-12-28 13:52",
+ "pocet": 318
 }
