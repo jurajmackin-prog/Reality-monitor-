@@ -5639,8 +5639,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198878068/dopyt-chata-na-dlhodoby-prenajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198881826/2-izbovy-byt-s-parkovanim-a-vyhladom-na-bratislavsky-hrad-j.php",
+   "datum": "2026-12-28 08:02",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "",
+   "nazov": "2 izbový byt s parkovaním a výhľadom na Bratislavský hrad, J",
+   "cena": 304900,
+   "cena_text": "Cena: 304 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": 2,
+   "cena_m2": 6098,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198881826/2-izbovy-byt-s-parkovanim-a-vyhladom-na-bratislavsky-hrad-j.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198881792/predaj-murovana-chata-dom-rekreacna-bojnice.php",
+   "datum": "2026-12-28 08:02",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bojnice",
+   "nazov": "predaj/ murovaná chata (dom) Rekreačná - Bojnice",
+   "cena": 218000,
+   "cena_text": "Cena: 218 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 100.0,
+   "izby": null,
+   "cena_m2": 2180,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198881792/predaj-murovana-chata-dom-rekreacna-bojnice.php"
   }
  ],
- "aktualizovane": "2026-12-28 07:52",
- "pocet": 282
+ "aktualizovane": "2026-12-28 08:02",
+ "pocet": 284
 }
