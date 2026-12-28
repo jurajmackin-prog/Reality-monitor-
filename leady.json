@@ -5839,8 +5839,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198197191/chata-na-prenajom-nad-modru-3km.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198885139/chata-na-prenajom-nad-modru-3km.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198885962/pozemok-vymera-218-m2-sirka-16-m.php",
+   "datum": "2026-12-28 09:51",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "Pozemok výmera 218 m2, šírka 16 m.",
+   "cena": 25000,
+   "cena_text": "Cena: 25 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 218.0,
+   "izby": null,
+   "cena_m2": 115,
+   "predajca": "neznámy",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/Ju9VwlaEJWo/pozemok-vymera-218-m2-sirka-16-m",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198885962/pozemok-vymera-218-m2-sirka-16-m.php"
   }
  ],
- "aktualizovane": "2026-12-28 09:42",
- "pocet": 292
+ "aktualizovane": "2026-12-28 09:51",
+ "pocet": 293
 }
