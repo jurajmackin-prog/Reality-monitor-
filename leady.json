@@ -6259,8 +6259,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198172313/spevnena-plocha-podunajske-biskupice.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198892282/oplotena-spevnena-plocha-v-bratislave-podunajske-biskupice.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198893354/exkluzivne-nadstandardny-5-izbovy-bungalov-v-areali-tri-vod.php",
+   "datum": "2026-12-28 13:12",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Most pri Bratislave",
+   "nazov": "EXKLUZÍVNE: Nadštandardný 5-izbový bungalov v areáli Tri vod",
+   "cena": 570000,
+   "cena_text": "Cena: 570 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 886.0,
+   "izby": 5,
+   "cena_m2": 643,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198893354/exkluzivne-nadstandardny-5-izbovy-bungalov-v-areali-tri-vod.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juogv1kkyr4/1izbovy-byt-s-balkonom-37m2",
+   "datum": "2026-12-28 13:12",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Trnava 1",
+   "nazov": "1.izbový byt s balkónom 37m2",
+   "cena": 470,
+   "cena_text": "470 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 37.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuOgV1Kkyr4/1izbovy-byt-s-balkonom-37m2"
   }
  ],
- "aktualizovane": "2026-12-28 13:02",
- "pocet": 313
+ "aktualizovane": "2026-12-28 13:12",
+ "pocet": 315
 }
