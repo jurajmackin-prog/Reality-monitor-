@@ -6459,8 +6459,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju0qMIAc1Hc/4-izbova-bytova-jednotka-01-v-rodinnom-dvojdome"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198898028/predam-garaz-bernolakovo-druzstevna-ulica-v-ov.php",
+   "datum": "2026-12-28 15:42",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bernolákovo",
+   "nazov": "PREDÁM GARÁŽ BERNOLÁKOVO DRUŽSTEVNÁ ULICA V OV",
+   "cena": 32900,
+   "cena_text": "Cena: 32 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 18.0,
+   "izby": null,
+   "cena_m2": 1828,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198898028/predam-garaz-bernolakovo-druzstevna-ulica-v-ov.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jus74tbdco4/nadstandarny-slnecny-1i-byt-3826m2-s-lodziou-567m2-slnecnice-mesto",
+   "datum": "2026-12-28 15:42",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Nadštandardný, slnečný 1i byt 38,26m2, s lodžiou 5.67m2, SLNEČNICE MESTO",
+   "cena": 760,
+   "cena_text": "760 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 38.26,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Jus74tBDCo4/nadstandarny-slnecny-1i-byt-3826m2-s-lodziou-567m2-slnecnice-mesto"
   }
  ],
- "aktualizovane": "2026-12-28 15:32",
- "pocet": 323
+ "aktualizovane": "2026-12-28 15:42",
+ "pocet": 325
 }
