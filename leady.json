@@ -6639,8 +6639,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198906709/garazove-statie-tomasikova-projekt-omnia-ruzinov.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juoy8xjwcby/zrekonstruovany-3-izbovy-byt-s-lodziou-ruzinovprievoz-priamo-od-majitela",
+   "datum": "2026-12-28 22:51",
+   "typ": "Predaj",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Zrekonštruovaný 3 izbový byt s lodžiou, Ružinov/Prievoz priamo od majiteľa",
+   "cena": 307800,
+   "cena_text": "307800 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 69.0,
+   "izby": 3,
+   "cena_m2": 4461,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuOy8xJwCbY/zrekonstruovany-3-izbovy-byt-s-lodziou-ruzinovprievoz-priamo-od-majitela"
   }
  ],
- "aktualizovane": "2026-12-28 22:41",
- "pocet": 332
+ "aktualizovane": "2026-12-28 22:51",
+ "pocet": 333
 }
