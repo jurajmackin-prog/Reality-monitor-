@@ -6439,8 +6439,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198896702/2-izb-byt-novostavba-perla-ruzinova-dom-platinum.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju0qmiac1hc/4-izbova-bytova-jednotka-01-v-rodinnom-dvojdome",
+   "datum": "2026-12-28 15:12",
+   "typ": "Predaj",
+   "druh": "Rodinný dom",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "4-izbová bytová jednotka 01 v rodinnom dvojdome",
+   "cena": 299000,
+   "cena_text": "299000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 102.0,
+   "izby": 4,
+   "cena_m2": 2931,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju0qMIAc1Hc/4-izbova-bytova-jednotka-01-v-rodinnom-dvojdome"
   }
  ],
- "aktualizovane": "2026-12-28 15:02",
- "pocet": 322
+ "aktualizovane": "2026-12-28 15:12",
+ "pocet": 323
 }
