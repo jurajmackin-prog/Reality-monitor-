@@ -6299,8 +6299,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuOgV1Kkyr4/1izbovy-byt-s-balkonom-37m2"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198894180/vajnorske-jazera.php",
+   "datum": "2026-12-28 13:32",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Vajnorske jazerá",
+   "cena": 290000,
+   "cena_text": "Cena: 290 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 100.0,
+   "izby": null,
+   "cena_m2": 2900,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198894180/vajnorske-jazera.php"
   }
  ],
- "aktualizovane": "2026-12-28 13:22",
- "pocet": 315
+ "aktualizovane": "2026-12-28 13:32",
+ "pocet": 316
 }
