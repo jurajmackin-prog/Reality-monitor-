@@ -5959,8 +5959,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198887070/skalicka-cesta-18m2-elektrika.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198889035/prenajom-garsonky-centrum-obchodna-ul-bratislava.php",
+   "datum": "2026-12-28 11:12",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "🏙️ Prenájom garsónky, Centrum, Obchodná ul., Bratislava 🏙️",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 33.6,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198889035/prenajom-garsonky-centrum-obchodna-ul-bratislava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198888903/prenajom-izbovy-byt-so-zahradkou-miloslavov-alzbetin-dvor.php",
+   "datum": "2026-12-28 11:12",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Miloslavov",
+   "nazov": "PRENÁJOM 3izbový byt so záhradkou Miloslavov - Alžbetin dvor",
+   "cena": 800,
+   "cena_text": "Cena: 800 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 58.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198888903/prenajom-izbovy-byt-so-zahradkou-miloslavov-alzbetin-dvor.php"
   }
  ],
- "aktualizovane": "2026-12-28 11:02",
- "pocet": 298
+ "aktualizovane": "2026-12-28 11:12",
+ "pocet": 300
 }
