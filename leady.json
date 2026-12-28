@@ -5999,8 +5999,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198888903/prenajom-izbovy-byt-so-zahradkou-miloslavov-alzbetin-dvor.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198889522/aark-3-izb-mezonet-s-2-kupelnami-budovatelska-1-nivy.php",
+   "datum": "2026-12-28 11:22",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "AARK: 3 izb. mezonet s 2 kúpeľňami, Budovateľská 1 - NIVY",
+   "cena": 566500,
+   "cena_text": "Cena: 566 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 98.49,
+   "izby": 3,
+   "cena_m2": 5752,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198889522/aark-3-izb-mezonet-s-2-kupelnami-budovatelska-1-nivy.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198889206/prenajom-3i-byt-dubravka-bratislava-loggia-klima.php",
+   "datum": "2026-12-28 11:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "Prenájom 3i byt - Dúbravka Bratislava, loggia, klíma",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 65.44,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198151291/prenajom-3i-byt-dubravka-bratislava-loggia-klima.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198889206/prenajom-3i-byt-dubravka-bratislava-loggia-klima.php"
   }
  ],
- "aktualizovane": "2026-12-28 11:12",
- "pocet": 300
+ "aktualizovane": "2026-12-28 11:22",
+ "pocet": 302
 }
