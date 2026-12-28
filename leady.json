@@ -6499,8 +6499,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Jus74tBDCo4/nadstandarny-slnecny-1i-byt-3826m2-s-lodziou-567m2-slnecnice-mesto"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198898753/predam-dom-v-bratislave.php",
+   "datum": "2026-12-28 16:12",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Predam dom v Bratislave",
+   "cena": 3300,
+   "cena_text": "Cena: 3 300 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 140.0,
+   "izby": null,
+   "cena_m2": 24,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198898753/predam-dom-v-bratislave.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198898917/zariadene-byty-v-lokalite-pri-samorine-obec-novy-zivot.php",
+   "datum": "2026-12-28 16:12",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Nový Život",
+   "nazov": "Zariadené byty v lokalite pri Šamoríne - obec Nový Život",
+   "cena": 290,
+   "cena_text": "Cena: 290 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 33.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198165949/zariadene-byty-v-lokalite-pri-samorine-obec-novy-zivot.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198898917/zariadene-byty-v-lokalite-pri-samorine-obec-novy-zivot.php"
   }
  ],
- "aktualizovane": "2026-12-28 16:02",
- "pocet": 325
+ "aktualizovane": "2026-12-28 16:12",
+ "pocet": 327
 }
