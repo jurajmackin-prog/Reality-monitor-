@@ -5919,8 +5919,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198886748/vo-vystavbe-2-izbovy-byt-d2-s-pivnicou-a-lodziou-5259-m.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198887192/parkovacie-statie-v-sky-parku.php",
+   "datum": "2026-12-28 10:22",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Parkovacie státie v Sky parku.",
+   "cena": 52000,
+   "cena_text": "Cena: 52 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198887192/parkovacie-statie-v-sky-parku.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198887070/skalicka-cesta-18m2-elektrika.php",
+   "datum": "2026-12-28 10:22",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Skalicka cesta 18m2 elektrika",
+   "cena": 30450,
+   "cena_text": "Cena: 30 450 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 18.0,
+   "izby": null,
+   "cena_m2": 1692,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198887070/skalicka-cesta-18m2-elektrika.php"
   }
  ],
- "aktualizovane": "2026-12-28 10:12",
- "pocet": 296
+ "aktualizovane": "2026-12-28 10:22",
+ "pocet": 298
 }
