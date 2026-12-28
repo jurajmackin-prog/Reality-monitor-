@@ -6039,8 +6039,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198151291/prenajom-3i-byt-dubravka-bratislava-loggia-klima.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198889206/prenajom-3i-byt-dubravka-bratislava-loggia-klima.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198890016/dvojizbovy-byt-v-sirsom-centre.php",
+   "datum": "2026-12-28 11:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Dvojizbový byt v širšom centre",
+   "cena": 700,
+   "cena_text": "Cena: 700 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 57.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198890016/dvojizbovy-byt-v-sirsom-centre.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198889853/apartman-garsonka-komfortne-ubytovanie-dubravka.php",
+   "datum": "2026-12-28 11:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "🌿Apartmán / Garsónka - Komfortné ubytovanie - Dúbravka",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 26.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198889853/apartman-garsonka-komfortne-ubytovanie-dubravka.php"
   }
  ],
- "aktualizovane": "2026-12-28 11:22",
- "pocet": 302
+ "aktualizovane": "2026-12-28 11:32",
+ "pocet": 304
 }
