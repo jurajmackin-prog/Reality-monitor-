@@ -6099,8 +6099,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198383419/investicna-prilezitost-projekt-3-modernych-rodinnych-domov.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198890625/investicna-prilezitost-projekt-3-modernych-rodinnych-domov.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju17krsbgll/moderny-2-izbovy-byt-na-slnecniciach-bez-rk",
+   "datum": "2026-12-28 12:02",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Moderný 2-izbový byt na slnečniciach - bez RK",
+   "cena": 265000,
+   "cena_text": "265000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 51.0,
+   "izby": 2,
+   "cena_m2": 5196,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju17KRsbgll/moderny-2-izbovy-byt-na-slnecniciach-bez-rk"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198890927/na-prenajom-vonkajsie-parkovacie-miesto.php",
+   "datum": "2026-12-28 12:02",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Veľký Biel",
+   "nazov": "Na prenájom vonkajšie parkovacie miesto",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198890927/na-prenajom-vonkajsie-parkovacie-miesto.php"
   }
  ],
- "aktualizovane": "2026-12-28 11:52",
- "pocet": 305
+ "aktualizovane": "2026-12-28 12:02",
+ "pocet": 307
 }
