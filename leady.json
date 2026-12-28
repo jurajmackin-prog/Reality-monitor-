@@ -5679,8 +5679,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198881792/predaj-murovana-chata-dom-rekreacna-bojnice.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198883015/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php",
+   "datum": "2026-12-28 08:32",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Šamorín",
+   "nazov": "ŠAMORÍN-LUXUSNÝ POZEMOK 448m² IBA 500m OD ABSOLÚTNEHO CENTRA",
+   "cena": 137777,
+   "cena_text": "Cena: 137 777 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 448.0,
+   "izby": null,
+   "cena_m2": 308,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198048626/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198883015/samorin-luxusny-pozemok-448m-iba-500m-od-absolutneho-centra.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198882821/predaj-investicny-pozemok-pre-firmy-betliarska-ul.php",
+   "datum": "2026-12-28 08:32",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "PREDAJ - investičný pozemok pre firmy - Betliarska ul.",
+   "cena": 160000,
+   "cena_text": "Cena: 160 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 1000.0,
+   "izby": null,
+   "cena_m2": 160,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197995779/predaj-investicny-pozemok-pre-firmy-betliarska-ul.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198882821/predaj-investicny-pozemok-pre-firmy-betliarska-ul.php"
   }
  ],
- "aktualizovane": "2026-12-28 08:22",
- "pocet": 284
+ "aktualizovane": "2026-12-28 08:32",
+ "pocet": 286
 }
