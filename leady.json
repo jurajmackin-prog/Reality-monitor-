@@ -5799,8 +5799,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198884080/1-izbovy-byt-s-garazovym-statim.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju88zlv71g4/predaj-5-izboveho-rodinneho-domu-so-zahradou-krbom-a-fotovoltikou",
+   "datum": "2026-12-28 09:32",
+   "typ": "Predaj",
+   "druh": "Rodinný dom",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rusovce",
+   "nazov": "Predaj 5-izbového rodinného domu so záhradou, krbom a fotovoltikou",
+   "cena": null,
+   "cena_text": "Cena dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 144.0,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju88ZLV71g4/predaj-5-izboveho-rodinneho-domu-so-zahradou-krbom-a-fotovoltikou"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198885139/chata-na-prenajom-nad-modru-3km.php",
+   "datum": "2026-12-28 09:32",
+   "typ": "Nájom",
+   "druh": "Rekreačné nehnuteľnosti",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Chata na prenájom nad Modru 3km",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198197191/chata-na-prenajom-nad-modru-3km.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198885139/chata-na-prenajom-nad-modru-3km.php"
   }
  ],
- "aktualizovane": "2026-12-28 09:22",
- "pocet": 290
+ "aktualizovane": "2026-12-28 09:32",
+ "pocet": 292
 }
