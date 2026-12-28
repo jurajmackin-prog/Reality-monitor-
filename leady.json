@@ -6539,8 +6539,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198165949/zariadene-byty-v-lokalite-pri-samorine-obec-novy-zivot.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198898917/zariadene-byty-v-lokalite-pri-samorine-obec-novy-zivot.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198900161/prenajmem-garaz-na-dlhych-dieloch-bratislava.php",
+   "datum": "2026-12-28 17:11",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenajmem garaz na Dlhých dieloch Bratislava",
+   "cena": 120,
+   "cena_text": "Cena: 120 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 16.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198900161/prenajmem-garaz-na-dlhych-dieloch-bratislava.php"
   }
  ],
- "aktualizovane": "2026-12-28 17:02",
- "pocet": 327
+ "aktualizovane": "2026-12-28 17:11",
+ "pocet": 328
 }
