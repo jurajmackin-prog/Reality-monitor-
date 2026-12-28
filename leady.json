@@ -6399,8 +6399,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198895155/oplotena-spevnena-plocha-na-prenajom-bratislava-vajnorska.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198895942/predam-3-izbovy-byt-s-vyhladom-na-hrad.php",
+   "datum": "2026-12-28 14:22",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Predam 3 izbovy byt s vyhladom na hrad",
+   "cena": 299000,
+   "cena_text": "Cena: 299 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 68.0,
+   "izby": 3,
+   "cena_m2": 4397,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198895942/predam-3-izbovy-byt-s-vyhladom-na-hrad.php"
   }
  ],
- "aktualizovane": "2026-12-28 14:11",
- "pocet": 320
+ "aktualizovane": "2026-12-28 14:22",
+ "pocet": 321
 }
