@@ -7679,8 +7679,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198928101/ponukam-1-izbovy-byt-v-novostavbe-rustaveliho-ul-raca.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198929236/na-predaj-4-izbovy-rodinny-dom-v-jakubove.php",
+   "datum": "2026-12-29 17:02",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Jakubov",
+   "nazov": "Na predaj 4 izbový rodinný dom v Jakubove",
+   "cena": 118000,
+   "cena_text": "Cena: 118 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 374.0,
+   "izby": 4,
+   "cena_m2": 316,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198906376/na-predaj-4-izbovy-rodinny-dom-v-jakubove.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198929236/na-predaj-4-izbovy-rodinny-dom-v-jakubove.php"
   }
  ],
- "aktualizovane": "2026-12-29 16:54",
- "pocet": 384
+ "aktualizovane": "2026-12-29 17:02",
+ "pocet": 385
 }
