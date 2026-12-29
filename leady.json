@@ -7719,8 +7719,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Jueb-sV-T3z/priestranny-3-izbovy-byt-v-novostavbe-ceresne"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198930866/prenajom-garaze-v-senci.php",
+   "datum": "2026-12-29 18:12",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Prenájom garáže v Senci",
+   "cena": 165,
+   "cena_text": "Cena: 165 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 31.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198930866/prenajom-garaze-v-senci.php"
   }
  ],
- "aktualizovane": "2026-12-29 18:02",
- "pocet": 386
+ "aktualizovane": "2026-12-29 18:12",
+ "pocet": 387
 }
