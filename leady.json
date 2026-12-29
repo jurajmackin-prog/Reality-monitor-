@@ -7379,8 +7379,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198923031/prenajom-4-izboveho-rodinneho-domu-s-garazou-a-zahradou.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198923512/prenajmem-2-izb-byt-v-ba.php",
+   "datum": "2026-12-29 13:13",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Karlova Ves",
+   "nazov": "Prenajmem 2 izb byt v BA- Karlova Ves",
+   "cena": 395,
+   "cena_text": "Cena: 395 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198923512/prenajmem-2-izb-byt-v-ba.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198923501/realitny-kancelaria-realadr-sro.php",
+   "datum": "2026-12-29 13:13",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Dobrá",
+   "nazov": "Realitný kancelária REALADR s.r.o.",
+   "cena": 899,
+   "cena_text": "Cena: 899 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 100.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198197741/realitny-kancelaria-realadr-sro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198923501/realitny-kancelaria-realadr-sro.php"
   }
  ],
- "aktualizovane": "2026-12-29 13:02",
- "pocet": 369
+ "aktualizovane": "2026-12-29 13:13",
+ "pocet": 371
 }
