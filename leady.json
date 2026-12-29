@@ -7979,8 +7979,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198933995/prenajom-2izb-bytu-anna-park.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198934134/predame-milovany-dvojizbovy-bytik-v-ba.php",
+   "datum": "2026-12-29 20:51",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "PREDÁME MILOVANÝ DVOJIZBOVÝ BYTÍK V BA",
+   "cena": 210000,
+   "cena_text": "Cena: 210 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 38.0,
+   "izby": 2,
+   "cena_m2": 5526,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198934134/predame-milovany-dvojizbovy-bytik-v-ba.php"
   }
  ],
- "aktualizovane": "2026-12-29 20:41",
- "pocet": 399
+ "aktualizovane": "2026-12-29 20:51",
+ "pocet": 400
 }
