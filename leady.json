@@ -7299,8 +7299,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198181159/na-prenajom-novy-2-izbovy-byt.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198921885/na-prenajom-2izb-byt-stare-mesto.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198922373/predam-garaz.php",
+   "datum": "2026-12-29 12:32",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Martin",
+   "nazov": "Predam garáž",
+   "cena": 35000,
+   "cena_text": "Cena: 35 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 19.0,
+   "izby": null,
+   "cena_m2": 1842,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198922373/predam-garaz.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jul5pjfekjc/predaj-2i-bytu-65-m2-na-nezabudkovej-ul-travniky",
+   "datum": "2026-12-29 12:32",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Predaj 2i bytu (65 m2) na Nezábudkovej ul., Trávniky",
+   "cena": 243000,
+   "cena_text": "243000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 65.0,
+   "izby": 2,
+   "cena_m2": 3738,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://www.nehnutelnosti.sk/detail/JuuvKcAoFhm/predaj-2i-bytu-63-m2-na-nezabudkovej-ul-travniky)",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuL5pJfEkJc/predaj-2i-bytu-65-m2-na-nezabudkovej-ul-travniky"
   }
  ],
- "aktualizovane": "2026-12-29 12:22",
- "pocet": 365
+ "aktualizovane": "2026-12-29 12:32",
+ "pocet": 367
 }
