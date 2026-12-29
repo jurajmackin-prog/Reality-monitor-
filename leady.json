@@ -6959,8 +6959,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Jup69nmnjun/2-izbovy-rodinny-dom-v-centre-mesta-trnava"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198917053/prenajom-garazoveho-statia-sky-park-veza-cislo-1.php",
+   "datum": "2026-12-29 10:02",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenajom garazoveho statia, Sky Park veza cislo 1.",
+   "cena": 150,
+   "cena_text": "Cena: 150 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 11.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198917053/prenajom-garazoveho-statia-sky-park-veza-cislo-1.php"
   }
  ],
- "aktualizovane": "2026-12-29 09:52",
- "pocet": 348
+ "aktualizovane": "2026-12-29 10:02",
+ "pocet": 349
 }
