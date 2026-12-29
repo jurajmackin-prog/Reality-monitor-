@@ -8059,8 +8059,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198212553/predaj-3-izb-byt-86-m-bratislava-dubravka.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198934761/predaj-3-izb-byt-86-m-bratislava-dubravka.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198935034/predam-rekreacny-pozemok.php",
+   "datum": "2026-12-29 21:51",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Predám rekreacny pozemok",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 555.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198935034/predam-rekreacny-pozemok.php"
   }
  ],
- "aktualizovane": "2026-12-29 21:42",
- "pocet": 403
+ "aktualizovane": "2026-12-29 21:51",
+ "pocet": 404
 }
