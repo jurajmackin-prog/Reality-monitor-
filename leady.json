@@ -7359,8 +7359,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JugxxpeGeaz/prenajom-2-izboveho-bytu-s-loggiou-klimatizaciou-a-vyhladom-do-parku-bratislava-nove-mesto"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198923031/prenajom-4-izboveho-rodinneho-domu-s-garazou-a-zahradou.php",
+   "datum": "2026-12-29 13:02",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Prenájom 4-izbového rodinného domu s garážou a záhradou",
+   "cena": 1200,
+   "cena_text": "Cena: 1 200 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 101.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198923031/prenajom-4-izboveho-rodinneho-domu-s-garazou-a-zahradou.php"
   }
  ],
- "aktualizovane": "2026-12-29 12:52",
- "pocet": 368
+ "aktualizovane": "2026-12-29 13:02",
+ "pocet": 369
 }
