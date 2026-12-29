@@ -7459,8 +7459,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198188495/kompletne-zariadeny-2-izbovy-rodinny-dom-s-terasou-a-garazou.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198924373/kompletne-zariadeny-2-izbovy-rodinny-dom-s-terasou-a-garazou.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198924723/3-izb-byt-blizko-oc-central-a-polus.php",
+   "datum": "2026-12-29 14:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "3- izb byt blízko OC CENTRAL a POLUS",
+   "cena": 990,
+   "cena_text": "Cena: 990 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 88.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198920048/zariadeny-byt-blizko-polus-a-oc-central.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198924723/3-izb-byt-blizko-oc-central-a-polus.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198924666/2-izb-byt-blizko-polus-a-oc-central.php",
+   "datum": "2026-12-29 14:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "2-izb byt blízko POLUS a OC CENTRAL",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 60.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198898170/2i-byt-pri-zimnom-stadione-a-oc-central-a-blizko-polus.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198924666/2-izb-byt-blizko-polus-a-oc-central.php"
   }
  ],
- "aktualizovane": "2026-12-29 13:52",
- "pocet": 373
+ "aktualizovane": "2026-12-29 14:02",
+ "pocet": 375
 }
