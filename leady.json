@@ -6939,8 +6939,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JujSBUD3FMZ/cubicon-dizajnovy-4-izbovy-byt-10-min-od-centra-mesta-s-priamym-prepojenim-do-nakupneho-centra-a-bezproblemovym-parkovanim"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jup69nmnjun/2-izbovy-rodinny-dom-v-centre-mesta-trnava",
+   "datum": "2026-12-29 09:52",
+   "typ": "Nájom",
+   "druh": "Rodinný dom",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Trnava",
+   "nazov": "2 izbový rodinný dom v centre mesta Trnava",
+   "cena": 900,
+   "cena_text": "900 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 60.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Jup69nmnjun/2-izbovy-rodinny-dom-v-centre-mesta-trnava"
   }
  ],
- "aktualizovane": "2026-12-29 09:42",
- "pocet": 347
+ "aktualizovane": "2026-12-29 09:52",
+ "pocet": 348
 }
