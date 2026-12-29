@@ -6999,8 +6999,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198188495/kompletne-zariadeny-2-izbovy-rodinny-dom-s-terasou-a-garazou.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198917230/kompletne-zariadeny-2-izbovy-rodinny-dom-s-terasou-a-garazou.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198918518/vynimocny-rodinny-dom-na-predaj-v-ivanke-pri-dunaji.php",
+   "datum": "2026-12-29 10:42",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Ivanka pri Dunaji",
+   "nazov": "Výnimočný rodinný dom na predaj v Ivanke pri Dunaji",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 63.44,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198155216/priestranny-rodinny-dom-v-ivanke-pri-dunaji.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198918518/vynimocny-rodinny-dom-na-predaj-v-ivanke-pri-dunaji.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198918424/prenajom-parkovacieho-miesta-bratislava-vrakuna.php",
+   "datum": "2026-12-29 10:42",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom parkovacieho miesta Bratislava - Vrakuňa",
+   "cena": 120,
+   "cena_text": "Cena: 120 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 13.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198918424/prenajom-parkovacieho-miesta-bratislava-vrakuna.php"
   }
  ],
- "aktualizovane": "2026-12-29 10:32",
- "pocet": 350
+ "aktualizovane": "2026-12-29 10:42",
+ "pocet": 352
 }
