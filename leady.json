@@ -7579,8 +7579,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Jups0zzacVt/prenajom-2i-bytu-v-sky-parku-veza-3-klimatizacia-lodzia-parking"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198926740/obec-vinosady-pozemok.php",
+   "datum": "2026-12-29 15:22",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Vinosady",
+   "nazov": "Obec Vinosady pozemok",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198440434/obec-vinosady-pozemok.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198926740/obec-vinosady-pozemok.php"
   }
  ],
- "aktualizovane": "2026-12-29 15:12",
- "pocet": 379
+ "aktualizovane": "2026-12-29 15:22",
+ "pocet": 380
 }
