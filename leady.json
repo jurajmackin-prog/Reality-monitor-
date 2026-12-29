@@ -7279,8 +7279,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuaLNJlQeRp/na-prenajom-priestranny-2-izbovy-byt-s-balkonom-racianska-31-bratislava"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198921885/na-prenajom-2izb-byt-stare-mesto.php",
+   "datum": "2026-12-29 12:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Staré",
+   "nazov": "Na prenájom 2izb byt Staré mesto",
+   "cena": 900,
+   "cena_text": "Cena: 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 65.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198181159/na-prenajom-novy-2-izbovy-byt.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198921885/na-prenajom-2izb-byt-stare-mesto.php"
   }
  ],
- "aktualizovane": "2026-12-29 12:13",
- "pocet": 364
+ "aktualizovane": "2026-12-29 12:22",
+ "pocet": 365
 }
