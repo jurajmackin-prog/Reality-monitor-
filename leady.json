@@ -7119,8 +7119,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198015848/tiny-house-zlate-piesky-50m-jazero-pozemok-250m2-3d-pre.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198920422/tiny-house-zlate-piesky-50m-jazero-pozemok-250m2-3d-pre.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198921522/prenajom-stylovy-15-izbovy-byt-s-loggiou-bratislava-ni.php",
+   "datum": "2026-12-29 12:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "PRENÁJOM | Štýlový 1,5-izbový byt s loggiou – Bratislava, Ni",
+   "cena": 850,
+   "cena_text": "Cena: 850 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 60.0,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198921522/prenajom-stylovy-15-izbovy-byt-s-loggiou-bratislava-ni.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198921401/prenajom-parkovacieho-statia-v-novostavbe-rusovska-cesta.php",
+   "datum": "2026-12-29 12:02",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Prenájom parkovacieho státia v novostavbe Rusovská cesta",
+   "cena": 100,
+   "cena_text": "Cena: 100 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 15.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198921401/prenajom-parkovacieho-statia-v-novostavbe-rusovska-cesta.php"
   }
  ],
- "aktualizovane": "2026-12-29 11:52",
- "pocet": 356
+ "aktualizovane": "2026-12-29 12:02",
+ "pocet": 358
 }
