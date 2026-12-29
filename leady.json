@@ -7599,8 +7599,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198440434/obec-vinosady-pozemok.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198926740/obec-vinosady-pozemok.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198927318/priestranny-2-izbovy-byt-so-zahradou-a-s-parkovanim-hruba.php",
+   "datum": "2026-12-29 15:42",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Priestranný 2-izbový byt, so záhradou a s parkovaním, Hrubá",
+   "cena": 172900,
+   "cena_text": "Cena: 172 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 54.0,
+   "izby": 2,
+   "cena_m2": 3202,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198927318/priestranny-2-izbovy-byt-so-zahradou-a-s-parkovanim-hruba.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juiqv1lxkmf/zrekonstruovany-3-izbovy-byt-s-balkonom-na-sklenarovej-ul",
+   "datum": "2026-12-29 15:42",
+   "typ": "Predaj",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Zrekonštruovaný 3 izbový byt s balkónom na Sklenárovej ul.",
+   "cena": 275000,
+   "cena_text": "275000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 72.0,
+   "izby": 3,
+   "cena_m2": 3819,
+   "predajca": "neznámy",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198322436/top-cena-3-izb-byt-s-balkonom-na-secovskej-ul-v-ruzinove.php",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuiqV1lXKMF/zrekonstruovany-3-izbovy-byt-s-balkonom-na-sklenarovej-ul"
   }
  ],
- "aktualizovane": "2026-12-29 15:32",
- "pocet": 380
+ "aktualizovane": "2026-12-29 15:42",
+ "pocet": 382
 }
