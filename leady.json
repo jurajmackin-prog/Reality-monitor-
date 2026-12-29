@@ -7999,8 +7999,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198934134/predame-milovany-dvojizbovy-bytik-v-ba.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juc5u2-gj8n/dizajnovy-2-izbovy-byt-s-klimatizaciou-a-parkovanim-ceresne-bratislava",
+   "datum": "2026-12-29 21:11",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Dizajnový 2-izbový byt s klimatizáciou a parkovaním – Čerešne, Bratislava",
+   "cena": 900,
+   "cena_text": "900 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 61.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuC5U2-gJ8n/dizajnovy-2-izbovy-byt-s-klimatizaciou-a-parkovanim-ceresne-bratislava"
   }
  ],
- "aktualizovane": "2026-12-29 21:02",
- "pocet": 400
+ "aktualizovane": "2026-12-29 21:11",
+ "pocet": 401
 }
