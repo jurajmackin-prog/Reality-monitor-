@@ -7039,8 +7039,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198918424/prenajom-parkovacieho-miesta-bratislava-vrakuna.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jugapjluuxt/prenajom-komercneho-priestoru-1244-m2-bratislava-raca-kadnarova-ul",
+   "datum": "2026-12-29 10:51",
+   "typ": "Nájom",
+   "druh": "Obchodné priestory",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rača",
+   "nazov": "PRENÁJOM KOMERČNÉHO PRIESTORU 124,4 m² – BRATISLAVA, RAČA, KADNÁROVA ul.",
+   "cena": 1000,
+   "cena_text": "1000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 124.4,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuGAPjluUxT/prenajom-komercneho-priestoru-1244-m2-bratislava-raca-kadnarova-ul"
   }
  ],
- "aktualizovane": "2026-12-29 10:42",
- "pocet": 352
+ "aktualizovane": "2026-12-29 10:51",
+ "pocet": 353
 }
