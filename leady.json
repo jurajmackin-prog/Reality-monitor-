@@ -8039,8 +8039,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198110188/predaj-rodinny-dom-107-m-stupava-lesna.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198934667/predaj-rodinny-dom-107-m-stupava-lesna.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198934761/predaj-3-izb-byt-86-m-bratislava-dubravka.php",
+   "datum": "2026-12-29 21:32",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "Predaj, 3-izb. byt, 86 m², Bratislava-Dúbravka",
+   "cena": 409900,
+   "cena_text": "Cena: 409 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 86.0,
+   "izby": 3,
+   "cena_m2": 4766,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198212553/predaj-3-izb-byt-86-m-bratislava-dubravka.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198934761/predaj-3-izb-byt-86-m-bratislava-dubravka.php"
   }
  ],
- "aktualizovane": "2026-12-29 21:23",
- "pocet": 402
+ "aktualizovane": "2026-12-29 21:32",
+ "pocet": 403
 }
