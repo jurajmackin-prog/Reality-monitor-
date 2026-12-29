@@ -6659,8 +6659,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuOy8xJwCbY/zrekonstruovany-3-izbovy-byt-s-lodziou-ruzinovprievoz-priamo-od-majitela"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198908141/prenajom-samostatnej-predlzenej-garaze-245-m2-mjama.php",
+   "datum": "2026-12-29 01:11",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom samostatnej predlzenej garáže - 24,5 m2 + m.jama",
+   "cena": 400,
+   "cena_text": "Cena: 400 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 24.5,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198908141/prenajom-samostatnej-predlzenej-garaze-245-m2-mjama.php"
   }
  ],
- "aktualizovane": "2026-12-29 01:02",
- "pocet": 333
+ "aktualizovane": "2026-12-29 01:11",
+ "pocet": 334
 }
