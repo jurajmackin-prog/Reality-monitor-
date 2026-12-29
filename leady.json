@@ -7779,8 +7779,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198931280/prenajmem-2-izbovy-byt.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198931735/prenajmem-2-izbovy-byt.php",
+   "datum": "2026-12-29 18:52",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Prenajmem 2 izbový byt",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198636678/ponukam-krasny-byt-2izbovy-moderny.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198931735/prenajmem-2-izbovy-byt.php"
   }
  ],
- "aktualizovane": "2026-12-29 18:42",
- "pocet": 389
+ "aktualizovane": "2026-12-29 18:52",
+ "pocet": 390
 }
