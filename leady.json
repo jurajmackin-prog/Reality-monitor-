@@ -7419,8 +7419,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198197741/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198923501/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198923776/na-prenajom-3i-byt-v-pezinku.php",
+   "datum": "2026-12-29 13:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "3-Izbový byt na prenájom Pezinok 82m2",
+   "cena": 650,
+   "cena_text": "Cena: 650 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 82.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "💶 ZNÍŽENÁ CENA: 750 € → 650 € (pôvodný inzerát: https://reality.bazos.sk/inzerat/198760101/prenajom-byt-pezinok.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198923776/na-prenajom-3i-byt-v-pezinku.php"
   }
  ],
- "aktualizovane": "2026-12-29 13:22",
- "pocet": 371
+ "aktualizovane": "2026-12-29 13:32",
+ "pocet": 372
 }
