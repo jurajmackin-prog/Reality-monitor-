@@ -7339,8 +7339,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://www.nehnutelnosti.sk/detail/JuuvKcAoFhm/predaj-2i-bytu-63-m2-na-nezabudkovej-ul-travniky)",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuL5pJfEkJc/predaj-2i-bytu-65-m2-na-nezabudkovej-ul-travniky"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jugxxpegeaz/prenajom-2-izboveho-bytu-s-loggiou-klimatizaciou-a-vyhladom-do-parku-bratislava-nove-mesto",
+   "datum": "2026-12-29 12:52",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "PRENÁJOM 2-izbového bytu s loggiou, klimatizáciou a výhľadom do parku | Bratislava – Nové Mesto",
+   "cena": 650,
+   "cena_text": "650 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 45.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JugxxpeGeaz/prenajom-2-izboveho-bytu-s-loggiou-klimatizaciou-a-vyhladom-do-parku-bratislava-nove-mesto"
   }
  ],
- "aktualizovane": "2026-12-29 12:42",
- "pocet": 367
+ "aktualizovane": "2026-12-29 12:52",
+ "pocet": 368
 }
