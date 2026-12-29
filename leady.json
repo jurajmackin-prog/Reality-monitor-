@@ -7759,8 +7759,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198931068/hladam-garaz-s-montaznou-jamou.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198931280/prenajmem-2-izbovy-byt.php",
+   "datum": "2026-12-29 18:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Prenajmem 2 izbový byt",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 42.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198931280/prenajmem-2-izbovy-byt.php"
   }
  ],
- "aktualizovane": "2026-12-29 18:21",
- "pocet": 388
+ "aktualizovane": "2026-12-29 18:32",
+ "pocet": 389
 }
