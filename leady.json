@@ -7079,8 +7079,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198919536/na-prenajom-garazove-parkovacie-statie-na-kazanskej-ulici.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juom7x8v_vx/klimatizovany-2-izbovy-rezidencny-byt-s-terasou-a-pivnicou-v-centre",
+   "datum": "2026-12-29 11:22",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Trnava",
+   "kraj": "Trnavský kraj",
+   "obec": "Trnava 2",
+   "nazov": "Klimatizovaný 2-izbový rezidenčný byt s terasou a pivnicou v centre",
+   "cena": 209900,
+   "cena_text": "209900 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 53.0,
+   "izby": 2,
+   "cena_m2": 3960,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Juom7x8V_VX/klimatizovany-2-izbovy-rezidencny-byt-s-terasou-a-pivnicou-v-centre"
   }
  ],
- "aktualizovane": "2026-12-29 11:12",
- "pocet": 354
+ "aktualizovane": "2026-12-29 11:22",
+ "pocet": 355
 }
