@@ -7639,8 +7639,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198322436/top-cena-3-izb-byt-s-balkonom-na-secovskej-ul-v-ruzinove.php",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuiqV1lXKMF/zrekonstruovany-3-izbovy-byt-s-balkonom-na-sklenarovej-ul"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198928071/ubytovanie-pre-robotnikov-a-firmy.php",
+   "datum": "2026-12-29 16:11",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Dobrohošť",
+   "nazov": "Ubytovanie pre robotníkov a firmy",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198928071/ubytovanie-pre-robotnikov-a-firmy.php"
   }
  ],
- "aktualizovane": "2026-12-29 16:02",
- "pocet": 382
+ "aktualizovane": "2026-12-29 16:11",
+ "pocet": 383
 }
