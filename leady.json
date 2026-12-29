@@ -7699,8 +7699,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198906376/na-predaj-4-izbovy-rodinny-dom-v-jakubove.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198929236/na-predaj-4-izbovy-rodinny-dom-v-jakubove.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jueb-sv-t3z/priestranny-3-izbovy-byt-v-novostavbe-ceresne",
+   "datum": "2026-12-29 18:02",
+   "typ": "Nájom",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Dúbravka",
+   "nazov": "PRIESTRANNÝ 3-IZBOVÝ BYT V NOVOSTAVBE ČEREŠNE",
+   "cena": 1450,
+   "cena_text": "1450 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 82.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Jueb-sV-T3z/priestranny-3-izbovy-byt-v-novostavbe-ceresne"
   }
  ],
- "aktualizovane": "2026-12-29 17:51",
- "pocet": 385
+ "aktualizovane": "2026-12-29 18:02",
+ "pocet": 386
 }
