@@ -6679,8 +6679,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198908141/prenajom-samostatnej-predlzenej-garaze-245-m2-mjama.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198908328/halo-reality-predaj-trojizbovy-byt-malacky-exkluzivne-h.php",
+   "datum": "2026-12-29 01:41",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "HALO reality - Predaj, trojizbový byt Malacky - EXKLUZÍVNE H",
+   "cena": 199000,
+   "cena_text": "Cena: 199 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 72.9,
+   "izby": 3,
+   "cena_m2": 2730,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198908328/halo-reality-predaj-trojizbovy-byt-malacky-exkluzivne-h.php"
   }
  ],
- "aktualizovane": "2026-12-29 01:31",
- "pocet": 334
+ "aktualizovane": "2026-12-29 01:41",
+ "pocet": 335
 }
