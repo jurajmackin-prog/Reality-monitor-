@@ -6759,8 +6759,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://www.nehnutelnosti.sk/detail/Ju0qMIAc1Hc/4-izbova-bytova-jednotka-01-v-rodinnom-dvojdome)",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JujJDqZrWIz/4-izbova-bytova-jednotka-02-v-rodinnom-dvojdome"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198914006/rado-apartman-19m2-petrzalka-antolska-6.php",
+   "datum": "2026-12-29 08:41",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "RADO | Apartmán 19m2 | Petržalka Antolská 6",
+   "cena": 136900,
+   "cena_text": "Cena: 136 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 19.0,
+   "izby": null,
+   "cena_m2": 7205,
+   "predajca": "súkromník",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/JuvxTrKyxwN/rado-apartman-19m2-petrzalka-antolska-6",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198914006/rado-apartman-19m2-petrzalka-antolska-6.php"
   }
  ],
- "aktualizovane": "2026-12-29 08:32",
- "pocet": 338
+ "aktualizovane": "2026-12-29 08:41",
+ "pocet": 339
 }
