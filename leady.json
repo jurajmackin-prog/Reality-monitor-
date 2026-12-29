@@ -7939,8 +7939,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198932972/prenajom-vonkajsie-parkovacie-statie-rinok-raca.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198933454/prenajom-samostatnej-garaze-v-garazovom-dome.php",
+   "datum": "2026-12-29 20:11",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Nové Mesto",
+   "nazov": "Prenájom samostatnej garáže v garážovom dome",
+   "cena": 140,
+   "cena_text": "Cena: 140 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 14.82,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198933454/prenajom-samostatnej-garaze-v-garazovom-dome.php"
   }
  ],
- "aktualizovane": "2026-12-29 20:02",
- "pocet": 397
+ "aktualizovane": "2026-12-29 20:11",
+ "pocet": 398
 }
