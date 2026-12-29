@@ -7499,8 +7499,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198898170/2i-byt-pri-zimnom-stadione-a-oc-central-a-blizko-polus.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198924666/2-izb-byt-blizko-polus-a-oc-central.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198925127/prenecham-ubyt-na-internate-mladost-muz-student.php",
+   "datum": "2026-12-29 14:11",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenechám ubyt. na internáte Mladosť (Muž, študent)",
+   "cena": 125,
+   "cena_text": "Cena: 125 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 115.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198925127/prenecham-ubyt-na-internate-mladost-muz-student.php"
   }
  ],
- "aktualizovane": "2026-12-29 14:02",
- "pocet": 375
+ "aktualizovane": "2026-12-29 14:11",
+ "pocet": 376
 }
