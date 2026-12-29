@@ -6699,8 +6699,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198908328/halo-reality-predaj-trojizbovy-byt-malacky-exkluzivne-h.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198909380/prenajom-1-izbovy-byt-raca-rendez.php",
+   "datum": "2026-12-29 05:31",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rača",
+   "nazov": "Prenájom 1-izbový byt Rača - Rendez",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 29.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198909380/prenajom-1-izbovy-byt-raca-rendez.php"
   }
  ],
- "aktualizovane": "2026-12-29 05:21",
- "pocet": 335
+ "aktualizovane": "2026-12-29 05:31",
+ "pocet": 336
 }
