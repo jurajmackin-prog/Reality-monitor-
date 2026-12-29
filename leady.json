@@ -7899,8 +7899,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198931958/prenajmem-1-izbu.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198932321/prenajom-3-izbovy-byt-bez-provizie-ba-ruzinov-volny-ihned.php",
+   "datum": "2026-12-29 19:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Prenájom 3 izbový byt BEZ PROVÍZIE BA - Ružinov VOLNÝ IHNEĎ",
+   "cena": 850,
+   "cena_text": "Cena: 850 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 80.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198932321/prenajom-3-izbovy-byt-bez-provizie-ba-ruzinov-volny-ihned.php"
   }
  ],
- "aktualizovane": "2026-12-29 19:11",
- "pocet": 395
+ "aktualizovane": "2026-12-29 19:22",
+ "pocet": 396
 }
