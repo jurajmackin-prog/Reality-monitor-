@@ -7659,8 +7659,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198928071/ubytovanie-pre-robotnikov-a-firmy.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198928101/ponukam-1-izbovy-byt-v-novostavbe-rustaveliho-ul-raca.php",
+   "datum": "2026-12-29 16:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rača",
+   "nazov": "Ponúkam 1 izbový byt v novostavbe, Rustaveliho ul., Rača",
+   "cena": 460,
+   "cena_text": "Cena: 460 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 60.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198928101/ponukam-1-izbovy-byt-v-novostavbe-rustaveliho-ul-raca.php"
   }
  ],
- "aktualizovane": "2026-12-29 16:11",
- "pocet": 383
+ "aktualizovane": "2026-12-29 16:22",
+ "pocet": 384
 }
