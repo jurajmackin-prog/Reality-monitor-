@@ -6819,8 +6819,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198197191/chata-na-prenajom-nad-modru-3km.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198914866/chata-na-prenajom-nad-modru-3km.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198915644/priestranny-3-izbovy-byt-86-m-balkon-2-garazove-statia.php",
+   "datum": "2026-12-29 09:22",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Kuchyňa",
+   "nazov": "Priestranný 3-izbový byt 86 m² + balkón, 2 garážové státia",
+   "cena": 349000,
+   "cena_text": "Cena: 349 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 86.0,
+   "izby": 3,
+   "cena_m2": 4058,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198915644/priestranny-3-izbovy-byt-86-m-balkon-2-garazove-statia.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198915650/dva-rodinne-domy-jedna-oaza-pokoja-ivanka-pri-dunaji.php",
+   "datum": "2026-12-29 09:22",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Ivanka pri Dunaji",
+   "nazov": "DVA RODINNÉ DOMY, JEDNA OÁZA POKOJA - IVANKA PRI DUNAJI",
+   "cena": 699990,
+   "cena_text": "Cena: 699 990 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 122.4,
+   "izby": 3,
+   "cena_m2": 5719,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198116261/dva-rodinne-domy-jedna-oaza-pokoja-ivanka-pri-dunaji.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198915650/dva-rodinne-domy-jedna-oaza-pokoja-ivanka-pri-dunaji.php"
   }
  ],
- "aktualizovane": "2026-12-29 09:11",
- "pocet": 341
+ "aktualizovane": "2026-12-29 09:22",
+ "pocet": 343
 }
