@@ -7439,8 +7439,28 @@
    "poznamka": "💶 ZNÍŽENÁ CENA: 750 € → 650 € (pôvodný inzerát: https://reality.bazos.sk/inzerat/198760101/prenajom-byt-pezinok.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198923776/na-prenajom-3i-byt-v-pezinku.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198924373/kompletne-zariadeny-2-izbovy-rodinny-dom-s-terasou-a-garazou.php",
+   "datum": "2026-12-29 13:52",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Kompletne zariadený 2-izbový rodinný dom s terasou a garážou",
+   "cena": 1000,
+   "cena_text": "Cena: 1 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 72.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198188495/kompletne-zariadeny-2-izbovy-rodinny-dom-s-terasou-a-garazou.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198924373/kompletne-zariadeny-2-izbovy-rodinny-dom-s-terasou-a-garazou.php"
   }
  ],
- "aktualizovane": "2026-12-29 13:42",
- "pocet": 372
+ "aktualizovane": "2026-12-29 13:52",
+ "pocet": 373
 }
