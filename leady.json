@@ -7959,8 +7959,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198933454/prenajom-samostatnej-garaze-v-garazovom-dome.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198933995/prenajom-2izb-bytu-anna-park.php",
+   "datum": "2026-12-29 20:41",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Miloslavov",
+   "nazov": "Prenájom 2izb. bytu Anna Park",
+   "cena": 750,
+   "cena_text": "Cena: 750 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 38.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198933995/prenajom-2izb-bytu-anna-park.php"
   }
  ],
- "aktualizovane": "2026-12-29 20:32",
- "pocet": 398
+ "aktualizovane": "2026-12-29 20:41",
+ "pocet": 399
 }
