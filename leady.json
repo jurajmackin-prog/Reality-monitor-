@@ -6779,8 +6779,48 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/JuvxTrKyxwN/rado-apartman-19m2-petrzalka-antolska-6",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198914006/rado-apartman-19m2-petrzalka-antolska-6.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198914949/predam-pozemok-v-malackach-4500m2-upi-na-rodinne-domy.php",
+   "datum": "2026-12-29 09:02",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Predám pozemok v Malackách-4500m2-UPI na rodinné domy",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": 4500.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198914949/predam-pozemok-v-malackach-4500m2-upi-na-rodinne-domy.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198914866/chata-na-prenajom-nad-modru-3km.php",
+   "datum": "2026-12-29 09:02",
+   "typ": "Nájom",
+   "druh": "Rekreačné nehnuteľnosti",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Chata na prenájom nad Modru 3km",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198197191/chata-na-prenajom-nad-modru-3km.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198914866/chata-na-prenajom-nad-modru-3km.php"
   }
  ],
- "aktualizovane": "2026-12-29 08:53",
- "pocet": 339
+ "aktualizovane": "2026-12-29 09:02",
+ "pocet": 341
 }
