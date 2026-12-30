@@ -8259,8 +8259,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Juj7ekO3UT_/sikovna-zariadena-novostavba-pri-pesej-zone"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198948336/prenajom-2izbovy-byt-miloslavov.php",
+   "datum": "2026-12-30 11:08",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Miloslavov",
+   "nazov": "Prenájom 2izbovy byt Miloslavov",
+   "cena": 850,
+   "cena_text": "Cena: 850 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 70.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198948336/prenajom-2izbovy-byt-miloslavov.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198947889/sikovna-mensia-2izb-novostavba-pri-pesej-zone.php",
+   "datum": "2026-12-30 11:08",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Suché",
+   "nazov": "Šikovná menšia 2izb novostavba pri pešej zóne",
+   "cena": 625,
+   "cena_text": "Cena: 625 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 30.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/Juj7ekO3UT_/sikovna-zariadena-novostavba-pri-pesej-zone",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198947889/sikovna-mensia-2izb-novostavba-pri-pesej-zone.php"
   }
  ],
- "aktualizovane": "2026-12-30 10:51",
- "pocet": 413
+ "aktualizovane": "2026-12-30 11:08",
+ "pocet": 415
 }
