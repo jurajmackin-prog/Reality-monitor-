@@ -8639,8 +8639,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198951974/prenajom-parkovacieho-statia-jeleniasancova.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198952139/velky-3-izbovy-byt-so-zahradkou-a-garazou-v-senci-centrum.php",
+   "datum": "2026-12-30 13:41",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "VEĽKÝ 3 izbový BYT SO ZÁHRADKOU a GARÁŽOU V SENCI – CENTRUM",
+   "cena": 800,
+   "cena_text": "Cena: 800 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 110.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198952139/velky-3-izbovy-byt-so-zahradkou-a-garazou-v-senci-centrum.php"
   }
  ],
- "aktualizovane": "2026-12-30 13:32",
- "pocet": 432
+ "aktualizovane": "2026-12-30 13:41",
+ "pocet": 433
 }
