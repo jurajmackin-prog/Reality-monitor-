@@ -8219,8 +8219,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198945728/prenajom-2-izboveho-bytu.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198947365/2-a-3-izbove-byty-skolaudovane-2026-senec.php",
+   "datum": "2026-12-30 10:51",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "2 a 3 izbové byty skolaudované 2026 - SENEC",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 69.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198151841/2-a-3-izbove-byty-skolaudovane-2026-senec.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198947365/2-a-3-izbove-byty-skolaudovane-2026-senec.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juj7eko3ut_/sikovna-zariadena-novostavba-pri-pesej-zone",
+   "datum": "2026-12-30 10:51",
+   "typ": "Nájom",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "Šikovná zariadená novostavba pri pešej zóne",
+   "cena": 625,
+   "cena_text": "625 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 30.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Juj7ekO3UT_/sikovna-zariadena-novostavba-pri-pesej-zone"
   }
  ],
- "aktualizovane": "2026-12-30 10:41",
- "pocet": 411
+ "aktualizovane": "2026-12-30 10:51",
+ "pocet": 413
 }
