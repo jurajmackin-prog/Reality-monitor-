@@ -8799,8 +8799,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuPbdDBw64a/prenajom-obchodneho-priestoru-metropolis-bratislava-bottova"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198956621/byt-na-prenajom-budmerice.php",
+   "datum": "2026-12-30 17:12",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Budmerice",
+   "nazov": "Byt na prenájom Budmerice",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 60.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198956621/byt-na-prenajom-budmerice.php"
   }
  ],
- "aktualizovane": "2026-12-30 17:01",
- "pocet": 440
+ "aktualizovane": "2026-12-30 17:12",
+ "pocet": 441
 }
