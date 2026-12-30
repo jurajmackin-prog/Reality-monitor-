@@ -8619,8 +8619,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198951620/predaj-1-izbovy-byt-osredky-ruzinov-vrakunska-cesta.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198951974/prenajom-parkovacieho-statia-jeleniasancova.php",
+   "datum": "2026-12-30 13:32",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom parkovacieho státia - Jelenia/Šancová",
+   "cena": 100,
+   "cena_text": "Cena: 100 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198951974/prenajom-parkovacieho-statia-jeleniasancova.php"
   }
  ],
- "aktualizovane": "2026-12-30 13:22",
- "pocet": 431
+ "aktualizovane": "2026-12-30 13:32",
+ "pocet": 432
 }
