@@ -8939,8 +8939,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198923512/prenajmem-2-izb-byt-v-ba.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198958981/2i-byt-karlova-ves-dlhe-diely.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198961920/na-prenajom-garzonka-na-ulici-viglasska-volna-od-01022027.php",
+   "datum": "2026-12-30 22:41",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "NA PRENÁJOM GARZONKA NA ULICI VÍGĽAŠSKA VOĽNÁ OD",
+   "cena": 600,
+   "cena_text": "Cena: 600 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 23.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198961920/na-prenajom-garzonka-na-ulici-viglasska-volna-od-01022027.php"
   }
  ],
- "aktualizovane": "2026-12-30 22:31",
- "pocet": 447
+ "aktualizovane": "2026-12-30 22:41",
+ "pocet": 448
 }
