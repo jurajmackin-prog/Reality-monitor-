@@ -8819,8 +8819,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198956621/byt-na-prenajom-budmerice.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198956746/na-predaj-3-izbovy-rodinny-dom-krb-a-garaz-stupava.php",
+   "datum": "2026-12-30 17:21",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Stupava",
+   "nazov": "Na predaj 3 izbový rodinný dom, krb a garáž, Stupava",
+   "cena": 275990,
+   "cena_text": "Cena: 275 990 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 102.0,
+   "izby": 3,
+   "cena_m2": 2706,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198956746/na-predaj-3-izbovy-rodinny-dom-krb-a-garaz-stupava.php"
   }
  ],
- "aktualizovane": "2026-12-30 17:12",
- "pocet": 441
+ "aktualizovane": "2026-12-30 17:21",
+ "pocet": 442
 }
