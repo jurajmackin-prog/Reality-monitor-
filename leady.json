@@ -8159,8 +8159,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198937972/predam-pozemok.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198942280/1-izb-byt-po-rekonstrukcii-pri-oc-central-mileticova-ul.php",
+   "datum": "2026-12-30 08:11",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Tehlový byt po rekonštrukcii pri OC Central (Miletičova ul.)",
+   "cena": 204350,
+   "cena_text": "Cena: 204 350 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 35.35,
+   "izby": 1,
+   "cena_m2": 5781,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198942280/1-izb-byt-po-rekonstrukcii-pri-oc-central-mileticova-ul.php"
   }
  ],
- "aktualizovane": "2026-12-30 08:02",
- "pocet": 408
+ "aktualizovane": "2026-12-30 08:11",
+ "pocet": 409
 }
