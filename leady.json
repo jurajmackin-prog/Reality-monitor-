@@ -8839,8 +8839,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198956746/na-predaj-3-izbovy-rodinny-dom-krb-a-garaz-stupava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198956947/prenajmem-25-izb-byt-v-starom-meste-palisady-ba.php",
+   "datum": "2026-12-30 17:31",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Rad",
+   "nazov": "Prenajmem 2,5 izb byt v Starom meste, Palisády, BA",
+   "cena": 1290,
+   "cena_text": "Cena: 1 290 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 63.0,
+   "izby": 5,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198956947/prenajmem-25-izb-byt-v-starom-meste-palisady-ba.php"
   }
  ],
- "aktualizovane": "2026-12-30 17:21",
- "pocet": 442
+ "aktualizovane": "2026-12-30 17:31",
+ "pocet": 443
 }
