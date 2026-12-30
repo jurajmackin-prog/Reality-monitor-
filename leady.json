@@ -8079,8 +8079,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198935034/predam-rekreacny-pozemok.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198936422/3-izbbyt-centrum-malaciek.php",
+   "datum": "2026-12-30 00:22",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "3 izb.byt centrum Malaciek, klímatizácia",
+   "cena": 790,
+   "cena_text": "Cena: 790 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 80.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197013056/3-izbbyt-centrum-malaciek.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198936422/3-izbbyt-centrum-malaciek.php"
   }
  ],
- "aktualizovane": "2026-12-30 00:11",
- "pocet": 404
+ "aktualizovane": "2026-12-30 00:22",
+ "pocet": 405
 }
