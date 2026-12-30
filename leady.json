@@ -8459,8 +8459,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198543590/2-izbovy-byt-na-prenajom.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198949041/prenajmem-2-izbovy-zariadeny-byt.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198950346/postupenie-pravpriestranny-2-izbovy-byt-s-balkonomsatnikom.php",
+   "datum": "2026-12-30 12:32",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "NOVOSTAVBA| Priestranný 2-izbový BYT | Pivničná kobka v CENE",
+   "cena": 276190,
+   "cena_text": "Cena: 276 190 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 58.23,
+   "izby": 2,
+   "cena_m2": 4743,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198950346/postupenie-pravpriestranny-2-izbovy-byt-s-balkonomsatnikom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198950303/pripravujem-do-predaja-bez-rk-4-izbovy-byt-82-m-s-loggi.php",
+   "datum": "2026-12-30 12:32",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "NA PREDAJ | BEZ RK | 4-izbový byt 82 m² s loggi",
+   "cena": 329000,
+   "cena_text": "Cena: 329 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 82.0,
+   "izby": 4,
+   "cena_m2": 4012,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198950303/pripravujem-do-predaja-bez-rk-4-izbovy-byt-82-m-s-loggi.php"
   }
  ],
- "aktualizovane": "2026-12-30 12:21",
- "pocet": 423
+ "aktualizovane": "2026-12-30 12:32",
+ "pocet": 425
 }
