@@ -8399,8 +8399,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuSyDe6KHNo/pekny-zariadeny-4i-byt-74-m2-s-baloknom-v-prijemnom-prostredi"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju05qzapt3f/slnecny-4-i-domcek-priamo-pri-lese-bratislava-raca-knizkova-dolina",
+   "datum": "2026-12-30 11:22",
+   "typ": "Predaj",
+   "druh": "Rodinný dom",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Slnečný 4-i domček priamo pri lese | Bratislava – Rača, Knižková dolina",
+   "cena": 189990,
+   "cena_text": "189990 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 67.0,
+   "izby": 4,
+   "cena_m2": 2836,
+   "predajca": "súkromník",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://reality.bazos.sk/inzerat/198948250/slnecny-4-i-domcek-priamo-pri-lese-bratislava-raca-kniz.php",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju05QZAPt3F/slnecny-4-i-domcek-priamo-pri-lese-bratislava-raca-knizkova-dolina"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/judpib5faq9/slnecny-4-i-domcek-priamo-pri-lese-bratislava-raca-knizkova-dolina",
+   "datum": "2026-12-30 11:22",
+   "typ": "Predaj",
+   "druh": "Chalupa, rekreačný domček",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Slnečný 4-i domček priamo pri lese | Bratislava – Rača, Knižková dolina",
+   "cena": 189990,
+   "cena_text": "189990 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 67.0,
+   "izby": 4,
+   "cena_m2": 2836,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://www.nehnutelnosti.sk/detail/Ju05QZAPt3F/slnecny-4-i-domcek-priamo-pri-lese-bratislava-raca-knizkova-dolina)",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JudPIb5Faq9/slnecny-4-i-domcek-priamo-pri-lese-bratislava-raca-knizkova-dolina"
   }
  ],
- "aktualizovane": "2026-12-30 11:12",
- "pocet": 420
+ "aktualizovane": "2026-12-30 11:22",
+ "pocet": 422
 }
