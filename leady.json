@@ -8179,8 +8179,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198942280/1-izb-byt-po-rekonstrukcii-pri-oc-central-mileticova-ul.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198942862/na-prenajom-2-izbovy-zariadeny-byt-v-bratislave-vilova-ulic.php",
+   "datum": "2026-12-30 08:32",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Na prenájom 2-izbový zariadený byt v Bratislave, Vilova ulic",
+   "cena": 700,
+   "cena_text": "Cena: 700 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/JuVJXKGsZmk/na-prenajom-2-izbovy-zariadeny-byt-v-bratislave-vilova-ulica",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198942862/na-prenajom-2-izbovy-zariadeny-byt-v-bratislave-vilova-ulic.php"
   }
  ],
- "aktualizovane": "2026-12-30 08:22",
- "pocet": 409
+ "aktualizovane": "2026-12-30 08:32",
+ "pocet": 410
 }
