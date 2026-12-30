@@ -8139,8 +8139,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198356063/3-izb-mezonet-s-2-balkonmi-na-ulici-ruzova-dolina.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198937466/3-izb-mezonet-s-2-balkonmi-na-ulici-ruzova-dolina.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198937972/predam-pozemok.php",
+   "datum": "2026-12-30 05:31",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Lozorno",
+   "nazov": "Predám pozemok",
+   "cena": null,
+   "cena_text": "Cena: Ponúknite",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 1370.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198937972/predam-pozemok.php"
   }
  ],
- "aktualizovane": "2026-12-30 05:21",
- "pocet": 407
+ "aktualizovane": "2026-12-30 05:31",
+ "pocet": 408
 }
