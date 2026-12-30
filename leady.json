@@ -8599,8 +8599,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198090371/realitny-kancelaria-realadr-sro.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198951255/realitny-kancelaria-realadr-sro.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198951620/predaj-1-izbovy-byt-osredky-ruzinov-vrakunska-cesta.php",
+   "datum": "2026-12-30 13:22",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Predaj 1-izbový byt Osredky Ružinov Vrakunská cesta",
+   "cena": 166000,
+   "cena_text": "Cena: 166 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 30.1,
+   "izby": 1,
+   "cena_m2": 5515,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198951620/predaj-1-izbovy-byt-osredky-ruzinov-vrakunska-cesta.php"
   }
  ],
- "aktualizovane": "2026-12-30 13:12",
- "pocet": 430
+ "aktualizovane": "2026-12-30 13:22",
+ "pocet": 431
 }
