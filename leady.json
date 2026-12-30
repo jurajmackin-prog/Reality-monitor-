@@ -8439,8 +8439,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://www.nehnutelnosti.sk/detail/Ju05QZAPt3F/slnecny-4-i-domcek-priamo-pri-lese-bratislava-raca-knizkova-dolina)",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JudPIb5Faq9/slnecny-4-i-domcek-priamo-pri-lese-bratislava-raca-knizkova-dolina"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198949041/prenajmem-2-izbovy-zariadeny-byt.php",
+   "datum": "2026-12-30 11:42",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenajmem 2 izbový zariadený byt",
+   "cena": 640,
+   "cena_text": "Cena: 640 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 54.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198543590/2-izbovy-byt-na-prenajom.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198949041/prenajmem-2-izbovy-zariadeny-byt.php"
   }
  ],
- "aktualizovane": "2026-12-30 11:32",
- "pocet": 422
+ "aktualizovane": "2026-12-30 11:42",
+ "pocet": 423
 }
