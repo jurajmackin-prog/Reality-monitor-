@@ -8099,8 +8099,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/197013056/3-izbbyt-centrum-malaciek.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198936422/3-izbbyt-centrum-malaciek.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198936735/ubytovna-kancelarska-budova-na-prenajom.php",
+   "datum": "2026-12-30 01:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Ubytovňa - kancelárska budova na prenájom",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 8.5,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198936735/ubytovna-kancelarska-budova-na-prenajom.php"
   }
  ],
- "aktualizovane": "2026-12-30 00:51",
- "pocet": 405
+ "aktualizovane": "2026-12-30 01:02",
+ "pocet": 406
 }
