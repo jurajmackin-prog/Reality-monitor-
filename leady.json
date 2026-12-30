@@ -8879,8 +8879,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198073109/garaz-prenajom-martinengova-bratislava.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198957220/garaz-prenajom-martinengova-bratislava.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198957851/predaj-garaze-za-14500e-v-d-strede.php",
+   "datum": "2026-12-30 18:12",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Dunajská Streda",
+   "kraj": "Trnavský kraj",
+   "obec": "Dunajská Streda",
+   "nazov": "Predaj garáže len za 14.500€ v D. Strede",
+   "cena": 14500,
+   "cena_text": "Cena: 14 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 18.0,
+   "izby": null,
+   "cena_m2": 806,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198957851/predaj-garaze-za-14500e-v-d-strede.php"
   }
  ],
- "aktualizovane": "2026-12-30 18:01",
- "pocet": 444
+ "aktualizovane": "2026-12-30 18:12",
+ "pocet": 445
 }
