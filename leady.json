@@ -8659,8 +8659,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198952139/velky-3-izbovy-byt-so-zahradkou-a-garazou-v-senci-centrum.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198952619/3-izb-byt-blizko-polus-att-a-oc-central.php",
+   "datum": "2026-12-30 14:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "3 izb byt blízko POLUS, AT&T a OC CENTRÁL",
+   "cena": 990,
+   "cena_text": "Cena: 990 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 88.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198924723/3-izb-byt-blizko-oc-central-a-polus.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198952619/3-izb-byt-blizko-polus-att-a-oc-central.php"
   }
  ],
- "aktualizovane": "2026-12-30 13:52",
- "pocet": 433
+ "aktualizovane": "2026-12-30 14:02",
+ "pocet": 434
 }
