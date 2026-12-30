@@ -8199,8 +8199,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/JuVJXKGsZmk/na-prenajom-2-izbovy-zariadeny-byt-v-bratislave-vilova-ulica",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198942862/na-prenajom-2-izbovy-zariadeny-byt-v-bratislave-vilova-ulic.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198945728/prenajom-2-izboveho-bytu.php",
+   "datum": "2026-12-30 09:52",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Prenájom 2 izbového bytu",
+   "cena": 650,
+   "cena_text": "Cena: 650 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 69.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198945728/prenajom-2-izboveho-bytu.php"
   }
  ],
- "aktualizovane": "2026-12-30 09:42",
- "pocet": 410
+ "aktualizovane": "2026-12-30 09:52",
+ "pocet": 411
 }
