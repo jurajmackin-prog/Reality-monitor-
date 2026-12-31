@@ -9179,8 +9179,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198968241/predam-parkovacie-statie.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198968989/prenajom-spevneneho-oploteneho-pozemku.php",
+   "datum": "2026-12-31 09:02",
+   "typ": "Nájom",
+   "druh": "Pozemky",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Prenájom spevneného oploteného pozemku Bratislava Rybničná",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 600.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198968989/prenajom-spevneneho-oploteneho-pozemku.php"
   }
  ],
- "aktualizovane": "2026-12-31 08:51",
- "pocet": 459
+ "aktualizovane": "2026-12-31 09:02",
+ "pocet": 460
 }
