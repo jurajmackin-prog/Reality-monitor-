@@ -9279,8 +9279,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198973024/petrzalka-na-prenajom-6-izbovy-rodinny-dom-2-samostatne-3.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198973393/rezervovany-4-izbovy-dom-v-ekoosade-velke-ulany-na-predaj.php",
+   "datum": "2026-12-31 12:02",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Galanta",
+   "kraj": "Trnavský kraj",
+   "obec": "Veľké Úľany",
+   "nazov": "Rezervovany 4-izbový dom v Ekoosade Veľké Úľany na predaj",
+   "cena": 199000,
+   "cena_text": "Cena: 199 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 360.0,
+   "izby": 4,
+   "cena_m2": 553,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198133960/priestranny-4-izbovy-dom-v-ekoosade-velke-ulany-na-predaj.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198973393/rezervovany-4-izbovy-dom-v-ekoosade-velke-ulany-na-predaj.php"
   }
  ],
- "aktualizovane": "2026-12-31 11:51",
- "pocet": 464
+ "aktualizovane": "2026-12-31 12:02",
+ "pocet": 465
 }
