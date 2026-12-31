@@ -9439,8 +9439,28 @@
    "poznamka": "♻️ Rovnaká nehnuteľnosť už bola na inom portáli: https://www.nehnutelnosti.sk/detail/JuZFkIC8LkN/slnecny-priestranny-3i-byt",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198979533/priestranny-3-izbovy-byt-v-centra-stupave.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198979850/prenajom.php",
+   "datum": "2026-12-31 18:12",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Prenájom",
+   "cena": 500,
+   "cena_text": "Cena: 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 55.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198979850/prenajom.php"
   }
  ],
- "aktualizovane": "2026-12-31 18:02",
- "pocet": 472
+ "aktualizovane": "2026-12-31 18:12",
+ "pocet": 473
 }
