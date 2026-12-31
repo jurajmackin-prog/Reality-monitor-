@@ -9239,8 +9239,48 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198960664/2-izb-byt-novo-zariadeny-racianska.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198971512/novo-zariadeny-2-izbovy-byt-racianska.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198972964/2-a-12-izbovy-byt-na-sadova-ulica.php",
+   "datum": "2026-12-31 11:40",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "2 a 1/2 izbovy byt na SADOVA ULICA",
+   "cena": 990,
+   "cena_text": "Cena: 990 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 62.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198972964/2-a-12-izbovy-byt-na-sadova-ulica.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198973024/petrzalka-na-prenajom-6-izbovy-rodinny-dom-2-samostatne-3.php",
+   "datum": "2026-12-31 11:40",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Petržalka – na prenájom 6-izbový rodinný dom (2 samostatné 3",
+   "cena": 1600,
+   "cena_text": "Cena: 1 600 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 20.0,
+   "izby": 6,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198973024/petrzalka-na-prenajom-6-izbovy-rodinny-dom-2-samostatne-3.php"
   }
  ],
- "aktualizovane": "2026-12-31 11:32",
- "pocet": 462
+ "aktualizovane": "2026-12-31 11:40",
+ "pocet": 464
 }
