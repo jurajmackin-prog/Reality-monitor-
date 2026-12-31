@@ -9459,8 +9459,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198979850/prenajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198979962/zariadeny-2-izbovy-byt-na-ulici-vysehradska-v-bratislave.php",
+   "datum": "2026-12-31 18:22",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Zariadený 2 izbový byt na ulici Vyšehradská v Bratislave",
+   "cena": 246900,
+   "cena_text": "Cena: 246 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 55.04,
+   "izby": 2,
+   "cena_m2": 4486,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198288380/zariadeny-2-izbovy-byt-na-ulici-vysehradska-v-bratislave.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198979962/zariadeny-2-izbovy-byt-na-ulici-vysehradska-v-bratislave.php"
   }
  ],
- "aktualizovane": "2026-12-31 18:12",
- "pocet": 473
+ "aktualizovane": "2026-12-31 18:22",
+ "pocet": 474
 }
