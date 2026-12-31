@@ -8979,8 +8979,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198962996/predam-starsi-priestranny-3-izbovy-tehlovy-byt-po-ciastocne.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198965089/pozemok-boldog.php",
+   "datum": "2026-12-31 06:21",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Boldog",
+   "nazov": "Pozemok Boldog",
+   "cena": 8000,
+   "cena_text": "Cena: 8 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 1248.0,
+   "izby": null,
+   "cena_m2": 6,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198965089/pozemok-boldog.php"
   }
  ],
- "aktualizovane": "2026-12-31 06:11",
- "pocet": 449
+ "aktualizovane": "2026-12-31 06:21",
+ "pocet": 450
 }
