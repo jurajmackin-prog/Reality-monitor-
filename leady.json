@@ -9299,8 +9299,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198133960/priestranny-4-izbovy-dom-v-ekoosade-velke-ulany-na-predaj.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198973393/rezervovany-4-izbovy-dom-v-ekoosade-velke-ulany-na-predaj.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198974712/2-izb-byt-komplet-novo-zariadeny.php",
+   "datum": "2026-12-31 13:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "2-IZB BYT komplet NOVO zariadený\"",
+   "cena": 690,
+   "cena_text": "Cena: 690 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 56.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198613113/novo-moderne-zariadeny-2-izb-byt.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198974712/2-izb-byt-komplet-novo-zariadeny.php"
   }
  ],
- "aktualizovane": "2026-12-31 12:51",
- "pocet": 465
+ "aktualizovane": "2026-12-31 13:02",
+ "pocet": 466
 }
