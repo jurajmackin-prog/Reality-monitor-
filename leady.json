@@ -9399,8 +9399,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Juw1-bzO3JL/na-predaj-kompletne-zrekonstruovany-15-izbovy-byt-s-velkou-lodziou-a-klimatizaciou-bratislava-dubravka"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198979221/prenajom-garaze-raca.php",
+   "datum": "2026-12-31 17:32",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rača",
+   "nazov": "Prenájom garáže Rača",
+   "cena": 170,
+   "cena_text": "Cena: 170 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198979221/prenajom-garaze-raca.php"
   }
  ],
- "aktualizovane": "2026-12-31 17:21",
- "pocet": 470
+ "aktualizovane": "2026-12-31 17:32",
+ "pocet": 471
 }
