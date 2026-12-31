@@ -9319,8 +9319,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198613113/novo-moderne-zariadeny-2-izb-byt.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198974712/2-izb-byt-komplet-novo-zariadeny.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juvh9p58z9d/3-izbovy-byt-kramare-na-revine-jz-vyhlad-kompletne-zrekonstruovany",
+   "datum": "2026-12-31 14:02",
+   "typ": "Predaj",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Kramáre",
+   "nazov": "3-izbový byt | Kramáre – Na Revíne | JZ výhľad | kompletne zrekonštruovaný",
+   "cena": 249000,
+   "cena_text": "249000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 62.0,
+   "izby": 3,
+   "cena_m2": 4016,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuVh9p58Z9d/3-izbovy-byt-kramare-na-revine-jz-vyhlad-kompletne-zrekonstruovany"
   }
  ],
- "aktualizovane": "2026-12-31 13:51",
- "pocet": 466
+ "aktualizovane": "2026-12-31 14:02",
+ "pocet": 467
 }
