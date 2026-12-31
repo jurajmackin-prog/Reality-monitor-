@@ -8999,8 +8999,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198965089/pozemok-boldog.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198965290/na-predaj-garaz-v-raci-rendez-vychodne-dopravna-raca.php",
+   "datum": "2026-12-31 06:41",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rača",
+   "nazov": "Na predaj Garáž v Rači Rendez Východné Dopravná Rača",
+   "cena": 20000,
+   "cena_text": "Cena: 20 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 12.0,
+   "izby": null,
+   "cena_m2": 1667,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198965290/na-predaj-garaz-v-raci-rendez-vychodne-dopravna-raca.php"
   }
  ],
- "aktualizovane": "2026-12-31 06:32",
- "pocet": 450
+ "aktualizovane": "2026-12-31 06:41",
+ "pocet": 451
 }
