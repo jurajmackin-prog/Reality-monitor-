@@ -9119,8 +9119,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198965945/dom-na-vode-v-lukravivnej-lokalite-jarovecke-rameno.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juwbvlo8bkq/krasny-kompletne-zrekonstruovany-byt-v-centre",
+   "datum": "2026-12-31 07:21",
+   "typ": "Nájom",
+   "druh": "3 izbový byt",
+   "okres": "Bratislava I",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Staré Mesto",
+   "nazov": "Krásny kompletne zrekonštruovaný byt v centre",
+   "cena": 830,
+   "cena_text": "830 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 70.0,
+   "izby": 3,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuwBVlo8BkQ/krasny-kompletne-zrekonstruovany-byt-v-centre"
   }
  ],
- "aktualizovane": "2026-12-31 07:12",
- "pocet": 456
+ "aktualizovane": "2026-12-31 07:21",
+ "pocet": 457
 }
