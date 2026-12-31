@@ -9199,8 +9199,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198968989/prenajom-spevneneho-oploteneho-pozemku.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198970553/prenajom-4-izboveho-bytu-pre-zeny-ba-petrzalka-tupolevova.php",
+   "datum": "2026-12-31 10:01",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Prenájom 4-izbového bytu pre ženy, BA-Petržalka Tupolevova",
+   "cena": 320,
+   "cena_text": "Cena: 320 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 22.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198742447/prenajom-4-izboveho-bytu-pre-zeny-tupolevova-ba.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198970553/prenajom-4-izboveho-bytu-pre-zeny-ba-petrzalka-tupolevova.php"
   }
  ],
- "aktualizovane": "2026-12-31 09:51",
- "pocet": 460
+ "aktualizovane": "2026-12-31 10:01",
+ "pocet": 461
 }
