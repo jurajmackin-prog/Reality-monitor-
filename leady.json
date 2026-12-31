@@ -9379,8 +9379,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuV5TR20QDS/rohovy-nadstandardny-4-izbovy-byt-nesto-101-m2-2-kupelne-2-garazove-statia"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juw1-bzo3jl/na-predaj-kompletne-zrekonstruovany-15-izbovy-byt-s-velkou-lodziou-a-klimatizaciou-bratislava-dubravka",
+   "datum": "2026-12-31 15:42",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Na predaj – kompletne zrekonštruovaný 1,5-izbový byt s veľkou lodžiou a klimatizáciou, Bratislava – Dúbravka",
+   "cena": 185000,
+   "cena_text": "185000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 36.0,
+   "izby": 5,
+   "cena_m2": 5139,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Juw1-bzO3JL/na-predaj-kompletne-zrekonstruovany-15-izbovy-byt-s-velkou-lodziou-a-klimatizaciou-bratislava-dubravka"
   }
  ],
- "aktualizovane": "2026-12-31 15:32",
- "pocet": 469
+ "aktualizovane": "2026-12-31 15:42",
+ "pocet": 470
 }
