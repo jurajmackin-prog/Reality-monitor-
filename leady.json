@@ -9359,8 +9359,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju9qab7KC0A/prenajom-nebytove-priestory-oproti-matadorke-kopcianska-ulica-bratislava"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juv5tr20qds/rohovy-nadstandardny-4-izbovy-byt-nesto-101-m2-2-kupelne-2-garazove-statia",
+   "datum": "2026-12-31 14:51",
+   "typ": "Nájom",
+   "druh": "4 izbový byt",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Petržalka",
+   "nazov": "Rohový nadštandardný 4-izbový byt NESTO | 101 m² | 2 kúpeľne | 2 garážové státia |",
+   "cena": 1450,
+   "cena_text": "1450 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 101.0,
+   "izby": 4,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuV5TR20QDS/rohovy-nadstandardny-4-izbovy-byt-nesto-101-m2-2-kupelne-2-garazove-statia"
   }
  ],
- "aktualizovane": "2026-12-31 14:41",
- "pocet": 468
+ "aktualizovane": "2026-12-31 14:51",
+ "pocet": 469
 }
