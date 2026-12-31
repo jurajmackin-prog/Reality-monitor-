@@ -9099,8 +9099,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198965766/moderny-2-izbovy-byt-v-novostavbe-slnecna-strana-ruzinov.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198965945/dom-na-vode-v-lukravivnej-lokalite-jarovecke-rameno.php",
+   "datum": "2026-12-31 07:12",
+   "typ": "Predaj",
+   "druh": "Rekreačné nehnuteľnosti",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Dom na vode v lukratívnej lokalite Jarovské rameno",
+   "cena": 230000,
+   "cena_text": "Cena: 230 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 150.0,
+   "izby": null,
+   "cena_m2": 1533,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198965945/dom-na-vode-v-lukravivnej-lokalite-jarovecke-rameno.php"
   }
  ],
- "aktualizovane": "2026-12-31 07:02",
- "pocet": 455
+ "aktualizovane": "2026-12-31 07:12",
+ "pocet": 456
 }
