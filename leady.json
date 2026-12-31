@@ -9499,8 +9499,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198756762/predam-pozemok-na-parkovanie.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198980486/predam-pozemok-na-parkovanie.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198981624/ihned-volny-2i-pet-friendly-byt-so-zahradou-a-parkovanim.php",
+   "datum": "2026-12-31 22:51",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Miloslavov",
+   "nazov": "Ihneď voľný 2i PET Friendly byt so záhradou a parkovaním",
+   "cena": 850,
+   "cena_text": "Cena: 850 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198981624/ihned-volny-2i-pet-friendly-byt-so-zahradou-a-parkovanim.php"
   }
  ],
- "aktualizovane": "2026-12-31 22:41",
- "pocet": 475
+ "aktualizovane": "2026-12-31 22:51",
+ "pocet": 476
 }
