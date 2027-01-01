@@ -10019,8 +10019,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198987560/prenajom-garaze-18-m-s-elektrinou-bratislava-vrakuna-raj.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/ju3yfcqiotk/stylovy-2-izbovy-apartman-v-projekte-pari-pri-dulaku-okamzite-k-nastahovaniu-bez-dalsich-investicii",
+   "datum": "2027-01-01 09:31",
+   "typ": "Predaj",
+   "druh": "2 izbový byt",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Ružinov",
+   "nazov": "Štýlový 2-izbový apartmán v projekte PARI pri Duláku – okamžite k nasťahovaniu bez ďalších investícií",
+   "cena": 290000,
+   "cena_text": "290000 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 45.0,
+   "izby": 2,
+   "cena_m2": 6444,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://www.nehnutelnosti.sk/detail/JuUJiv_YFdr/stylovy-2-izbovy-apartman-v-projekte-pari-pri-dulaku-okamzite-k-nastahovaniu-bez-dalsich-investicii)",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju3yFcQiOTK/stylovy-2-izbovy-apartman-v-projekte-pari-pri-dulaku-okamzite-k-nastahovaniu-bez-dalsich-investicii"
   }
  ],
- "aktualizovane": "2027-01-01 09:21",
- "pocet": 501
+ "aktualizovane": "2027-01-01 09:31",
+ "pocet": 502
 }
