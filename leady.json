@@ -10459,8 +10459,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199003323/predaj-krasna-prerobena-garsonka.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199003580/slnecny-2-izbovy-byt-s-balkonom-stara-petrzalka.php",
+   "datum": "2027-01-01 20:31",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "SLNEČNÝ 2-IZBOVÝ BYT S BALKÓNOM | STARÁ PETRŽALKA",
+   "cena": 750,
+   "cena_text": "Cena: 750 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 51.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199003580/slnecny-2-izbovy-byt-s-balkonom-stara-petrzalka.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/jufuioz6fjv/na-prenajom-novy-moderny-byt-v-hegyeshalome",
+   "datum": "2027-01-01 20:31",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava V",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rusovce",
+   "nazov": "Na prenájom nový moderný byt v Hegyeshalome",
+   "cena": 210,
+   "cena_text": "210 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 43.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JufUioZ6fJv/na-prenajom-novy-moderny-byt-v-hegyeshalome"
   }
  ],
- "aktualizovane": "2027-01-01 20:21",
- "pocet": 523
+ "aktualizovane": "2027-01-01 20:31",
+ "pocet": 525
 }
