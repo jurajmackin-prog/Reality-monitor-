@@ -9999,8 +9999,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198987154/moderny-2-izbovy-apartman-a2-06-v-novostavbe-v-ruzinove.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198987560/prenajom-garaze-18-m-s-elektrinou-bratislava-vrakuna-raj.php",
+   "datum": "2027-01-01 09:21",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Vrakuňa",
+   "nazov": "Prenájom garáže 15 m² s elektrinou – Bratislava-Vrakuňa",
+   "cena": 110,
+   "cena_text": "Cena: 110 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 15.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198987560/prenajom-garaze-18-m-s-elektrinou-bratislava-vrakuna-raj.php"
   }
  ],
- "aktualizovane": "2027-01-01 09:11",
- "pocet": 500
+ "aktualizovane": "2027-01-01 09:21",
+ "pocet": 501
 }
