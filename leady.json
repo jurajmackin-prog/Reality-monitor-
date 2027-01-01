@@ -10439,8 +10439,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199001958/vratane-internet-a-energiizrekonstruovany-kompletne-zaria.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199003323/predaj-krasna-prerobena-garsonka.php",
+   "datum": "2027-01-01 20:21",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Štrkovec",
+   "nazov": "PREDAJ - Krásna prerobená garsonka",
+   "cena": 159500,
+   "cena_text": "Cena: 159 500 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 23.0,
+   "izby": 1,
+   "cena_m2": 6935,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199003323/predaj-krasna-prerobena-garsonka.php"
   }
  ],
- "aktualizovane": "2027-01-01 20:11",
- "pocet": 522
+ "aktualizovane": "2027-01-01 20:21",
+ "pocet": 523
 }
