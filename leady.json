@@ -10559,8 +10559,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199005252/prenajom-skladovych-boxov.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/juyx-zudawy/prenajom-1-izbovy-byt-v-bratislave-devinska-nova-ves-ulica-jana-jonasa",
+   "datum": "2027-01-01 23:02",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Devínska Nová Ves",
+   "nazov": "Prenájom 1-izbový byt v Bratislave - Devínska Nová Ves, ulica Jána Jonáša",
+   "cena": 520,
+   "cena_text": "520 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 34.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuyX-ZUDawy/prenajom-1-izbovy-byt-v-bratislave-devinska-nova-ves-ulica-jana-jonasa"
   }
  ],
- "aktualizovane": "2027-01-01 22:51",
- "pocet": 528
+ "aktualizovane": "2027-01-01 23:02",
+ "pocet": 529
 }
