@@ -10059,8 +10059,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198990444/kompletne-zariadeny-a-vybaveny-2-izbovy-byt-so-zahradou-pet.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198990725/realitny-kancelaria-realadr-sro.php",
+   "datum": "2027-01-01 11:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Realitný kancelária REALADR s.r.o.",
+   "cena": 1490,
+   "cena_text": "Cena: 1 490 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 68.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198588247/realitny-kancelaria-realadr-sro.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198990725/realitny-kancelaria-realadr-sro.php"
   }
  ],
- "aktualizovane": "2027-01-01 10:52",
- "pocet": 503
+ "aktualizovane": "2027-01-01 11:02",
+ "pocet": 504
 }
