@@ -10399,8 +10399,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199000344/statie-v-dubravke-na-prenajom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199000934/rodinny-dom-senkvice.php",
+   "datum": "2027-01-01 18:22",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Šenkvice",
+   "nazov": "Rodinny dom Šenkvice",
+   "cena": 319000,
+   "cena_text": "Cena: 319 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 1089.0,
+   "izby": null,
+   "cena_m2": 293,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199000934/rodinny-dom-senkvice.php"
   }
  ],
- "aktualizovane": "2027-01-01 18:11",
- "pocet": 520
+ "aktualizovane": "2027-01-01 18:22",
+ "pocet": 521
 }
