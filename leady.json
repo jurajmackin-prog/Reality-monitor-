@@ -10499,8 +10499,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JufUioZ6fJv/na-prenajom-novy-moderny-byt-v-hegyeshalome"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199004180/ba-nove-mesto-byvanie-pri-lese-krasny-vyhlad-pokoj.php",
+   "datum": "2027-01-01 21:11",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Krasňany",
+   "nazov": "BA-Nové mesto: Bývanie pri lese, krásny výhľad, pokoj",
+   "cena": 314900,
+   "cena_text": "Cena: 314 900 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 70.0,
+   "izby": 3,
+   "cena_m2": 4499,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199004180/ba-nove-mesto-byvanie-pri-lese-krasny-vyhlad-pokoj.php"
   }
  ],
- "aktualizovane": "2027-01-01 21:01",
- "pocet": 525
+ "aktualizovane": "2027-01-01 21:11",
+ "pocet": 526
 }
