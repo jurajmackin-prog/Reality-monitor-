@@ -9659,8 +9659,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198983070/parkovacie-miesto-v-lokalite-miloslavov-anna-park.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198984654/predam-netradicnu-usadlost-bratislava-ruzinov.php",
+   "datum": "2027-01-01 07:11",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Predám netradičnú usadlosť Bratislava - Ružinov",
+   "cena": 499000,
+   "cena_text": "Cena: 499 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 958.0,
+   "izby": null,
+   "cena_m2": 521,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198984654/predam-netradicnu-usadlost-bratislava-ruzinov.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198984778/nizsiacena-parkovacie-miesto-ruzinov-teslovatomasikova-25a.php",
+   "datum": "2027-01-01 07:11",
+   "typ": "Predaj",
+   "druh": "Garáže",
+   "okres": "Bratislava II",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "NižšiaCENA PARKOVACIE MIESTO RUŽINOV Teslova/Tomášikova 25/A",
+   "cena": 19000,
+   "cena_text": "Cena: 19 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 12.0,
+   "izby": null,
+   "cena_m2": 1583,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198984778/nizsiacena-parkovacie-miesto-ruzinov-teslovatomasikova-25a.php"
   }
  ],
- "aktualizovane": "2027-01-01 07:02",
- "pocet": 483
+ "aktualizovane": "2027-01-01 07:11",
+ "pocet": 485
 }
