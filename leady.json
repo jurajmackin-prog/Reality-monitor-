@@ -10219,8 +10219,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198993793/predm-pozemok-v-ba.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198994020/garaz-v-garazovom-dome-fullu-beniakova.php",
+   "datum": "2027-01-01 13:11",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Garáž v garážovom dome Fullu / Beniakova",
+   "cena": 130,
+   "cena_text": "Cena: 130 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 16.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198164854/garaz-na-ulici-beniakova-lfullu.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198994020/garaz-v-garazovom-dome-fullu-beniakova.php"
   }
  ],
- "aktualizovane": "2027-01-01 13:01",
- "pocet": 511
+ "aktualizovane": "2027-01-01 13:11",
+ "pocet": 512
 }
