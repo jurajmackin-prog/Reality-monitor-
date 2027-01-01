@@ -10199,8 +10199,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Jue4FsGRIWs/predam-stavebny-pozemok-pre-2-domy"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/198993793/predm-pozemok-v-ba.php",
+   "datum": "2027-01-01 13:01",
+   "typ": "Predaj",
+   "druh": "Pozemky",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Prievoz",
+   "nazov": "Predm pozemok v BA",
+   "cena": null,
+   "cena_text": "Cena: Dohodou",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 1300.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/198993793/predm-pozemok-v-ba.php"
   }
  ],
- "aktualizovane": "2027-01-01 12:51",
- "pocet": 510
+ "aktualizovane": "2027-01-01 13:01",
+ "pocet": 511
 }
