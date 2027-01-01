@@ -10519,8 +10519,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199004180/ba-nove-mesto-byvanie-pri-lese-krasny-vyhlad-pokoj.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199004249/prenajom-2-izbovy-byt.php",
+   "datum": "2027-01-01 21:21",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "Prenájom 2 izbový byt",
+   "cena": 700,
+   "cena_text": "Cena: 700 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 80.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198547171/novy-2i-byt-na-prenajom-malacky.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199004249/prenajom-2-izbovy-byt.php"
   }
  ],
- "aktualizovane": "2027-01-01 21:11",
- "pocet": 526
+ "aktualizovane": "2027-01-01 21:21",
+ "pocet": 527
 }
