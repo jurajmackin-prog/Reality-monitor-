@@ -10299,8 +10299,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198579280/4-i-byteden-park-10727-m-balkon-loggia-a-2x-parking.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/198996089/4-i-byteden-park-10727-m-balkon-loggia-a-2x-parking.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/julu--d3lm3/na-prenajom-moderny-1-izbovy-byt-s-klimatizaciou-a-loggiou-v-centre-senca",
+   "datum": "2027-01-01 16:41",
+   "typ": "Nájom",
+   "druh": "1 izbový byt",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Na prenájom – moderný 1-izbový byt s klimatizáciou a loggiou v centre Senca",
+   "cena": 420,
+   "cena_text": "420 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": 38.0,
+   "izby": 1,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuLU--D3lM3/na-prenajom-moderny-1-izbovy-byt-s-klimatizaciou-a-loggiou-v-centre-senca"
   }
  ],
- "aktualizovane": "2027-01-01 16:31",
- "pocet": 515
+ "aktualizovane": "2027-01-01 16:41",
+ "pocet": 516
 }
