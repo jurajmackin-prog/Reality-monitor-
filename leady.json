@@ -10779,8 +10779,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198832097/chata-na-prenajom-nad-modru.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199014999/chata-na-prenajom-nad-modru.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199017579/2-byt-karlova-ves.php",
+   "datum": "2027-01-02 11:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Karlova Ves",
+   "nazov": "2-byt Karlova Ves",
+   "cena": 720,
+   "cena_text": "Cena: 720 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 53.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198193125/na-prenajom-2-izbovy-byt-karlova-ves-jurigovo-nam.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199017579/2-byt-karlova-ves.php"
   }
  ],
- "aktualizovane": "2027-01-02 10:51",
- "pocet": 539
+ "aktualizovane": "2027-01-02 11:02",
+ "pocet": 540
 }
