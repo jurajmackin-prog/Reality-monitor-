@@ -10739,8 +10739,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198174576/predaj-rodinny-dom-107-m-stupava-lesna.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199010916/predaj-rodinny-dom-107-m-stupava-lesna.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199014847/dvojizbovy-byt-v-zelenej-casti-sirsieho-centra.php",
+   "datum": "2027-01-02 09:52",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava",
+   "nazov": "Dvojizbový byt v zelenej časti širšieho centra",
+   "cena": 700,
+   "cena_text": "Cena: 700 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 62.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199014847/dvojizbovy-byt-v-zelenej-casti-sirsieho-centra.php"
   }
  ],
- "aktualizovane": "2027-01-02 09:41",
- "pocet": 537
+ "aktualizovane": "2027-01-02 09:52",
+ "pocet": 538
 }
