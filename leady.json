@@ -11059,8 +11059,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198459770/2-izbovy-dom-6-km-od-bratislavy.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199025402/2-izbovy-dom-v-dunajskej-luznej-6-km-od-bratislavy.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199026476/prenajom-izby-s-vlastnou-kupelnou-lacne-byvanie-rusovce.php",
+   "datum": "2027-01-02 15:31",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Bratislava IV",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rusovce",
+   "nazov": "Prenájom izby s vlastnou kúpeľňou, Lacné bývanie - Rusovce",
+   "cena": 400,
+   "cena_text": "Cena: 400 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 18.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199026476/prenajom-izby-s-vlastnou-kupelnou-lacne-byvanie-rusovce.php"
   }
  ],
- "aktualizovane": "2027-01-02 15:21",
- "pocet": 553
+ "aktualizovane": "2027-01-02 15:31",
+ "pocet": 554
 }
