@@ -10879,8 +10879,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198480764/prenajmem-2-izbovy-rodinny-dom-senec-robotnicka-ulica.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199019202/prenajmem-2-izbovy-rodinny-dom-senec-robotnicka-ulica.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199019326/izby-v-rodinnom-dome-v-senci.php",
+   "datum": "2027-01-02 12:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Kuchyňa",
+   "nazov": "Izby v rodinnom dome v Senci",
+   "cena": null,
+   "cena_text": "Cena: V texte",
+   "cena_zdroj": "stitok-bez-sumy",
+   "plocha_m2": 51.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199019326/izby-v-rodinnom-dome-v-senci.php"
   }
  ],
- "aktualizovane": "2027-01-02 11:51",
- "pocet": 544
+ "aktualizovane": "2027-01-02 12:02",
+ "pocet": 545
 }
