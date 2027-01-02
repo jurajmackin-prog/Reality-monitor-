@@ -10899,8 +10899,48 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199019326/izby-v-rodinnom-dome-v-senci.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199021063/predam-domcek-drevostavbu-celorocny-3rocny.php",
+   "datum": "2027-01-02 12:51",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Galanta",
+   "kraj": "Trnavský kraj",
+   "obec": "Galanta",
+   "nazov": "Predam domcek-drevostavbu celorocny 3rocny",
+   "cena": 230000,
+   "cena_text": "Cena: 230 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 531.0,
+   "izby": null,
+   "cena_m2": 433,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199021063/predam-domcek-drevostavbu-celorocny-3rocny.php"
+  },
+  {
+   "id": "nehnutelnosti.sk/detail/junpsz7vcn2/prenajmem-garazove-statie-v-podzemnej-garazi-rinok-raca",
+   "datum": "2027-01-02 12:51",
+   "typ": "Nájom",
+   "druh": "Garáž",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rača",
+   "nazov": "Garážové státie Rínok Rača v podzemnej garáži Rínok Rača na prenájom",
+   "cena": 79,
+   "cena_text": "79 € (údaj stránky)",
+   "cena_zdroj": "json-ld",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "nehnutelnosti.sk",
+   "url": "https://www.nehnutelnosti.sk/detail/JuNpsZ7vCN2/prenajmem-garazove-statie-v-podzemnej-garazi-rinok-raca"
   }
  ],
- "aktualizovane": "2027-01-02 12:41",
- "pocet": 545
+ "aktualizovane": "2027-01-02 12:51",
+ "pocet": 547
 }
