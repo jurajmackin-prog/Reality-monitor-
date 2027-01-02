@@ -10759,8 +10759,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199014847/dvojizbovy-byt-v-zelenej-casti-sirsieho-centra.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199014999/chata-na-prenajom-nad-modru.php",
+   "datum": "2027-01-02 10:01",
+   "typ": "Nájom",
+   "druh": "Rekreačné nehnuteľnosti",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Pezinok",
+   "nazov": "Chata na Prenájom nad Modru",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198832097/chata-na-prenajom-nad-modru.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199014999/chata-na-prenajom-nad-modru.php"
   }
  ],
- "aktualizovane": "2027-01-02 09:52",
- "pocet": 538
+ "aktualizovane": "2027-01-02 10:01",
+ "pocet": 539
 }
