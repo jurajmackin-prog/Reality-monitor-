@@ -10839,8 +10839,48 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/Ju7dOViQx8V/prenajom-dvojgarsonky-s-dvoma-loggiami-na-dlhych-dieloch-karlova-ves"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199019073/5-izbovy-2podlazny-rodinny-dom.php",
+   "datum": "2027-01-02 11:51",
+   "typ": "Predaj",
+   "druh": "Domy",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Malacky",
+   "nazov": "5 izbový 2podlažný rodinný dom",
+   "cena": 295000,
+   "cena_text": "Cena: 295 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 166.0,
+   "izby": 5,
+   "cena_m2": 1777,
+   "predajca": "súkromník",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199019073/5-izbovy-2podlazny-rodinny-dom.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199019202/prenajmem-2-izbovy-rodinny-dom-senec-robotnicka-ulica.php",
+   "datum": "2027-01-02 11:51",
+   "typ": "Nájom",
+   "druh": "Domy",
+   "okres": "Senec",
+   "kraj": "Bratislavský kraj",
+   "obec": "Senec",
+   "nazov": "Prenajmem 2 izbový rodinný dom Senec, Robotnícka ulica",
+   "cena": 550,
+   "cena_text": "Cena: 550 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 50.0,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198480764/prenajmem-2-izbovy-rodinny-dom-senec-robotnicka-ulica.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199019202/prenajmem-2-izbovy-rodinny-dom-senec-robotnicka-ulica.php"
   }
  ],
- "aktualizovane": "2027-01-02 11:41",
- "pocet": 542
+ "aktualizovane": "2027-01-02 11:51",
+ "pocet": 544
 }
