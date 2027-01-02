@@ -11079,8 +11079,28 @@
    "poznamka": "",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199026476/prenajom-izby-s-vlastnou-kupelnou-lacne-byvanie-rusovce.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199027002/prenajom-2-izboveho-bytu-so-zahradou-vo-vinicnom.php",
+   "datum": "2027-01-02 16:02",
+   "typ": "Nájom",
+   "druh": "Byty",
+   "okres": "Pezinok",
+   "kraj": "Bratislavský kraj",
+   "obec": "Lenka",
+   "nazov": "Prenajom 2 izboveho bytu so zahradou vo Vinicnom",
+   "cena": 600,
+   "cena_text": "Cena: 600 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": null,
+   "izby": 2,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199027002/prenajom-2-izboveho-bytu-so-zahradou-vo-vinicnom.php"
   }
  ],
- "aktualizovane": "2027-01-02 15:51",
- "pocet": 554
+ "aktualizovane": "2027-01-02 16:02",
+ "pocet": 555
 }
