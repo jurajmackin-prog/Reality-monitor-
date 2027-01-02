@@ -10799,8 +10799,28 @@
    "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198193125/na-prenajom-2-izbovy-byt-karlova-ves-jurigovo-nam.php)",
    "portal": "bazos.sk",
    "url": "https://reality.bazos.sk/inzerat/199017579/2-byt-karlova-ves.php"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199018459/plavecke-podhradie-malacky-3-izbovy-byt.php",
+   "datum": "2027-01-02 11:31",
+   "typ": "Predaj",
+   "druh": "Byty",
+   "okres": "Malacky",
+   "kraj": "Bratislavský kraj",
+   "obec": "Plavecké Podhradie",
+   "nazov": "Plavecke Podhradie Malacky - 3-izbovy byt",
+   "cena": 58000,
+   "cena_text": "Cena: 58 000 €",
+   "cena_zdroj": "stitok",
+   "plocha_m2": 57.5,
+   "izby": 3,
+   "cena_m2": 1009,
+   "predajca": "súkromník",
+   "poznamka": "♻️ ZNOVU PRIDANÝ inzerát (pôvodný: https://reality.bazos.sk/inzerat/198226333/plavecke-podhradie-malacky-3-izbovy-byt.php)",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199018459/plavecke-podhradie-malacky-3-izbovy-byt.php"
   }
  ],
- "aktualizovane": "2027-01-02 11:21",
- "pocet": 540
+ "aktualizovane": "2027-01-02 11:31",
+ "pocet": 541
 }
