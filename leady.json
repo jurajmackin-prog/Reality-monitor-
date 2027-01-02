@@ -10939,8 +10939,28 @@
    "poznamka": "",
    "portal": "nehnutelnosti.sk",
    "url": "https://www.nehnutelnosti.sk/detail/JuNpsZ7vCN2/prenajmem-garazove-statie-v-podzemnej-garazi-rinok-raca"
+  },
+  {
+   "id": "reality.bazos.sk/inzerat/199021312/rinok-raca-parkovacie-miesto-v-podzemnej-garazi-prenajom.php",
+   "datum": "2027-01-02 13:02",
+   "typ": "Nájom",
+   "druh": "Garáže",
+   "okres": "Bratislava III",
+   "kraj": "Bratislavský kraj",
+   "obec": "Bratislava-Rača",
+   "nazov": "Rinok Rača - parkovacie miesto v podzemnej garáži - prenájom",
+   "cena": null,
+   "cena_text": "",
+   "cena_zdroj": "nenajdena",
+   "plocha_m2": 11.0,
+   "izby": null,
+   "cena_m2": null,
+   "predajca": "neznámy",
+   "poznamka": "",
+   "portal": "bazos.sk",
+   "url": "https://reality.bazos.sk/inzerat/199021312/rinok-raca-parkovacie-miesto-v-podzemnej-garazi-prenajom.php"
   }
  ],
- "aktualizovane": "2027-01-02 12:51",
- "pocet": 547
+ "aktualizovane": "2027-01-02 13:02",
+ "pocet": 548
 }
